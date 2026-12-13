@@ -1,0 +1,18 @@
+diff --git a/crates/ui-egui/src/chartview.rs b/crates/ui-egui/src/chartview.rs
+index 7d91d718..660548f0 100644
+--- a/crates/ui-egui/src/chartview.rs
++++ b/crates/ui-egui/src/chartview.rs
+@@ -740,6 +740,13 @@ fn turn_shape(shape: &mut egui::Shape, c: Pos2, deg: f32) {
+     let t = |q: &mut Pos2| *q = crate::frame::turn(*q, c, deg);
+     match shape {
+         Shape::Noop | Shape::Callback(_) | Shape::Band(_) => {}
++        // unified-deps: the egui fork gained pre-tessellated chunks; rotate each
++        // inner shape (copy-on-write, same pattern as Mesh below).
++        Shape::PaintChunk(chunk) => {
++            for clipped in std::sync::Arc::make_mut(chunk).iter_mut() {
++                turn_shape(&mut clipped.shape, c, deg);
++            }
++        }
+         Shape::Vec(v) => v.iter_mut().for_each(|s| turn_shape(s, c, deg)),
+         Shape::Circle(k) => t(&mut k.center),
+         Shape::Ellipse(e) => {

@@ -1,0 +1,189 @@
+# Magyar (hu) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	A StencilCraft névjegye
+	Action	Művelet
+	Add Anchor Points	Horgonypontok hozzáadása
+	All Artwork Above	Az összes fölötte lévő grafika
+	All Text Objects	Az összes szövegobjektum
+	All on Same Layers	Az összes ugyanazokon a rétegeken
+	Apply Last Effect	Legutóbbi effektus alkalmazása
+	Auto Spell Check	Automatikus helyesírás-ellenőrzés
+	Bevel	Tompa
+	Blank	Üres
+	Blank Document Presets ({count})	Üres dokumentumok előbeállításai ({count})
+	Bleed	Kifutó
+	Brush	Ecset
+	Character Spacing	Betűköz
+	Clean Up…	Tisztítás…
+	Clipping Masks	Vágómaszkok
+	Close Path	Útvonal lezárása
+	Concentric	Koncentrikus
+	Contiguous	Összefüggő
+	Contour	Kontúr
+	Convert Anchor Point	Horgonypont átalakítása
+	Copyright Symbol	Szerzői jogi jel
+	Create Outlines	Átalakítás útvonallá
+	Create Trim Marks	Vágójelek létrehozása
+	Crop Image	Kép körülvágása
+	Custom…	Egyéni…
+	Delete Point	Pont törlése
+	Delete Preset	Előbeállítás törlése
+	Design File Compatibility	Tervfájlok kompatibilitása
+	Despeckle	Szemcsék eltávolítása
+	Distribute spacing	Térköz egyenletes elosztása
+	Document Setup…	Dokumentumbeállítás…
+	Documentation	Dokumentáció
+	Edit Clipping Path	Vágóútvonal szerkesztése
+	Edit Custom Dictionary…	Egyéni szótár szerkesztése…
+	Edit Selection…	Kijelölés szerkesztése…
+	Envelope Options…	Burkoló beállításai…
+	Erase…	Radírozás…
+	Exclude	Átfedés kizárása
+	Expand Appearance	Megjelenés kibontása
+	Expand Shape	Alakzat kibontása
+	Expand…	Kibontás…
+	Export As PNG…	Exportálás PNG-ként…
+	Export As SVG…	Exportálás SVG-ként…
+	Export Selection…	Kijelölés exportálása…
+	Fill & Stroke	Kitöltés és körvonal
+	Fill Color	Kitöltőszín
+	Filters	Szűrők
+	Find Font…	Betűtípus keresése…
+	Find and Replace…	Keresés és csere…
+	Fisheye	Halszem
+	Fit to Page	Oldalhoz illesztés
+	Flag	Zászló
+	Font Family	Betűcsalád
+	Font Family & Style	Betűcsalád és stílus
+	Font Family, Style & Size	Betűcsalád, stílus és méret
+	Free Distort	Szabad torzítás
+	Freehand	Szabadkézi
+	Gap	Hézag
+	Graphic Style	Grafikai stílus
+	Graphic Styles	Grafikai stílusok
+	Greek	Görög
+	Greyscale	Szürkeárnyalatos
+	Grid spacing	Rácstávolság
+	Group name	Csoport neve
+	History…	Előzmények…
+	Horizontal & Vertical Align Center	Vízszintes és függőleges igazítás középre
+	Horizontal Distribute Center	Vízszintes elosztás középpont szerint
+	Horizontal Distribute Left	Vízszintes elosztás bal szél szerint
+	Horizontal Distribute Right	Vízszintes elosztás jobb szél szerint
+	Horizontal Distribute Space	Vízszintes térközelosztás
+	Image Trace	Képvektorizálás
+	Image Trace…	Képvektorizálás…
+	Image…	Kép…
+	Increment angle	Szöglépték
+	Inverse	Kijelölés megfordítása
+	Lasso Select	Lasszós kijelölés
+	Library…	Könyvtár…
+	Line Spacing	Sorköz
+	Make Compound Path	Összetett útvonal létrehozása
+	Make Guides	Segédvonalak létrehozása
+	Make and Expand	Létrehozás és kibontás
+	Make with Mesh…	Létrehozás hálóval…
+	Make with Top Object	Létrehozás a legfelső objektummal
+	Merge…	Összeolvasztás…
+	Minus Back	Hátsó kivonása
+	Minus Front	Elülső kivonása
+	Move…	Áthelyezés…
+	New from Template…	Új sablonból…
+	Next Object Above	Következő objektum fölötte
+	Next Object Below	Következő objektum alatta
+	No Fill	Nincs kitöltés
+	No Recent Documents	Nincsenek legutóbbi dokumentumok
+	Normal Screen Mode	Normál képernyőmód
+	Objects	Objektumok
+	Offset Path…	Útvonal eltolása…
+	Offset…	Eltolás…
+	Open Paths	Nyitott útvonalak
+	Ornaments	Díszek
+	Other Layers	Többi réteg
+	Outline Stroke	Körvonal útvonallá alakítása
+	Outline view	Körvonalnézet
+	Page Setup	Oldalbeállítás
+	Page width	Oldalszélesség
+	Paste in Back	Beillesztés mögé
+	Paste in Front	Beillesztés elé
+	Paste in Place	Beillesztés a helyére
+	Paste without Formatting	Beillesztés formázás nélkül
+	Perpendicular	Merőleges
+	Pixel Preview	Pixeles előnézet
+	Place…	Elhelyezés…
+	Presentation Mode	Bemutató mód
+	Preset Details	Előbeállítás részletei
+	Print Preview	Nyomtatási előnézet
+	Print resolution	Nyomtatási felbontás
+	Quit	Kilépés
+	Rasterize…	Raszterizálás…
+	Recent ({count})	Legutóbbiak ({count})
+	Recent Fonts	Legutóbbi betűtípusok
+	Recolor	Átszínezés
+	Recolor Artwork	Grafika átszínezése
+	Registered Trademark Symbol	Bejegyzett védjegy jele
+	Registration Marks	Illesztőjelek
+	Release	Megszüntetés
+	Release Compound Path	Összetett útvonal megszüntetése
+	Release Guides	Segédvonalak visszaalakítása
+	Reset Bounding Box	Befoglaló keret visszaállítása
+	Reset Rotate View	Nézetforgatás visszaállítása
+	Reset Workspace	Munkaterület alaphelyzetbe
+	Reset with Warp…	Visszaállítás hajlítással…
+	Reverse Path Direction	Útvonal irányának megfordítása
+	Rotate 180°	Forgatás 180°-kal
+	Rotate 90° Clockwise	Forgatás 90°-kal az óramutató járása szerint
+	Rotate View	Nézet elforgatása
+	Rotate view	Nézet forgatása
+	Rotate…	Elforgatás…
+	Row	Sor
+	Same	Azonos
+	Save as PDF…	Mentés PDF-ként…
+	Scale…	Méretezés…
+	Selections	Kijelölések
+	Sentence case	Mondatkezdő nagybetű
+	Shear	Nyírás
+	Shear…	Nyírás…
+	Show Hidden Characters	Rejtett karakterek megjelenítése
+	Sides	Oldalak
+	Smart Punctuation…	Intelligens írásjelek…
+	Smooth	Simítás
+	Snap to Point	Illesztés pontra
+	Solid fill	Egyszínű kitöltés
+	Spelling…	Helyesírás…
+	Spiral	Spirál
+	Split Into Grid…	Felosztás rácsra…
+	Start Recording	Felvétel indítása
+	Start angle	Kezdőszög
+	Stray Points	Kósza pontok
+	Stroke Weight	Körvonalvastagság
+	Text Fill Color	Szöveg kitöltőszíne
+	Text Stroke Color	Szöveg körvonalszíne
+	Text size	Szövegméret
+	Title Case	Minden Szó Nagybetűs
+	Trace	Vektorizálás
+	Transform Again	Átalakítás ismét
+	Transform Each…	Egyenkénti átalakítás…
+	Trim View	Levágott nézet
+	Tutorials	Oktatóanyagok
+	Type on a Path	Útvonalszöveg
+	Unite	Egyesítés
+	Unlock All	Összes zárolásának feloldása
+	Update Selection	Kijelölés frissítése
+	Variation	Ingadozás
+	Vertical Distribute Bottom	Függőleges elosztás alsó szél szerint
+	Vertical Distribute Center	Függőleges elosztás középpont szerint
+	Vertical Distribute Space	Függőleges térközelosztás
+	Vertical Distribute Top	Függőleges elosztás felső szél szerint
+	Zoom to Selection	Nagyítás a kijelölésre

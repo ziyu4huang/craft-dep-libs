@@ -1,0 +1,183 @@
+# 繁體中文 (zh-hant) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	關於 StencilCraft
+	Action	動作
+	Add Anchor Points	增加錨點
+	All Artwork Above	上方所有圖稿
+	All Text Objects	所有文字物件
+	All on Same Layers	相同圖層上的全部
+	Apply Last Effect	套用上次的效果
+	Auto Spell Check	自動拼字檢查
+	Bevel	斜角
+	Blank	空白
+	Blank Document Presets ({count})	空白文件預設（{count}）
+	Bleed	出血
+	Brush	筆刷
+	Character Spacing	字元間距
+	Character spacing	字元間距
+	Clean Up…	清除…
+	Clipping Masks	剪裁遮色片
+	Close Path	封閉路徑
+	Contiguous	連續的
+	Contour	輪廓
+	Convert Anchor Point	轉換錨點
+	Copyright Symbol	著作權符號
+	Count	計算
+	Create Outlines	建立外框
+	Create Trim Marks	建立剪裁標記
+	Crop Image	裁切影像
+	Custom…	自訂…
+	Delete Point	刪除點
+	Delete Preset	刪除預設集
+	Design File Compatibility	設計檔案相容性
+	Despeckle	去除斑點
+	Distribute spacing	間距平均分散
+	Document Setup…	文件設定…
+	Documentation	說明文件
+	Edit Clipping Path	編輯剪裁路徑
+	Edit Custom Dictionary…	編輯自訂字典…
+	Edit Selection…	編輯選取範圍…
+	Envelope Options…	封套選項…
+	Erase…	擦除…
+	Exclude	差集
+	Expand Appearance	展開外觀
+	Expand Shape	展開形狀
+	Expand…	展開…
+	Export As PNG…	匯出為 PNG…
+	Export As SVG…	匯出為 SVG…
+	Export Selection…	匯出選取範圍…
+	Fill & Stroke	填色與筆畫
+	Fill Color	填色顏色
+	Find Font…	尋找字體…
+	Find and Replace…	尋找與取代…
+	Fisheye	魚眼
+	Font Family	字體家族
+	Font Family & Style	字體家族與樣式
+	Font Family, Style & Size	字體家族、樣式與大小
+	Free Distort	隨意扭曲
+	Gap	間隔
+	Graphic Style	繪圖樣式
+	Graphic Styles	繪圖樣式
+	Greek	希臘文
+	Greyscale	灰階
+	Group name	群組名稱
+	Hand	抓手
+	History…	步驟記錄…
+	Horizontal & Vertical Align Center	水平和垂直置中對齊
+	Horizontal Distribute Center	水平均分中心
+	Horizontal Distribute Left	水平均分左緣
+	Horizontal Distribute Right	水平均分右緣
+	Horizontal Distribute Space	水平均分間距
+	Image Trace	影像描圖
+	Image Trace…	影像描圖…
+	Image…	影像…
+	Inverse	反轉
+	Lasso Select	套索選取
+	Library…	資料庫…
+	Line Spacing	行距
+	Make Compound Path	製作複合路徑
+	Make Guides	製作參考線
+	Make and Expand	製作並展開
+	Make with Mesh…	以網格製作…
+	Make with Top Object	以最上層物件製作
+	Merge…	合併…
+	Minus Back	去除後方
+	Minus Front	去除前方
+	Move…	移動…
+	New from Template…	從範本新增…
+	Next Object Above	上方的下一個物件
+	Next Object Below	下方的下一個物件
+	No Fill	無填滿
+	No Recent Documents	沒有最近的文件
+	Normal Screen Mode	正常螢幕模式
+	Objects	物件
+	Offset Path…	位移複製…
+	Offset…	畫面錯位…
+	Open Paths	開放路徑
+	Ornaments	裝飾字
+	Other Layers	其他圖層
+	Outline Stroke	外框筆畫
+	Outline view	外框檢視
+	Page Setup	版面設定
+	Page width	頁寬
+	Paste in Back	貼至後方
+	Paste in Front	貼至前方
+	Paste in Place	原地貼上
+	Paste without Formatting	貼上但不含格式
+	Perpendicular	垂直距離
+	Pixel Preview	像素預視
+	Place…	置入…
+	Presentation Mode	簡報模式
+	Preset Details	預設詳細資料
+	Print Preview	列印預覽
+	Print resolution	列印解析度
+	Quit	結束
+	Rasterize…	點陣化…
+	Recent ({count})	最近使用（{count}）
+	Recent Fonts	最近使用的字體
+	Recolor	重新上色
+	Recolor Artwork	重新上色圖稿
+	Registered Trademark Symbol	註冊商標符號
+	Registration Marks	對齊標記
+	Release	釋放
+	Release Compound Path	釋放複合路徑
+	Release Guides	釋放參考線
+	Reset Bounding Box	重設邊框
+	Reset Rotate View	重設旋轉檢視
+	Reset Workspace	重設工作區
+	Reset with Warp…	以彎曲重設…
+	Reverse Path Direction	反轉路徑方向
+	Rotate 180°	旋轉 180°
+	Rotate 90° Clockwise	順時針旋轉 90°
+	Rotate View	旋轉檢視
+	Rotate view	旋轉檢視
+	Rotate…	旋轉…
+	Row	列
+	Same	相同
+	Save as PDF…	儲存為 PDF…
+	Scale…	縮放…
+	Selections	選取範圍
+	Sentence case	句首大寫
+	Shear	傾斜
+	Shear…	傾斜…
+	Show Hidden Characters	顯示隱藏字元
+	Sides	邊數
+	Smart Punctuation…	智慧型標點…
+	Smooth	平滑
+	Snap to Point	靠齊控制點
+	Solid fill	實心填滿
+	Spelling…	拼字…
+	Spiral	螺旋
+	Split Into Grid…	分割為格線…
+	Start Recording	開始錄製
+	Stray Points	零散錨點
+	Stroke Weight	筆畫寬度
+	Text Fill Color	文字填色
+	Text Stroke Color	文字筆畫顏色
+	Text size	文字大小
+	Title Case	標題式大小寫
+	Trace	描圖
+	Transform Again	再次變形
+	Transform Each…	個別變形…
+	Trim View	剪裁檢視
+	Tutorials	教學
+	Type on a Path	路徑文字
+	Unite	聯集
+	Unlock All	全部解除鎖定
+	Update Selection	更新選取範圍
+	Vertical Distribute Bottom	垂直均分下緣
+	Vertical Distribute Center	垂直均分中心
+	Vertical Distribute Space	垂直均分間距
+	Vertical Distribute Top	垂直均分上緣
+	Zoom to Selection	縮放至選取範圍

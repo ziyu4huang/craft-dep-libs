@@ -1,0 +1,46 @@
+# tlhIngan Hol (tlh) interface catalog for every Crafting App.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@id` and `@msg` mean something to the apps; any other word is a
+#            label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  none: CLDR has no plural rules for tlh, so the apps show plurals in English and CI
+#            rejects @plural rows here.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Latin transcription only; the pIqaD script is not in Unicode.
+# Clean room: every entry was written from the plain meaning of the English text. No other
+# product's localisation, string table or translated UI was consulted or copied; add entries the
+# same way. AI-assisted, not yet reviewed by a fluent speaker (see ATTRIBUTION.md).
+
+@id	language.name	tlhIngan Hol
+	Add	chel
+	Cancel	qIl
+	Close	SoQmoH
+	Continue	taH
+	Cut	pe'
+	Delete	Qaw'
+	Done	rIn
+	Edit	choH
+	Error	Qagh
+	Exit	mej
+	Find	tu'
+	Help	QaH
+	Hide	So'
+	Image	mIllogh
+	Language	Hol
+	Name	pong
+	New	chu'
+	Next	veb
+	No	ghobe'
+	OK	lu'
+	Open	poSmoH
+	Open…	poSmoH…
+	Previous	vorgh
+	Remove	teq
+	Save	pol
+	Search	nej
+	Show	'ang
+	Stop	mev
+	View	legh
+	Yes	HIja'

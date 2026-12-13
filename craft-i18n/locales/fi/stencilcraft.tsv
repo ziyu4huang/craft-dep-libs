@@ -1,0 +1,175 @@
+# Suomi (fi) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Tietoja StencilCraftista
+	Action	Toiminto
+	Add Anchor Points	Lisää ankkuripisteitä
+	All Artwork Above	Kaikki yllä oleva kuvitus
+	All Text Objects	Kaikki tekstiobjektit
+	All on Same Layers	Kaikki samoilla tasoilla
+	Apply Last Effect	Käytä viimeisintä tehostetta
+	Auto Spell Check	Automaattinen oikeinkirjoituksen tarkistus
+	Bevel	Viiste
+	Blank Document Presets ({count})	Tyhjien asiakirjojen esiasetukset ({count})
+	Bleed	Leikkuuvara
+	Brush	Sivellin
+	Character spacing	Merkkiväli
+	Clean Up…	Siivoa…
+	Clipping Masks	Leikkausmaskit
+	Close Path	Sulje polku
+	Contiguous	Yhtenäinen
+	Contour	Kontuuri
+	Convert Anchor Point	Muunna ankkuripiste
+	Copyright Symbol	Tekijänoikeusmerkki
+	Count	Laskuri
+	Create Outlines	Muunna ääriviivoiksi
+	Create Trim Marks	Luo leikkuumerkit
+	Crop Image	Rajaa kuva
+	Custom…	Mukautettu…
+	Delete Point	Poista piste
+	Delete Preset	Poista esiasetus
+	Deselect All	Poista kaikki valinnat
+	Design File Compatibility	Suunnittelutiedostojen yhteensopivuus
+	Despeckle	Poista täplät
+	Document Setup…	Asiakirjan asetukset…
+	Documentation	Dokumentaatio
+	Edit Clipping Path	Muokkaa leikkauspolkua
+	Edit Custom Dictionary…	Muokkaa omaa sanastoa…
+	Edit Selection…	Muokkaa valintaa…
+	Envelope Options…	Vääristyskuoren asetukset…
+	Exclude	Poissulje
+	Expand Appearance	Laajenna ulkoasu
+	Expand Shape	Laajenna muoto
+	Expand…	Laajenna…
+	Export As PNG…	Vie PNG-muodossa…
+	Export As SVG…	Vie SVG-muodossa…
+	Export Selection…	Vie valinta…
+	Fill & Stroke	Täyttö ja viiva
+	Fill Color	Täyttöväri
+	Find Font…	Etsi fontti…
+	Find and Replace…	Etsi ja korvaa…
+	Fisheye	Kalansilmä
+	Fit to Page	Sovita sivulle
+	Flag	Lippu
+	Font Family	Fonttiperhe
+	Font Family & Style	Fonttiperhe ja tyyli
+	Font Family, Style & Size	Fonttiperhe, tyyli ja koko
+	Free Distort	Vapaa vääristys
+	Gap	Väli
+	Graphic Style	Grafiikkatyyli
+	Graphic Styles	Grafiikkatyylit
+	Greek	Kreikka
+	Greyscale	Harmaasävy
+	Group name	Ryhmän nimi
+	High Pass	Ylipäästö
+	History…	Historia…
+	Horizontal & Vertical Align Center	Tasaa vaaka- ja pystysuunnassa keskelle
+	Horizontal Distribute Center	Jaa tasaisesti vaakasuunnassa keskeltä
+	Horizontal Distribute Left	Jaa tasaisesti vaakasuunnassa vasemmasta reunasta
+	Horizontal Distribute Right	Jaa tasaisesti vaakasuunnassa oikeasta reunasta
+	Horizontal Distribute Space	Jaa välit tasaisesti vaakasuunnassa
+	Image Trace	Kuvan jäljitys
+	Image Trace…	Kuvan jäljitys…
+	Image…	Kuva…
+	Inverse	Käänteinen
+	Library…	Kirjasto…
+	Make Compound Path	Luo yhdistelmäpolku
+	Make Guides	Luo apuviivat
+	Make and Expand	Luo ja laajenna
+	Make with Mesh…	Luo verkolla…
+	Make with Top Object	Luo päällimmäisellä objektilla
+	Merge…	Yhdistä…
+	Minus Back	Vähennä takana oleva
+	Minus Front	Vähennä edessä oleva
+	Move…	Siirrä…
+	New from Template…	Uusi mallipohjasta…
+	Next Object Above	Seuraava objekti yläpuolella
+	Next Object Below	Seuraava objekti alapuolella
+	No Recent Documents	Ei viimeksi käytettyjä asiakirjoja
+	Normal Screen Mode	Normaali näyttötila
+	Objects	Objektit
+	Offset Path…	Siirrä polkua…
+	Offset…	Siirtymä…
+	Open Paths	Avoimet polut
+	Open folder	Avaa kansio
+	Ornaments	Koristeet
+	Other Layers	Muut tasot
+	Outline Stroke	Ääriviivaa viiva
+	Paste in Back	Liitä taakse
+	Paste in Front	Liitä eteen
+	Paste in Place	Liitä paikalleen
+	Paste without Formatting	Liitä ilman muotoilua
+	Pause	Tauko
+	Pixel Preview	Pikseliesikatselu
+	Place…	Sijoita…
+	Presentation Mode	Esitystila
+	Preset Details	Esiasetuksen tiedot
+	Print Preview	Tulostuksen esikatselu
+	Print resolution	Tulostusresoluutio
+	Quit	Lopeta
+	Rasterize…	Rasteroi…
+	Recent ({count})	Viimeksi käytetyt ({count})
+	Recent Fonts	Viimeisimmät fontit
+	Recolor	Väritä uudelleen
+	Recolor Artwork	Väritä kuvitus uudelleen
+	Registered Trademark Symbol	Rekisteröidyn tavaramerkin symboli
+	Registration Marks	Kohdistusmerkit
+	Release	Vapauta
+	Release Compound Path	Vapauta yhdistelmäpolku
+	Release Guides	Vapauta apuviivat
+	Reset Bounding Box	Palauta rajausruutu
+	Reset Rotate View	Palauta näkymän kierto
+	Reset Workspace	Nollaa työtila
+	Reset with Warp…	Palauta vääristyksellä…
+	Reverse Path Direction	Käännä polun suunta
+	Rotate 180°	Kierrä 180°
+	Rotate 90° Clockwise	Kierrä 90° myötäpäivään
+	Rotate View	Kierrä näkymää
+	Rotate view	Kierrä näkymää
+	Rotate…	Kierrä…
+	Same	Sama
+	Save as PDF…	Tallenna PDF-muodossa…
+	Scale…	Skaalaa…
+	Selections	Valinnat
+	Sentence case	Virkkeen kirjainkoko
+	Shear	Vinouta
+	Shear…	Vinouta…
+	Show Hidden Characters	Näytä piilotetut merkit
+	Sides	Sivut
+	Smart Punctuation…	Älykäs välimerkitys…
+	Smooth	Tasainen
+	Snap to Point	Kohdista pisteeseen
+	Spelling…	Oikeinkirjoitus…
+	Spiral	Spiraali
+	Split Into Grid…	Jaa ruudukoksi…
+	Start Recording	Aloita nauhoitus
+	Stray Points	Irralliset pisteet
+	Stroke Weight	Viivan paksuus
+	Text Fill Color	Tekstin täyttöväri
+	Text Stroke Color	Tekstin viivan väri
+	Title Case	Otsikon kirjainkoko
+	Trace	Jäljitä
+	Transform Again	Muunna uudelleen
+	Transform Each…	Muunna kutakin…
+	Trim View	Rajattu näkymä
+	Tutorials	Opetusohjeet
+	Type on a Path	Teksti polulla
+	Unite	Yhdistä
+	Unlock All	Avaa kaikki lukitukset
+	Update Selection	Päivitä valinta
+	Variation	Vaihtelu
+	Vertical Distribute Bottom	Jaa tasaisesti pystysuunnassa alareunasta
+	Vertical Distribute Center	Jaa tasaisesti pystysuunnassa keskeltä
+	Vertical Distribute Space	Jaa välit tasaisesti pystysuunnassa
+	Vertical Distribute Top	Jaa tasaisesti pystysuunnassa yläreunasta
+	Zoom to Selection	Zoomaa valintaan

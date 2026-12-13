@@ -1,0 +1,163 @@
+# Български (bg) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Относно StencilCraft
+	Add Anchor Points	Добавяне на опорни точки
+	All Artwork Above	Всички графични елементи отгоре
+	All Text Objects	Всички текстови обекти
+	All on Same Layers	Всички на същите слоеве
+	Apply Last Effect	Прилагане на последния ефект
+	Auto Spell Check	Автоматична проверка на правописа
+	Bevel	Фаска
+	Blank	Празен
+	Blank Document Presets ({count})	Предварителни настройки за празни документи ({count})
+	Bleed	Изтичане
+	Character Spacing	Разстояние между знаците
+	Clean Up…	Почистване…
+	Clipping Masks	Маски за изрязване
+	Close Path	Затваряне на пътя
+	Convert Anchor Point	Преобразуване на опорна точка
+	Copyright Symbol	Символ за авторско право
+	Create Outlines	Създаване на контур
+	Create Trim Marks	Създаване на режещи знаци
+	Crop Image	Изрязване на изображение
+	Custom…	Потребителски…
+	Delete Point	Изтриване на точка
+	Delete Preset	Изтриване на предварителна настройка
+	Design File Compatibility	Съвместимост на файловете с дизайни
+	Distribute spacing	Разпределяне на разстоянието
+	Document Setup…	Настройка на документ…
+	Documentation	Документация
+	Edit Clipping Path	Редактиране на изрязващ път
+	Edit Custom Dictionary…	Редактиране на потребителски речник…
+	Edit Selection…	Редактиране на селекцията…
+	Envelope Options…	Опции за плик…
+	Erase…	Изтриване…
+	Exclude	Изключване
+	Expand Appearance	Разширяване на външния вид
+	Expand Shape	Разширяване на фигурата
+	Expand…	Разширяване…
+	Export As PNG…	Експортиране като PNG…
+	Export As SVG…	Експортиране като SVG…
+	Export Selection…	Експортиране на селекцията…
+	Fill & Stroke	Запълване и щрих
+	Fill Color	Цвят на запълване
+	Find Font…	Търсене на шрифт…
+	Find and Replace…	Търсене и замяна…
+	Fit to Page	Поберане в страницата
+	Font Family	Семейство шрифтове
+	Font Family & Style	Семейство и стил шрифтове
+	Font Family, Style & Size	Семейство, стил и размер на шрифта
+	Free Distort	Свободно изкривяване
+	Graphic Style	Графичен стил
+	Graphic Styles	Графични стилове
+	Greek	Гръцки
+	Greyscale	Нива на сивото
+	History…	История…
+	Horizontal & Vertical Align Center	Хоризонтално и вертикално подравняване център
+	Horizontal Distribute Center	Хоризонтално разпределение по център
+	Horizontal Distribute Left	Хоризонтално разпределение в ляво
+	Horizontal Distribute Right	Хоризонтално разпределение в дясно
+	Horizontal Distribute Space	Хоризонтално разпределение на разстоянието
+	Image Trace	Трасиране на изображение
+	Image Trace…	Трасиране на изображение…
+	Image…	Изображение…
+	Inverse	Инвертиране
+	Lasso Select	Избор с ласо
+	Library…	Библиотека…
+	Line Spacing	Междуредие
+	Make Compound Path	Създаване на съставен път
+	Make Guides	Създаване на водачи
+	Make and Expand	Създаване и разширяване
+	Make with Mesh…	Създаване с мрежа…
+	Make with Top Object	Създаване с горен обект
+	Merge…	Сливане…
+	Minus Back	Минус заден
+	Minus Front	Минус преден
+	Move…	Преместване…
+	New from Template…	Нов от шаблон…
+	Next Object Above	Следващ обект отгоре
+	Next Object Below	Следващ обект отдолу
+	No Fill	Без запълване
+	No Recent Documents	Няма скорошни документи
+	Normal Screen Mode	Нормален режим на екран
+	Objects	Обекти
+	Offset Path…	Отместване на пътя…
+	Open Paths	Отворени пътища
+	Other Layers	Други слоеве
+	Outline Stroke	Преобразуване на щриха в контур
+	Outline view	Контурен изглед
+	Page Setup	Настройка на страницата
+	Page width	Ширина на страницата
+	Paste in Back	Поставяне отзад
+	Paste in Front	Поставяне отпред
+	Paste in Place	Поставяне на място
+	Paste without Formatting	Поставяне без форматиране
+	Pixel Preview	Пикселен преглед
+	Place…	Вмъкване…
+	Presentation Mode	Режим на презентация
+	Preset Details	Подробности за предварителната настройка
+	Print Preview	Преглед преди печат
+	Quit	Изход
+	Rasterize…	Растеризиране…
+	Recent ({count})	Скорошни ({count})
+	Recent Fonts	Скорошни шрифтове
+	Recolor	Преоцветяване
+	Recolor Artwork	Преоцветяване на илюстрацията
+	Registered Trademark Symbol	Символ за регистрирана търговска марка
+	Release	Пускане
+	Release Compound Path	Освобождаване на съставен път
+	Release Guides	Освобождаване на водачи
+	Reset Bounding Box	Нулиране на ограничителната рамка
+	Reset Rotate View	Нулиране на изгледа на завъртане
+	Reset with Warp…	Нулиране с изкривяване…
+	Reverse Path Direction	Обръщане посоката на пътя
+	Rotate View	Завъртане на изгледа
+	Rotate view	Завърти изгледа
+	Rotate…	Завъртане…
+	Row	Ред
+	Same	Екземпляр
+	Save as PDF…	Запазване като PDF…
+	Scale…	Мащабиране…
+	Sentence case	Изявление с главна буква
+	Shear	Срязване
+	Shear…	Срязване…
+	Show Hidden Characters	Показване на скрити знаци
+	Smart Punctuation…	Интелигентна пунктуация…
+	Smooth	Гладък
+	Snap to Point	Прилепване към точка
+	Solid fill	Плътно запълване
+	Spelling…	Правопис…
+	Spiral	Спирала
+	Split Into Grid…	Разделяне на мрежа…
+	Stray Points	Изолирани точки
+	Stroke Weight	Дебелина на щриха
+	Text Fill Color	Цвят на запълване на текста
+	Text Stroke Color	Цвят на щриха на текста
+	Text size	Размер на текста
+	Title Case	Заглавни букви
+	Trace	Трасиране
+	Transform Again	Трансформиране отново
+	Transform Each…	Трансформиране на всяко…
+	Trim View	Изглед на изрязване
+	Tutorials	Ръководства
+	Type on a Path	Текст по пътя
+	Unite	Обединяване
+	Unlock All	Отключване на всичко
+	Update Selection	Актуализиране на селекцията
+	Variation	Вариант
+	Vertical Distribute Bottom	Вертикално разпределение долу
+	Vertical Distribute Center	Вертикално разпределение център
+	Vertical Distribute Space	Вертикално разпределение с еднакви разстояния
+	Vertical Distribute Top	Вертикално разпределение горе
+	Zoom to Selection	Приближаване до селекцията

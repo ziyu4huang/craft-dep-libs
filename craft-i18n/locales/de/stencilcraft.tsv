@@ -1,0 +1,201 @@
+# Deutsch (de) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Über StencilCraft
+	Action	Aktion
+	Add Anchor Points	Ankerpunkte hinzufügen
+	All Artwork Above	Gesamte Grafik darüber
+	All Text Objects	Alle Textobjekte
+	All on Same Layers	Alles auf denselben Ebenen
+	Apply Last Effect	Letzten Effekt anwenden
+	Auto Spell Check	Automatische Rechtschreibprüfung
+	Bevel	Abgeflacht
+	Blank	Leer
+	Blank Document Presets ({count})	Vorgaben für leere Dokumente ({count})
+	Bleed	Anschnitt
+	Brush	Pinsel
+	Brush size	Pinselgröße
+	Character Spacing	Zeichenabstand
+	Character spacing	Zeichenabstand
+	Clean Up…	Aufräumen…
+	Clipping Masks	Schnittmasken
+	Close Path	Pfad schließen
+	Concentric	Konzentrisch
+	Contiguous	Benachbart
+	Contour	Kontur
+	Convert Anchor Point	Ankerpunkt umwandeln
+	Copyright Symbol	Copyright-Symbol
+	Count	Anzahl
+	Create Outlines	In Pfade umwandeln
+	Create Trim Marks	Schnittmarken erstellen
+	Crop Image	Bild beschneiden
+	Delete Point	Punkt löschen
+	Delete Preset	Vorgabe löschen
+	Design File Compatibility	Kompatibilität von Designdateien
+	Despeckle	Flecken entfernen
+	Discard changes	Änderungen verwerfen
+	Distribute Horizontally	Horizontal verteilen
+	Distribute Vertically	Vertikal verteilen
+	Distribute spacing	Abstände verteilen
+	Document Setup…	Dokument einrichten…
+	Documentation	Dokumentation
+	Edit Clipping Path	Schnittpfad bearbeiten
+	Edit Custom Dictionary…	Benutzerwörterbuch bearbeiten…
+	Edit Points	Punkte bearbeiten
+	Edit Selection…	Auswahl bearbeiten…
+	Envelope Options…	Hüllenoptionen…
+	Erase…	Radieren…
+	Exclude	Schnittmenge entfernen
+	Expand Appearance	Aussehen umwandeln
+	Expand Shape	Form umwandeln
+	Expand…	Umwandeln…
+	Export As PNG…	Als PNG exportieren…
+	Export As SVG…	Als SVG exportieren…
+	Export Selection…	Auswahl exportieren…
+	Fill & Stroke	Fläche und Kontur
+	Fill Color	Flächenfarbe
+	Filters	Filter
+	Find Font…	Schrift suchen…
+	Find and Replace…	Suchen und ersetzen…
+	Fisheye	Fischauge
+	Flag	Flagge
+	Font Family	Schriftfamilie
+	Font Family & Style	Schriftfamilie und -schnitt
+	Font Family, Style & Size	Schriftfamilie, -schnitt und -grad
+	Free Distort	Frei verzerren
+	Freehand	Freihand
+	Gap	Lücke
+	Graphic Style	Grafikstil
+	Graphic Styles	Grafikstile
+	Greek	Griechisch
+	Greyscale	Graustufen
+	Grid Options…	Rasteroptionen…
+	Grid spacing	Rasterabstand
+	Group name	Gruppenname
+	High Pass	Hochpass
+	History…	Protokoll…
+	Horizontal & Vertical Align Center	Horizontal und vertikal zentriert ausrichten
+	Horizontal Distribute Center	Horizontal zentriert verteilen
+	Horizontal Distribute Left	Horizontal links verteilen
+	Horizontal Distribute Right	Horizontal rechts verteilen
+	Horizontal Distribute Space	Abstand horizontal verteilen
+	Image Trace	Bildnachzeichner
+	Image Trace…	Bildnachzeichner…
+	Image…	Bild…
+	Increment angle	Inkrementwinkel
+	Inner	Innen
+	Inverse	Auswahl umkehren
+	Lasso Select	Lasso-Auswahl
+	Library…	Bibliothek…
+	Line Spacing	Zeilenabstand
+	Make Compound Path	Zusammengesetzten Pfad erstellen
+	Make Guides	Hilfslinien erstellen
+	Make and Expand	Erstellen und umwandeln
+	Make with Mesh…	Mit Gitter erstellen…
+	Make with Top Object	Mit oberstem Objekt erstellen
+	Merge…	Zusammenfügen…
+	Millimetres	Millimeter
+	Minus Back	Hinteres Objekt abziehen
+	Minus Front	Vorderes Objekt abziehen
+	Move…	Verschieben…
+	New from Template…	Neu aus Vorlage…
+	Next Object Above	Nächstes Objekt darüber
+	Next Object Below	Nächstes Objekt darunter
+	No Fill	Keine Füllung
+	No Recent Documents	Keine kürzlich verwendeten Dokumente
+	Normal Screen Mode	Normaler Bildschirmmodus
+	Objects	Objekte
+	Offset Path…	Pfad verschieben…
+	Offset…	Versatz…
+	Open Paths	Offene Pfade
+	Open folder	Ordner öffnen
+	Ornaments	Ornamente
+	Other Layers	Andere Ebenen
+	Outline Stroke	Konturlinie
+	Outline view	Pfadansicht
+	Page Setup	Seite einrichten
+	Page width	Seitenbreite
+	Paste in Back	Dahinter einfügen
+	Paste in Front	Davor einfügen
+	Paste in Place	An Originalposition einfügen
+	Paste without Formatting	Ohne Formatierung einfügen
+	Perpendicular	Senkrecht
+	Pixel Preview	Pixelvorschau
+	Place…	Platzieren…
+	Presentation Mode	Präsentationsmodus
+	Preset Details	Vorgabendetails
+	Print Preview	Druckvorschau
+	Print resolution	Druckauflösung
+	Quit	Beenden
+	Rasterize…	In Pixelbild umwandeln…
+	Recent ({count})	Zuletzt verwendet ({count})
+	Recent Fonts	Zuletzt verwendete Schriften
+	Recolor	Neu färben
+	Recolor Artwork	Grafik neu färben
+	Registered Trademark Symbol	Symbol für eingetragene Marke
+	Registration Marks	Passmarken
+	Release	Zurückwandeln
+	Release Compound Path	Zusammengesetzten Pfad zurückwandeln
+	Release Guides	Hilfslinien zurückwandeln
+	Reset Bounding Box	Begrenzungsrahmen zurücksetzen
+	Reset Rotate View	Ansichtsdrehung zurücksetzen
+	Reset Workspace	Arbeitsbereich zurücksetzen
+	Reset with Warp…	Mit Verkrümmung zurücksetzen…
+	Reverse Path Direction	Pfadrichtung umkehren
+	Rotate 180°	180° drehen
+	Rotate 90° Clockwise	90° im Uhrzeigersinn drehen
+	Rotate View	Ansicht drehen
+	Rotate view	Ansicht drehen
+	Rotate…	Drehen…
+	Row	Zeile
+	Same	Gleich
+	Save as PDF…	Als PDF speichern…
+	Scale…	Skalieren…
+	Selections	Auswahlen
+	Sentence case	Satzanfang groß
+	Shear	Verbiegen
+	Shear…	Verbiegen…
+	Show Hidden Characters	Verborgene Zeichen einblenden
+	Show grid	Raster anzeigen
+	Show guides	Hilfslinien anzeigen
+	Sides	Seiten
+	Smart Punctuation…	Typografische Satzzeichen…
+	Smooth	Glatt
+	Snap to Point	An Punkt ausrichten
+	Solid fill	Einfarbige Füllung
+	Spelling…	Rechtschreibung…
+	Spiral	Spirale
+	Split Into Grid…	In Raster teilen…
+	Start Recording	Aufnahme starten
+	Start angle	Startwinkel
+	Stencil	Schablone
+	Stray Points	Einzelne Ankerpunkte
+	Stroke Weight	Konturstärke
+	Text Fill Color	Flächenfarbe des Texts
+	Text Stroke Color	Konturfarbe des Texts
+	Text size	Textgröße
+	Title Case	Wortanfänge groß
+	Trace	Nachzeichnen
+	Transform Again	Erneut transformieren
+	Transform Each…	Einzeln transformieren…
+	Trim View	Zuschnittansicht
+	Tutorials	Anleitungen
+	Type on a Path	Pfadtext
+	Unite	Vereinen
+	Unlock All	Alle entsperren
+	Update Selection	Auswahl aktualisieren
+	Vertical Distribute Bottom	Vertikal unten verteilen
+	Vertical Distribute Center	Vertikal zentriert verteilen
+	Vertical Distribute Space	Abstand vertikal verteilen
+	Vertical Distribute Top	Vertikal oben verteilen
+	Zoom to Selection	Auf Auswahl zoomen

@@ -1,0 +1,1304 @@
+# العربية (ar) interface catalog for every Crafting App.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	% of all commits	% من كل الإيداعات
+	(none)	(لا شيء)
+	1 file	ملف واحد
+	About	حول
+	Absolute	مطلق
+	Accessibility	إمكانية الوصول
+	Actions	الإجراءات
+	Active	نشط
+	Actual Size	الحجم الفعلي
+	Add	إضافة
+	Add a comment	إضافة تعليق
+	Advanced	متقدم
+	Align	محاذاة
+	Align left	محاذاة لليسار
+	Align right	محاذاة لليمين
+	Align Text	محاذاة النص
+	Alignment:	المحاذاة:
+	All	الكل
+	All files	كل الملفات
+	All pages	كل الصفحات
+	Always	دائماً
+	Angle	الزاوية
+	Angular	زاوي
+	Animation effects	تأثيرات الحركة
+	Any	أي
+	Appearance	المظهر
+	Application	التطبيق
+	Apply	تطبيق
+	Apply to:	تطبيق على:
+	Arc	قوس
+	Area	المساحة
+	Arrow	سهم
+	ArtCraft website	موقع ArtCraft
+	Author	المؤلف
+	Auto	تلقائي
+	Auto ({percent}%)	تلقائي ({percent}%)
+	Automatically	تلقائياً
+	Available	متاح
+	Background	خلفية
+	Baseline	خط الأساس
+	Basic Latin	اللاتينية الأساسية
+	Binary assets added	الأصول الثنائية المضافة
+	Binary assets removed	الأصول الثنائية المُزالة
+	Black	أسود
+	Black and white	أبيض وأسود
+	Block	كتلة
+	Blocks	كتل
+	Blue	أزرق
+	Bold	غامق
+	Both	كلاهما
+	Both sides	الوجهان
+	Bottom	أسفل
+	Bottom:	الأسفل:
+	Bring to Front	إحضار إلى المقدمة
+	Browse…	استعراض…
+	Calculate	الحساب
+	Cancel	إلغاء
+	Category:	الفئة:
+	Center	وسط
+	Center X	مركز X
+	Center Y	مركز Y
+	Chamfer	شطف
+	Characters	الأحرف
+	Check for updates	التحقق من التحديثات
+	Choose…	اختيار…
+	Circle	دائرة
+	Clear	مسح
+	Clear All	مسح الكل
+	Clear History	مسح السجل
+	Clear Recent Files	مسح الملفات الأخيرة
+	Clipboard	الحافظة
+	Close	إغلاق
+	Close (Esc)	إغلاق (Esc)
+	Close All	إغلاق الكل
+	Collapse	طي
+	Collate	ترتيب النسخ
+	Color	اللون
+	Color:	اللون:
+	Colour	اللون
+	Combine	دمج
+	Command	أمر
+	Comment	تعليق
+	Comments	التعليقات
+	Commits	الإيداعات
+	Company	الشركة
+	Compare	مقارنة
+	Compatibility	التوافق
+	Compression	الضغط
+	Cone	مخروط
+	Continue	متابعة
+	Contributors	المساهمون
+	Convert	تحويل
+	Copies:	النسخ:
+	Copy	نسخ
+	Couldn't open {name}: {e}	تعذّر فتح {name}: {e}
+	Create	إنشاء
+	Cross	علامة خطأ
+	Current page	الصفحة الحالية
+	Custom	مخصص
+	Cut	قص
+	Cyan	سماوي
+	Dark	داكن
+	Dark gray	رمادي داكن
+	Dashed	متقطع
+	Date	تاريخ
+	Date format	تنسيق التاريخ
+	Dates	التواريخ
+	Default	افتراضي
+	Delete	حذف
+	Delete Layer	حذف الطبقة
+	Deleted	محذوف
+	Description	الوصف
+	Description:	الوصف:
+	Deselect All	إلغاء تحديد الكل
+	Details	التفاصيل
+	Diameter	القطر
+	Diamond	معيّن
+	Direction:	الاتجاه:
+	Discard	تجاهل
+	Dismiss	تجاهل
+	Display	عرض
+	Display name	الاسم المعروض
+	Distance	المسافة
+	Distribute	توزيع
+	Divide	قسمة
+	Document	المستند
+	Document Title	عنوان المستند
+	Done	تم
+	Dot	نقطة
+	Double-click	نقر مزدوج
+	Down	أسفل
+	Download	تنزيل
+	Draw	رسم
+	Duplicate	تكرار
+	Duplicate…	تكرار…
+	Dynamic	ديناميكي
+	Edit	تحرير
+	Editing	التحرير
+	Edit…	تحرير…
+	Elevation	الارتفاع
+	Ellipse	شكل بيضاوي
+	Endpoint	نقطة نهاية
+	Enter	إدخال
+	Erase	محو
+	Eraser	ممحاة
+	Error	خطأ
+	Even pages only	الصفحات الزوجية فقط
+	Example: {sample}	مثال: {sample}
+	Expand	توسيع
+	Export	تصدير
+	Export to	تصدير إلى
+	Exported to {path}	تم التصدير إلى {path}
+	Export…	تصدير…
+	Expression	تعبير
+	Extract	استخراج
+	Field	الحقل
+	Field properties	خصائص الحقل
+	Fields	الحقول
+	File	ملف
+	File Name	اسم الملف
+@id	file.close	إغلاق
+	Fill	تعبئة
+	Filter	تصفية
+	Find and Replace	بحث واستبدال
+	Find…	بحث…
+	First	الأول
+	First commit	أول إيداع
+	Fit	ملاءمة
+	Flatten	تسطيح
+	Flip Horizontal	قلب أفقي
+	Flip Vertical	قلب عمودي
+	Folder	مجلد
+	Font	الخط
+	Font size	حجم الخط
+	Font Size:	حجم الخط:
+	Font:	الخط:
+	Fonts	الخطوط
+	Format	الصيغة
+	Format:	التنسيق:
+	From	من
+	Full Screen	ملء الشاشة
+	General	عام
+	Geometry	الهندسة
+	Global	شامل
+	Gradient	التدرج اللوني
+	Graphic	رسم
+	Gray	رمادي
+	Grayscale	تدرج رمادي
+	Green	أخضر
+	Grid view	عرض الشبكة
+	Group	تجميع
+	Headings	العناوين
+	Height	الارتفاع
+	Height:	الارتفاع:
+	Help	مساعدة
+	Hidden text	النص المخفي
+	Hide All	إخفاء الكل
+	Hide Others	إخفاء الطبقات الأخرى
+	High	عالية
+	High Resolution	دقة عالية
+	High resolution	دقة عالية
+	History	سجل الإجراءات
+	Home	الرئيسية
+	Horizontal	أفقي
+	Horizontal scale	المقياس الأفقي
+	Horizontally	أفقيًا
+	Icon	الأيقونة
+	Image	صورة
+	Images	صور
+	Import	استيراد
+	Index	فهرس
+	Insert	إدراج
+	Interface Language	لغة الواجهة
+	Interface language	لغة الواجهة
+	Interface Theme	سمة الواجهة
+	Intersect	تقاطع
+	Intersection	تقاطع
+	Invert	عكس
+	Isolate	عزل
+	Italic	مائل
+	Join	وصل
+	Join our Discord	انضم إلى خادمنا على Discord
+	Join the ArtCraft Discord	انضم إلى خادم ArtCraft على Discord
+	Join the ArtCraft Discord…	الانضمام إلى Discord الخاص بـ ArtCraft…
+	Join us on Discord	انضم إلينا على Discord
+	just now	الآن
+	Justify	ضبط
+	Keywords	الكلمات المفتاحية
+	Label	التسمية
+	Labels	التسميات
+	Landscape	أفقي
+	Language	اللغة
+@id	language.name	العربية
+	Last	الأخير
+	Last commit	آخر إيداع
+	Later	لاحقًا
+	Layer	طبقة
+	Layers	الطبقات
+	Layout	تخطيط
+	Left	يسار
+	Left:	اليسار:
+	Legal	Legal
+	Length	الطول
+	Light	فاتح
+	Light gray	رمادي فاتح
+	Line	خط
+	Line delta	فرق الأسطر
+	Line spacing	تباعد الأسطر
+	Linear	خطي
+	Lines +/−	الأسطر +/−
+	Lines added	الأسطر المضافة
+	Lines deleted	الأسطر المحذوفة
+	Link	رابط
+	List	قائمة
+	List view	عرض القائمة
+	Location	الموقع
+	Lock	قفل
+	Locked	مقفل
+	Low	منخفضة
+	Magenta	أرجواني
+	Magnification	التكبير
+	Margins	الهوامش
+	Maximize	تكبير
+	Maximum	القصوى
+	Measure	قياس
+	Medium	متوسطة
+	Merge Cells	دمج الخلايا
+	Merged PRs	طلبات السحب المدموجة
+	Metadata	البيانات الوصفية
+	Midpoint	نقطة منتصف
+	Minimize	تصغير
+	Minimum	الأدنى
+	Mirror	مرآة
+	Mobile	الهاتف المحمول
+	Model	النموذج
+	Models	النماذج
+	Modified	تاريخ التعديل
+	Modify	تعديل
+	More	المزيد
+	Move	نقل
+	Name	الاسم
+	Name (A–Z)	الاسم (أ–ي)
+	Name:	الاسم:
+	Never	أبداً
+	New	جديد
+	New Layer	طبقة جديدة
+	Next	التالي
+	Next Change	التغيير التالي
+	Next page	الصفحة التالية
+	No	لا
+	No limit	بلا حد
+	No matches.	لا توجد تطابقات.
+	No recent files	لا توجد ملفات أخيرة
+	No results	لا نتائج
+	No selection	لا تحديد
+	None	لا شيء
+	Not available	غير متاح
+	Number	رقم
+	Object	كائن
+	Odd pages only	الصفحات الفردية فقط
+	Off	متوقف
+	Offset	الإزاحة
+	OK	موافق
+	On	تشغيل
+	Opacity	العتامة
+	Opacity:	العتامة:
+	Open	فتح
+	Open link	فتح الرابط
+	Open Recent	فتح الملفات الأخيرة
+	Open…	فتح…
+	Options	الخيارات
+	Options…	خيارات…
+	Orange	برتقالي
+	Orientation:	الاتجاه:
+	Original	الأصل
+	Outline	مخطط
+	Output	الناتج
+	Oval	شكل بيضاوي
+	Overlap:	التداخل:
+	Overlay	تراكب
+	Page	صفحة
+	Pages	الصفحات
+	Panels	اللوحات
+	Password	كلمة المرور
+	Paste	لصق
+	Path	مسار
+	Paths	المسارات
+	Pattern	النمط
+	Percent	مئوية
+	Percentage	نسبة مئوية
+	Perimeter	المحيط
+	Photo	صورة
+	Pink	وردي
+	Point	تأشير
+	Polygon	مضلع
+	Polyline	خط متعدد
+	Portrait	عمودي
+	Position	الموضع
+	Poster	ملصق
+	Preferences	التفضيلات
+	Preferences…	التفضيلات…
+	Prefix	البادئة
+	Preview	معاينة
+	Previous	السابق
+	Previous Change	التغيير السابق
+	Previous page	الصفحة السابقة
+	Print	طباعة
+	Printer:	الطابعة:
+	Printing	الطباعة
+	Print…	طباعة…
+	Properties	خصائص
+	Protect	حماية
+	PRs	طلبات السحب
+	Purple	بنفسجي
+	Pyramid	هرم
+	Quality	الجودة
+	Radius	نصف القطر
+	Ready	جاهز
+	Real name	الاسم الحقيقي
+	Recent	الأخيرة
+	Recover	استعادة
+	Rectangle	مستطيل
+	Rectangular	مستطيل
+	Red	أحمر
+	Redo	إعادة
+	Refresh	تحديث
+	Relative	نسبي
+	Reload	إعادة تحميل
+	Remove	إزالة
+	Rename	إعادة تسمية
+	Replace	استبدال
+	Reply	رد
+	Report	تقرير
+	Resize panel window	تغيير حجم نافذة اللوحة
+	Resize panels	تغيير حجم اللوحات
+	Resolution	الدقة
+	Resolution:	الدقة:
+	Restore	استعادة
+	Reveal in Finder	إظهار في Finder
+	Reverse	عكس
+	Reverse the order	عكس الترتيب
+	Revert	استرجاع
+	Review	مراجعة
+	Right	يمين
+	Rotate	تدوير
+	Rotate:	تدوير:
+	Rotation	التدوير
+	Rotation:	التدوير:
+	Rows	الصفوف
+	Save	حفظ
+	Save As	حفظ باسم
+	Save as PDF	حفظ بصيغة PDF
+	Scale	تحجيم
+	Scripts	السكربتات
+	Search	بحث
+	Security	الأمان
+	Select	تحديد
+	Select All	تحديد الكل
+	Select Objects	تحديد كائنات
+	Selected pages	الصفحات المحددة
+	Selection	التحديد
+	Send to Back	إرسال إلى الخلف
+	Sensitivity	الحساسية
+	Sent to {printer}	أُرسل إلى {printer}
+	Services	الخدمات
+	Settings	الإعدادات
+	Share	مشاركة
+	Show	إظهار
+	Show All	إظهار الكل
+	Show:	إظهار:
+	Size	الحجم
+	Sort	فرز
+	Sort by	فرز حسب
+	Source	المصدر
+	Special	خاص
+	Split	تقسيم
+	Square	مربع
+	Stamp	ختم
+	Standard	قياسي
+	Star	نجمة
+	Status	الحالة
+	Status Bar	شريط الحالة
+	Stretch	تمديد
+	Strikethrough	شطب
+	Style	النمط
+	Subject	الموضوع
+	Subset	مجموعة جزئية
+	Subtract	طرح
+	Summary	الملخص
+	System	النظام
+	Table	جدول
+	Table style	نمط الجدول
+	Tables	الجداول
+	Tabloid	Tabloid
+	Text	نص
+	The passwords don't match.	كلمتا المرور غير متطابقتين.
+	Theme	السمة
+	Thickness	السماكة
+	This document has no bookmarks.	هذا المستند لا يحتوي على إشارات مرجعية.
+	Thumbnails	المصغرات
+	Time	وقت
+	Title	العنوان
+	To	إلى
+	Tool	أداة
+	Tools	الأدوات
+	Top	أعلى
+	Total	الإجمالي
+	Translate	ترجمة
+	Transparency	شفافية
+	Type	النوع
+	Typewriter	آلة كاتبة
+	Underline	تسطير
+	Undo	تراجع
+	Undo {action}	التراجع عن {action}
+	Ungroup	فك التجميع
+	Union	اتحاد
+	Units	الوحدات
+	Unknown	غير معروف
+	Unlock	إلغاء القفل
+	Up	أعلى
+	Update	تحديث
+	User	مستخدم
+	Username	اسم المستخدم
+	Value	القيمة
+	Value:	القيمة:
+	Variables	متغيرات
+	Version	الإصدار
+	Version {version}	الإصدار {version}
+	Vertical	عمودي
+	Vertically	عموديًا
+	View	عرض
+	Warning	تحذير
+	Warnings	التحذيرات
+	Watermark	علامة مائية
+	White	أبيض
+	Width	العرض
+	Width:	العرض:
+	Window	نافذة
+	Words	الكلمات
+	X	X
+	Y	Y
+	Yellow	أصفر
+	Yes	نعم
+	yesterday	أمس
+	Your changes will be lost if you don't save them.	ستفقد تغييراتك إن لم تحفظها.
+	Zoom	التكبير
+	Zoom In	تكبير
+	Zoom in	تكبير
+	Zoom Out	تصغير
+	Zoom out	تصغير
+@plural	{n} byte|{n} bytes	{n} بايت|{n} بايت|{n} بايتان|{n} بايتات|{n} بايتاً|{n} بايت
+@plural	{n} commit|{n} commits	{n} إيداع|{n} إيداع|{n} إيداعان|{n} إيداعات|{n} إيداعاً|{n} إيداع
+	{n} files	{n} ملفات
+	{n} h ago	قبل {n} ساعة
+	{n} min ago	قبل {n} دقيقة
+	−Bin	−Bin
+	(Custom)	(مخصص)
+	16 bit	16 بت
+	24 bit	24 بت
+	24 bits/pixel	24 بت/بكسل
+	32 bit	32 بت
+	32 bits/pixel	32 بت/بكسل
+	8 bit	8 بت
+	Absolute Colorimetric	قياس لوني مطلق
+	Accented Edges	حواف مميزة
+	Accurate	دقيق
+	Activate Panel	تنشيط اللوحة
+	Adaptive	تكيفي
+	Add Guide	إضافة دليل
+	Add to Dictionary	إضافة إلى القاموس
+	Add to favorites	إضافة إلى المفضلة
+	Add to Swatches	إضافة إلى عينات الألوان
+	Adjust	ضبط
+	Adjustments	التعديلات
+	Align center	توسيط
+	Align Left	محاذاة لليسار
+	Align Right	محاذاة لليمين
+	Align to Selection	محاذاة إلى التحديد
+	Alignment	المحاذاة
+	All Caps	جميع الأحرف كبيرة
+	All Categories	كل الفئات
+	All Layers	كل الطبقات
+	All Slices	كل الشرائح
+	Alpha	ألفا
+	Alt	Alt
+	Amount	المقدار
+	Amount:	المقدار:
+	Angle:	الزاوية:
+	Animation	تحريك
+	Anti-Alias	إزالة التسنن
+	Anti-alias	إزالة التسنن
+theme	Appearance	المظهر
+	Appearance Settings…	إعدادات المظهر…
+	Apply Character Style	تطبيق نمط أحرف
+	Apply Data Set	تطبيق مجموعة البيانات
+	Arrange	ترتيب
+	Arrows	أسهم
+	Artboard	لوح التصميم
+	Artboards	ألواح التصميم
+	ArtCraft	ArtCraft
+	ArtCraft Website	موقع ArtCraft
+	Artistic	فني
+	Ascending	تصاعدي
+	Aspect Ratio	نسبة العرض إلى الارتفاع
+	Assign	تعيين
+	Assign Profile…	تعيين ملف تعريف…
+	Audio	صوت
+	Author:	المؤلف:
+	Auto Color	لون تلقائي
+	Automate	أتمتة
+	Automatic	تلقائي
+	AutoSave	الحفظ التلقائي
+	Average	متوسط
+	Background Color	لون الخلفية
+	Background Contents	محتويات الخلفية
+	Backspace	Backspace
+	Balance	التوازن
+	Bar	شريط
+	Baseline Shift	إزاحة خط الأساس
+	Basic	أساسي
+	Batch	دفعة
+	Batch…	دفعة…
+	Bend:	الانحناء:
+	Bicubic	ثلاثي المكعب
+	Bitmap	صورة نقطية
+	Black & White	أبيض وأسود
+	Black Intensity	كثافة الأسود
+	Blacks	درجات السواد
+	Blend Mode	وضع المزج
+	Blending Mode	وضع المزج
+	Blur	ضبابية
+	Blur Angle	زاوية الضبابية
+	Border	الحد
+	Border Thickness	سماكة الحدود
+	Borders	الحدود
+	Bottom Left	أسفل اليسار
+	Bottom Right	أسفل اليمين
+	Break Link	قطع الارتباط
+	Brick	طوب
+	Brightness	سطوع
+	Bring Forward	إحضار للأمام
+	Brown	بني
+	Browse	تصفح
+	Brush Size	حجم الفرشاة
+	Brush Strokes	ضربات الفرشاة
+	Brushes	فرش
+	Bulge	انتفاخ
+	Bullet	تعداد نقطي
+	Burlap	خيش
+	Canvas	مساحة الرسم
+	Caption	تسمية توضيحية
+	Cascade	تتالي
+	Case Sensitive	حساس لحالة الأحرف
+	Category	الفئة
+	Cell Size	حجم الخلية
+	Centered	متمركز
+	Centimeters	سنتيمتر
+	Change	تغيير
+	Change All	تغيير الكل
+	Change Case	تغيير حالة الأحرف
+	Change Panel Layout	تغيير تخطيط اللوحات
+	Channel	قناة
+	Channel Mixer	مازج القنوات
+	Channels	القنوات
+	Character	حرف
+	Character Styles	أنماط الحروف
+	Check for Updates	البحث عن تحديثات
+	Check Spelling…	تدقيق إملائي…
+	Checkerboard	رقعة الشطرنج
+	City	المدينة
+	Clarity	الوضوح
+	Classic	كلاسيكي
+	Clear Guides	مسح الأدلة
+	Clipping Mask	قناع القص
+	Clone	استنساخ
+	Close Panel	إغلاق اللوحة
+	Cmd	Cmd
+	CMYK Color	ألوان CMYK
+	CMYK:	CMYK:
+	Coarse Dots	نقاط خشنة
+	Color Balance	توازن الألوان
+	Color Burn	حرق اللون
+	Color Dodge	تفتيح اللون
+	Color Management	إدارة الألوان
+	Color Mode	وضع الألوان
+	Color Picker	منتقي الألوان
+	Color Settings	إعدادات الألوان
+	Color Settings…	إعدادات الألوان…
+	Color Space	فضاء الألوان
+	Color Swatches	عينات الألوان
+	Color Table	جدول الألوان
+	Colorize	تلوين
+	Colors	الألوان
+	Colors:	الألوان:
+	Color…	اللون…
+	Column width	عرض العمود
+	Columns	أعمدة
+	Columns:	الأعمدة:
+	Commands:	الأوامر:
+	Community	المجتمع
+	Comparison	مقارنة
+	Composite	مركب
+	Contains	يحتوي على
+	Contrast	التباين
+	Convert to Shape	تحويل إلى شكل
+	Convert to sRGB	تحويل إلى sRGB
+	Copies	النسخ
+	Copyright	حقوق النشر
+	Copyrighted	محمي بحقوق النشر
+	Corner	زاوية
+	Corners	الزوايا
+	Correction	تصحيح
+@msg	Couldn't open {name}: {e}	تعذر فتح {name}: {e}
+	Country	الدولة
+	Crack Brightness	سطوع التشققات
+	Crack Depth	عمق التشققات
+	Crack Spacing	تباعد التشققات
+	Create Clipping Mask	إنشاء قناع اقتطاع
+	Crop	قص
+	Crosshatch	تظليل متقاطع
+	Crystallize	تبلور
+	Crystallize…	تبلور…
+	Ctrl	Ctrl
+	Current	الحالي
+	Current Time	الوقت الحالي
+	Curvature	الانحناء
+	Curve	منحنى
+	Curves	منحنيات
+	Curves…	المنحنيات…
+	Customize…	تخصيص…
+	Dark Gray	رمادي داكن
+	Dark Strokes	ضربات داكنة
+	Dark Theme	سمة داكنة
+	Darken	تغميق
+	Darkness	القتامة
+	Data	البيانات
+	Data Sets	مجموعات البيانات
+	Date and Time	التاريخ والوقت
+	Date Created	تاريخ الإنشاء
+	De-Interlace	إزالة التشابك
+	Decrease Font Size	تصغير حجم الخط
+	Delete Brush	حذف الفرشاة
+	Delete Group	حذف المجموعة
+	Delete Mask	حذف القناع
+	Delete Style	حذف النمط
+	Delete Workspace	حذف مساحة العمل
+	Delete…	حذف…
+	Depth	العمق
+	Desaturate	إزالة التشبع
+	Descending	تنازلي
+	Deselect	إلغاء التحديد
+	Destination	الوجهة
+	Destination:	الوجهة:
+	Diagonal	قطري
+	Diameter:	القطر:
+	Difference	اختلاف
+	Diffuse Glow	توهج منتشر
+	Diffusion	الانتشار
+	Digits	الأرقام
+	Dimensions	الأبعاد
+	Direct Selection Tool	أداة التحديد المباشر
+	Direction	الاتجاه
+	Direction Balance	توازن الاتجاه
+	Discord	Discord
+	Discretionary Ligatures	حروف مركبة اختيارية
+	Distort	تشويه
+	Distortion	تشويه الصوت
+	Dock Panel	إرساء اللوحة
+	Documents	المستندات
+	Don't Save	عدم الحفظ
+	Dots	نقاط
+	Dotted	منقط
+	Draft	مسودة
+	Drop Shadow	إسقاط الظل
+	Drop Shadow…	ظل مسقط…
+	Duplicate Layer	تكرار الطبقة
+	Duplication	تكرار
+	Duration	المدة
+	Dutch	الهولندية
+	Dynamics	الديناميكيات
+	Edge	الحافة
+	Edge Brightness	سطوع الحواف
+	Edge Intensity	كثافة الحواف
+	Edge Only	الحافة فقط
+	Edge Simplicity	بساطة الحواف
+	Edge Thickness	سماكة الحواف
+	Edge Width	عرض الحواف
+	Edit Contents	تحرير المحتويات
+	Edit Original	تحرير الأصل
+	Edit Toolbar	تحرير شريط الأدوات
+	Effect	تأثير
+	Effects	التأثيرات
+	Eliminate	إزالة
+	Ellipse Tool	أداة الشكل البيضاوي
+	Ellipsis	علامة الحذف
+	Em Dash	شرطة Em
+	Em Space	مسافة Em
+	Embed	تضمين
+	Emboss	نقش بارز
+	En Dash	شرطة En
+	En Space	مسافة En
+	Enable	تمكين
+	Enlarged	مكبر
+	Entire Font	الخط بالكامل
+	Envelope DL	ظرف DL
+	Eraser Tool	أداة الممحاة
+	Even Fields	حقول زوجية
+	Exact	دقيق
+	Exclusion	استثناء
+	Exit	إنهاء
+	Export As	تصدير باسم
+	Export As…	تصدير باسم…
+	Export Options	خيارات التصدير
+	Export PDF	تصدير PDF
+	Exported {path}	تم التصدير إلى {path}
+	Exposure	التعريض الضوئي
+	Eyedropper	القطارة
+	Eyedropper Tool	أداة القطارة
+	Faded Film	فيلم باهت
+	Fast	سريع
+	Favorites	المفضلة
+	Feather	تلاشي الحواف
+	Fields:	الحقول:
+	File Format	تنسيق الملف
+	File Handling	معالجة الملفات
+	File Info…	معلومات الملف…
+	File Size	حجم الملف
+	Files	الملفات
+	Fill:	التعبئة:
+	Find	بحث
+	Find Next	بحث عن التالي
+	Find:	بحث:
+	Fine Dots	نقاط دقيقة
+	Finish	إنهاء
+	Fit in View	ملاءمة في العرض
+	Fixed	ثابت
+	Flash	فلاش
+	Flip	قلب
+	Focus	التركيز
+	Font Size	حجم الخط
+	Fractions	كسور
+	Frame	إطار
+	Free	حر
+	Free Transform	تحويل حر
+	French	الفرنسية
+	Frequency	التردد
+	Frosted	مصنفر
+	Full	كامل
+	Full Screen Mode	وضع ملء الشاشة
+	Functions	الوظائف
+	Gamma	غاما
+	Gamma Correction	تصحيح غاما
+	Gamut Warning	تحذير النطاق اللوني
+	Gaussian Blur	تمويه غاوسي
+	Gaussian Blur…	ضبابية غاوسية…
+	General…	عام…
+	Generate	توليد
+	German	الألمانية
+	GitHub	GitHub
+	Glass	زجاجي
+	Glow	توهج
+	Glow Brightness	سطوع التوهج
+	Glow Size	حجم التوهج
+	Glyphs	الرموز
+	Good	جيد
+	Gradient Tool	أداة التدرج
+	Gradients	التدرجات
+	Grain	حبيبات
+	Grain Type	نوع التحبب
+	Graininess	التحبب
+	Grainy Dots	نقاط حبيبية
+	Graphics	الرسومات
+	Gray Gamma 2.2	رمادي غاما 2.2
+	Grid	شبكة
+	Grid Size:	حجم الشبكة:
+	Gridline every	خط الشبكة كل
+	Group with	تجميع مع
+	Groups	المجموعات
+	Grout Width	عرض الفواصل
+	Guides	أدلة
+	Halftone Pattern	نقشة أنصاف الألوان
+	Hand	يد
+	Hand Tool	أداة اليد
+	Hard	صلب
+	Hard Light	ضوء قاسٍ
+	Hard Mix	مزج قاسٍ
+	Heart	قلب
+	Hexagon	سداسي
+	Hidden	مخفي
+	Hide	إخفاء
+	Hide Grid	إخفاء الشبكة
+	High Pass	تمرير عالي (High Pass)
+	Highlight Area	منطقة الإبراز
+	Highlights	الإضاءات
+	Hindi	الهندية
+	Histogram	مدرج تكراري
+	Hollow	مجوّف
+	Hue	تدرج لوني
+	Hue Shift	إزاحة تدرج اللون
+	Hue/Saturation…	درجة اللون/التشبع…
+	Hyphenation	الوصل بالمكspace
+	Ignore	تجاهل
+	Ignore All	تجاهل الكل
+	Image Size	حجم الصورة
+	Import…	استيراد…
+	Inches	بوصة
+	Increase Font Size	تكبير حجم الخط
+	Inflate	نفخ
+	Info	معلومات
+	Inner Glow…	توهج داخلي…
+	Input:	الإدخال:
+	Inside	داخل
+	Inspect Document	فحص المستند
+	Install Plug-in	تثبيت ملحق
+	Install Plug-in…	تثبيت مكون إضافي…
+	Intensity	الشدة
+	Interface	الواجهة
+	Interlaced	متشابك
+	Interpolation	الاستيفاء
+	Invert Mask	عكس القناع
+	Italian	الإيطالية
+	Japanese	اليابانية
+	Justification	الضبط
+	Keep:	الاحتفاظ بـ:
+	Kerning	تقارب الأحرف
+	Keyboard Shortcuts	اختصارات لوحة المفاتيح
+	Keyboard Shortcuts…	اختصارات لوحة المفاتيح…
+	Kind	النوع
+	Korean	الكورية
+	Lab	Lab
+	Language Options	خيارات اللغة
+	Language:	اللغة:
+	Large	كبير
+	Lasso	الحبل
+	Lasso Tool	أداة الحبل
+	Layout:	التخطيط:
+	Leading	تباعد الأسطر
+	Left Diagonal	قطري لليسار
+	Left to Right	من اليسار إلى اليمين
+	Length:	الطول:
+	Lens Flare	توهج العدسة
+	Less	أقل
+	Letter	Letter
+	Level	المستوى
+	Level 1	المستوى 1
+	Level 2	المستوى 2
+	Level 3	المستوى 3
+	Level 4	المستوى 4
+	Levels	مستويات
+	Levels…	المستويات…
+	Libraries	المكتبات
+	Library	المكتبة
+	Light Blue	أزرق فاتح
+	Light Direction	اتجاه الضوء
+	Light Gray	رمادي فاتح
+	Light Intensity	شدة الإضاءة
+	Light Theme	سمة فاتحة
+	Light Type	نوع الإضاءة
+	Lighten	تفتيح
+	Lighter Color	لون أفتح
+	Lighting	الإضاءة
+	Lighting Effects	تأثيرات الإضاءة
+	Lightness	الإضاءة
+	Linear Burn	حرق خطي
+	Linear Gradient	تدرج خطي
+	Linear Light	ضوء خطي
+	Lines	خطوط
+	Links	الارتباطات
+	List View	عرض القائمة
+	Location:	الموقع:
+	Lock Guides	قفل الأدلة
+	Lock Slices	قفل الشرائح
+	Long Lines	خطوط طويلة
+	Long Strokes	ضربات طويلة
+	lowercase	أحرف صغيرة
+	Luminance	اللمعان
+	Luminosity	الإضاءة
+	Magic Wand Tool	أداة العصا السحرية
+	Mask	قناع
+	Masks	أقنعة
+	Matte	قناع خفاء
+	Median	الوسيط الحسابي
+	Medium Dots	نقاط متوسطة
+	Medium Gray	رمادي متوسط
+	Medium Lines	خطوط متوسطة
+	Merge	دمج
+	Merge Layers	دمج الطبقات
+	Mesh	شبكة
+	Message:	الرسالة:
+	Method	الطريقة
+	Method:	الطريقة:
+	Mezzotint	ميزوتينت
+	Mezzotint…	ميزوتينت…
+	Middle	المنتصف
+	Midtones	الدرجات المتوسطة
+	Millimeters	مليمتر
+	Missing	مفقود
+	Mode	الوضع
+	Mode:	الوضع:
+	Modern	حديث
+	Monitor RGB	RGB الشاشة
+	Mono	أحادي
+	Monochrome	أحادي اللون
+	Mosaic	فسيفساء
+	Mosaic Tiles	بلاط فسيفساء
+	Motion	الحركة
+	Move Down	نقل لأسفل
+	Move Panel	تحريك اللوحة
+	Move Up	نقل لأعلى
+	Multiply	ضرب
+	Navigation	التنقل
+	Navigator	الملاح
+	Neon Glow	توهج نيون
+	New Document	مستند جديد
+	New document	مستند جديد
+	New from Template	جديد من قالب
+	New Group	مجموعة جديدة
+	New Guide	دليل جديد
+	New Layer…	طبقة جديدة…
+	New Style…	نمط جديد…
+	New Swatch…	عينة لون جديدة…
+	New Window	نافذة جديدة
+	New Workspace	مساحة عمل جديدة
+	New Workspace…	مساحة عمل جديدة…
+	New…	جديد…
+	Next Appearance Mode	وضع المظهر التالي
+	Next Page	الصفحة التالية
+	No Color	بلا لون
+	No Dither	بلا ترقيش
+	No Document	لا يوجد مستند
+	No document	لا يوجد مستند
+	No document open	لا يوجد مستند مفتوح
+	No matching commands	لا توجد أوامر مطابقة
+	No Selection	لا يوجد تحديد
+	Noise	ضوضاء
+	Nonbreaking Space	مسافة غير منقسمة
+	Normal	عادي
+	NTSC Colors	ألوان NTSC
+	Octagon	ثماني
+	Odd Fields	حقول فردية
+	Offline	غير متصل
+	Offset:	الإزاحة:
+	Omit	حذف
+	Only Web Colors	ألوان الويب فقط
+	OpenType	OpenType
+	Optimized	محسّن
+	Ordinals	أرقام ترتيبية
+	Orientation	الاتجاه
+	Other	أخرى
+	Outer Glow…	توهج خارجي…
+	Output:	الإخراج:
+	Outside	خارج
+	Package…	تجميع الحزمة…
+	Page {page} of {pages}	الصفحة {page} من {pages}
+	Painting	الرسم
+	Panel	اللوحة
+	Panel menu	قائمة اللوحة
+	Panel Options…	خيارات اللوحة…
+	Paper	الورق
+	Paragraph	فقرة
+	Paragraph Styles	أنماط الفقرات
+	Paste Special	لصق خاص
+	Patchwork	ترقيع
+	Path:	المسار:
+	Pattern Type	نوع النقش
+	Pause	إيقاف مؤقت
+	Pen	القلم
+	Pen Tool	أداة القلم
+	Pencil	قلم رصاص
+	Pencil Tool	أداة القلم الرصاص
+	Pentagon	خماسي
+	Performance	الأداء
+	Perspective	منظور
+	Photocopy	نسخ ضوئي
+	Picas	بيكا
+	Pin Light	ضوء دبوس
+	Pixel	بكسل
+	Pixelate	بكسلة
+	Pixels	بكسل
+	Play	تشغيل
+	Plug-ins	المكونات الإضافية
+	Pointillize	تنقيط
+	Pointillize…	تنقيط…
+	Points	نقطة
+	Polygon Tool	أداة المضلع
+	Portuguese	البرتغالية
+	Position:	الموضع:
+	Postcard	بطاقة بريدية
+	Poster Edges	حواف ملصق
+	Posterization	تقليص الألوان
+	Posterize	تقليل درجات اللون
+	Preserve	الاحتفاظ
+	Preserve Luminosity	الحفاظ على اللمعان
+	Preset	إعداد مسبق
+	Preset Manager	مدير الإعدادات المسبقة
+	Preset:	الإعداد المسبق:
+	Presets	إعدادات مسبقة
+	Presets:	الإعدادات المسبقة:
+	Press keys…	اضغط المفاتيح…
+	Pressure	الضغط
+	Previous Page	الصفحة السابقة
+	Printer	الطابعة
+	Profile	ملف التعريف
+	Progressive	تدريجي
+	Proof Setup	إعداد المعاينة الطباعية
+	Public Domain	ملكية عامة
+	Punctuation	علامات الترقيم
+	Quick Actions	إجراءات سريعة
+	Radial	شعاعي
+	Radial Blur	تمويه شعاعي
+	Radial Blur…	ضبابية شعاعية…
+	Radial Gradient	تدرج شعاعي
+	Radius:	نصف القطر:
+	Random	عشوائي
+	Range	نطاق
+	Range:	النطاق:
+	Rasterize	تنقيط
+	Ratio	النسبة
+	Rays	أشعة
+	Recent Colors	الألوان الأخيرة
+	Recent Files	الملفات الأخيرة
+	Rectangle Tool	أداة المستطيل
+	Reduce Noise	تقليل التشويش
+	Refine	تحسين
+	Reflected	منعكس
+	Regular	عادي
+	Relative Colorimetric	قياس لوني نسبي
+	Relaxed	مريح
+	Relief	نقش بارز
+	Remove Background	إزالة الخلفية
+	Remove from favorites	إزالة من المفضلة
+	Rename Group…	إعادة تسمية المجموعة…
+	Rename Style	إعادة تسمية النمط
+	Rename…	إعادة التسمية…
+	Repeat	تكرار
+	Replace:	استبدال:
+	Report an Issue…	الإبلاغ عن مشكلة…
+	Reselect	إعادة التحديد
+	Reset	إعادة ضبط
+	Reset Preferences	إعادة تعيين التفضيلات
+	Reset…	إعادة تعيين…
+	Result	النتيجة
+	Resume	استئناف
+	RGB	RGB
+	RGB Color	ألوان RGB
+	RGB:	RGB:
+	Right Diagonal	قطري لليمين
+	Right:	يمين:
+	Rounded Rectangle	مستطيل مستدير الزوايا
+	Roundness	الاستدارة
+	Roundness:	الاستدارة:
+	Ruler	المسطرة
+	Rulers	مساطر
+	Rulers & Grids	المساطر والشبكات
+	Russian	الروسية
+	Sample Size	حجم العينة
+	Sandstone	حجري رملي
+	Saturation	التشبع
+	Save a Copy	حفظ نسخة
+	Save a Copy…	حفظ نسخة…
+	Save as Template	حفظ كقالب
+	Save as Template…	حفظ كقالب…
+	Save As…	حفظ باسم…
+	Save Preset…	حفظ الإعداد المسبق…
+	Save Selection	حفظ التحديد
+	Save Selection…	حفظ التحديد…
+	Saved	محفوظ
+	Save…	حفظ…
+	Scale:	التحجيم:
+	Scaling	التحجيم
+	Scratch Disks	أقراص التخزين المؤقت
+	Scratch Disks…	أقراص التخزين المؤقت…
+	Screen	شاشة
+	Screen Mode	وضع الشاشة
+	Segments	الأجزاء
+	Select:	التحديد:
+	Selection Tool	أداة التحديد
+	Selective	انتقائي
+	Send Backward	إرسال للخلف
+	Set	تعيين
+	Set as Default	تعيين كافتراضي
+	Set:	المجموعة:
+	Settings:	الإعدادات:
+	Settings…	إعدادات…
+	Shadow	الظل
+	Shadows	ظلال
+	Shape	الشكل
+	Shape Effects	تأثيرات الشكل
+	Shape:	الشكل:
+	Shapes	الأشكال
+	Sharpen	توضيح
+	Sharpness	الحدة
+	Shift	Shift
+	Short Lines	خطوط قصيرة
+	Short Strokes	ضربات قصيرة
+	Shortcut	اختصار
+	Shortcuts	الاختصارات
+	Show Grid	إظهار الشبكة
+	Show Guides	إظهار الأدلة
+	Show in Folder	إظهار في المجلد
+	Show Mask	إظهار القناع
+	Show Mesh	إظهار الشبكة
+	Show Rulers	إظهار المساطر
+	Show rulers	إظهار المساطر
+	Show Tool Tips	إظهار تلميحات الأدوات
+	Sides:	الأضلاع:
+	Simplify	تبسيط
+	Size:	الحجم:
+	Sketch	رسم تخطيطي
+	Skew	إمالة
+	Slice	شريحة
+	Slice Options	خيارات الشريحة
+	Slice Options…	خيارات الشريحة…
+	Slice Tool	أداة الشريحة
+	Slices	الشرائح
+	Small	صغير
+	Small Caps	أحرف استهلالية صغيرة
+	Smart Blur	تمويه ذكي
+	Smart Blur…	ضبابية ذكية…
+	Smart Guides	خطوط التوجيه الذكية
+	Smart quotes	علامات اقتباس ذكية
+	Smoothness	النعومة
+	Snap to Grid	الالتقاط بالشبكة
+	Soft	ناعم
+	Soft Light	ضوء ناعم
+	Soften	تنعيم
+	Softness	النعومة
+	Solarize	تشميس
+	Source code on GitHub	الشيفرة المصدرية على GitHub
+	Spaces	المسافات
+	Spacing	التباعد
+	Spacing:	التباعد:
+	Spanish	الإسبانية
+	Spatter	تناثر
+	Speckle	تبقيع
+	Speed	السرعة
+	Spelling	الإملاء
+	Spherize	تكويك
+	Spot Color	لون موضعي
+	Spray Radius	نصف قطر الرش
+	Square Size	حجم المربع
+	sRGB IEC61966-2.1	sRGB IEC61966-2.1
+	Stacked	مكدّس
+	Stained Glass	زجاج معشق
+	Standard Ligatures	حروف مركبة قياسية
+	Start at:	البدء عند:
+	Statistics	الإحصائيات
+	Stippled	منقط
+	Stop	إيقاف
+	Strength	القوة
+	Stroke	حد
+	Stroke Color	لون الحد
+	Stroke Length	طول الضربة
+	Stroke Options	خيارات الحدود
+	Stroke:	حدود:
+	Studio	Studio
+	Style:	النمط:
+	Styles	الأنماط
+	Stylize	أسلبة
+	Subdivisions	التقسيمات الفرعية
+	Subscript	نص منخفض
+	Subtitle	العنوان الفرعي
+	Sumi-e	سومي-إي
+	Superscript	نص مرتفع
+	Swatches	عينات الألوان
+	Symbol	رمز
+	Symbols	الرموز
+	Sync with system	المزامنة مع النظام
+	Tab	Tab
+	Tabs	مواضع الجدولة
+	Taper	التناقص التدريجي
+	Target	الهدف
+	Target:	الهدف:
+	Temperature	درجة الحرارة
+	Templates	قوالب
+	Text color	لون النص
+	Text:	النص:
+	Texture	الملمس
+	Threshold	العتبة
+	Tile	تجانب
+	Tile Size	حجم البلاطة
+	Tilt	إمالة
+	Timecode	الرمز الزمني
+	Timeline	خط زمني
+	Tint	صبغة
+	Tint Color	لون الصبغة
+	Tolerance	التفاوت
+	Tolerance:	التفاوت:
+	Toolbars	أشرطة الأدوات
+	Top Left	أعلى اليسار
+	Top Right	أعلى اليمين
+	Top:	أعلى:
+	Total:	الإجمالي:
+	Tracking	التتبع
+	Transform	تحويل
+	Transparent	شفاف
+	Trap…	حصر الألوان…
+	Triangle	مثلث
+	Turbulent	مضطرب
+	Twirl	دوامة
+	Twist	لف
+	Type Tool	أداة الكتابة
+	Type:	النوع:
+	Type…	النص…
+	Typing	الكتابة
+	Uniform	منتظم
+	Unsaved changes	تغييرات غير محفوظة
+	Unsharp Mask	قناع التوضيح
+	Untitled	بدون عنوان
+	Updates	التحديثات
+	UPPERCASE	أحرف كبيرة
+	Use Default	استخدام الافتراضي
+	Vertical Alignment	المحاذاة العمودية
+	Vertical Type Tool	أداة النص العمودي
+	Very High	عالٍ جدًا
+	Vibrance	الحيوية
+	Video	فيديو
+	Violet	بنفسجي
+	Visibility	الرؤية
+	Vivid Light	ضوء زاهي
+	Voice	الصوت
+	W:	العرض:
+	Warp	التواء
+	Wave	موجة
+	Wave…	موجة…
+	Web	الويب
+	Website	الموقع الإلكتروني
+	Weight	الوزن
+	Wet	رطب
+	White Intensity	كثافة الأبيض
+	White Is High	الأبيض يمثل الارتفاع
+	Whites	درجات البياض
+	Width and Height	العرض والارتفاع
+	Windows	Windows
+	Working CMYK	مساحة عمل CMYK
+	Workspace	مساحة العمل
+	Workspaces	مساحات العمل
+	Zoom Tool	أداة التكبير/التصغير
+unit	{n} B	{n} ب
+unit	{n} GB	{n} غ.ب
+unit	{n} GiB	{n} غ.ب.ث
+@plural	{n} item|{n} items	{n} عنصر|{n} عنصر|{n} عنصران|{n} عناصر|{n} عنصرًا|{n} عنصر
+unit	{n} KB	{n} ك.ب
+unit	{n} KiB	{n} ك.ب.ث
+@plural	{n} Layer|{n} Layers	{n} طبقة|{n} طبقة|{n} طبقتان|{n} طبقات|{n} طبقةً|{n} طبقة
+unit	{n} MB	{n} م.ب
+unit	{n} MiB	{n} م.ب.ث
+@plural	{n} step|{n} steps	{n} خطوة|{n} خطوة|{n} خطوتان|{n} خطوات|{n} خطوة|{n} خطوة
+unit	{n} TB	{n} ت.ب
+unit	{n} TiB	{n} ت.ب.ث
+	● Recording	● قيد التسجيل

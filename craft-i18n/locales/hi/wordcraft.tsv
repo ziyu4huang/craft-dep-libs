@@ -1,0 +1,2977 @@
+# हिन्दी (hi) interface catalog for WordCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	(All)	(सभी)
+	(no style)	(कोई शैली नहीं)
+	(no suggestions)	(कोई सुझाव नहीं)
+	(normal text)	(सामान्य टेक्स्ट)
+	(not matched)	(मेल नहीं खाया)
+	(picture or object)	(चित्र या ऑब्जेक्ट)
+	0 or More Characters	0 या अधिक वर्ण
+	1. Formatting restrictions	1. फ़ॉर्मेटिंग प्रतिबंध
+	1.5 Line Spacing	1.5 पंक्ति-अंतर
+	1/4 Em Space	1/4 एम स्पेस
+	1×2 Empty Matrix	1×2 खाली मैट्रिक्स
+	1×3 Empty Matrix	1×3 खाली मैट्रिक्स
+	2. Editing restrictions	2. एडिटिंग प्रतिबंध
+	2×1 Empty Matrix	2×1 खाली मैट्रिक्स
+	2×2 Determinant	2×2 सारणिक
+	2×2 Empty Matrix	2×2 खाली मैट्रिक्स
+	2×2 Identity Matrix	2×2 तत्समक मैट्रिक्स
+	2×2 Identity Matrix (sparse)	2×2 तत्समक मैट्रिक्स (विरल)
+	2×2 Matrix in Brackets	2×2 मैट्रिक्स, कोष्ठक में
+	2×2 Matrix in Double Bars	2×2 मैट्रिक्स, दोहरी खड़ी रेखाओं में
+	2×2 Matrix in Parentheses	2×2 मैट्रिक्स, गोल कोष्ठक में
+	2×3 Empty Matrix	2×3 खाली मैट्रिक्स
+	3. Start enforcement	3. लागू करना शुरू करें
+	3×1 Empty Matrix	3×1 खाली मैट्रिक्स
+	3×2 Empty Matrix	3×2 खाली मैट्रिक्स
+	3×3 Empty Matrix	3×3 खाली मैट्रिक्स
+	3×3 Identity Matrix	3×3 तत्समक मैट्रिक्स
+	3×3 Identity Matrix (sparse)	3×3 तत्समक मैट्रिक्स (विरल)
+	<< Less	<< कम
+	<< Remove	<< हटाएँ
+	a drawing canvas can't be ungrouped	ड्रॉइंग कैनवास का ग्रुप नहीं हटाया जा सकता
+	a drawing canvas can't go inside a text box	ड्रॉइंग कैनवास टेक्स्ट बॉक्स के अंदर नहीं जा सकता
+	A file dialog is already open.	एक फ़ाइल डायलॉग पहले से खुला है।
+	A free, open-source word processor written from scratch in Rust.\nPart of the Crafting Apps from the ArtCraft team.	Rust में शुरू से लिखा गया एक मुफ़्त, ओपन-सोर्स वर्ड प्रोसेसर।\nArtCraft टीम के Crafting Apps का हिस्सा।
+	a group holding Word ink can't be ungrouped yet	Word इंक वाले ग्रुप को अभी ग्रुप-मुक्त नहीं किया जा सकता
+	A mail merge field	मेल मर्ज फ़ील्ड
+	A numbered sequence (figures, tables…)	क्रमांकित क्रम (चित्र, तालिकाएँ…)
+	A password is required to open this document.	यह दस्तावेज़ खोलने के लिए पासवर्ड चाहिए।
+	A table of contents	विषय-सूची
+	About WordCraft	WordCraft के बारे में
+	Above Chart	चार्ट के ऊपर
+	Above the item	आइटम के ऊपर
+	Above/below	ऊपर/नीचे
+	Absolute value cases	निरपेक्ष मान की स्थितियाँ
+	Accent	एक्सेंट
+	Accent Gradient	एक्सेंट ग्रेडिएंट
+	Accent with Reflection	प्रतिबिंब के साथ एक्सेंट
+	Accent {n}	एक्सेंट {n}
+	Accents	एक्सेंट
+	Accept	स्वीकार करें
+	Accept All Changes	सभी परिवर्तन स्वीकार करें
+	Accept All Changes and Stop Tracking	सभी परिवर्तन स्वीकार करें और ट्रैक करना बंद करें
+	Accept and Move to Next	स्वीकार करें और अगले पर जाएँ
+	Accept This Change	यह परिवर्तन स्वीकार करें
+	Accessed on	देखने की तिथि
+	Accessibility Pane	सुगम्यता फलक
+	Account	खाता
+	Acute	तीव्र चिह्न
+	Add >>	जोड़ें >>
+	Add a Table	तालिका जोड़ें
+	Add at least one field.	कम से कम एक फ़ील्ड जोड़ें।
+	Add Chart Element	चार्ट तत्व जोड़ें
+	Add Condition	शर्त जोड़ें
+	Add Field	फ़ील्ड जोड़ें
+	Add Font…	फ़ॉन्ट जोड़ें…
+	Add gradient stop	ग्रेडिएंट स्टॉप जोड़ें
+	Add line numbering	पंक्ति क्रमांकन जोड़ें
+	Add New Source…	नया स्रोत जोड़ें…
+	Add Object to Selection	ऑब्जेक्ट को चयन में जोड़ें
+	Add Pen	पेन जोड़ें
+	Add Row	पंक्ति जोड़ें
+	Add Series	सीरीज़ जोड़ें
+	Add Shape	आकृति जोड़ें
+	Add Space Before Paragraph	अनुच्छेद से पहले स्पेस जोड़ें
+	Add space between Asian and Latin text	एशियाई और लैटिन टेक्स्ट के बीच स्पेस जोड़ें
+	Add space between Asian text and numbers	एशियाई टेक्स्ट और अंकों के बीच स्पेस जोड़ें
+	Add tab stop at:	यहाँ टैब स्टॉप जोड़ें:
+	Add Text	टेक्स्ट जोड़ें
+	Add the chapter number	अध्याय संख्या जोड़ें
+	Add to Document	दस्तावेज़ में जोड़ें
+	Add to Quick Access Toolbar	क्विक एक्सेस टूलबार में जोड़ें
+	Add to Style Gallery	शैली गैलरी में जोड़ें
+	Add whether it is above or below	ऊपर है या नीचे, यह जोड़ें
+	Add/Edit\nBibliography	ग्रंथसूची\nजोड़ें/एडिट करें
+	Add/Edit\nCitation	उद्धरण\nजोड़ें/एडिट करें
+	Add\nNote	नोट\nजोड़ें
+	Add\nPen	पेन\nजोड़ें
+	Add\nShape	आकृति\nजोड़ें
+	Added 1 font	1 फ़ॉन्ट जोड़ा गया
+	Added Fonts	जोड़े गए फ़ॉन्ट
+	Added {n} fonts	{n} फ़ॉन्ट जोड़े गए
+	Address	पता
+	Address Block	पता ब्लॉक
+	Address labels	पता लेबल
+	Address:	पता:
+	Address\nBlock	पता\nब्लॉक
+	Advanced Find	उन्नत खोज
+	Advanced Find…	उन्नत खोज…
+	Advanced Properties…	उन्नत गुण…
+	After:	बाद में:
+	Agents	एजेंट
+	Agents connected to WordCraft can show you messages through the Assistant. Muted, they're told you'd rather not.	WordCraft से जुड़े एजेंट असिस्टेंट के ज़रिए आपको संदेश दिखा सकते हैं। म्यूट करने पर उन्हें बताया जाता है कि आप संदेश नहीं चाहते।
+	Ah, Latin. The language of deadlines.	अच्छा, लैटिन। डेडलाइन की भाषा।
+	Ah, the editing phase. My favourite. Very decisive.	अच्छा, एडिटिंग का दौर। मेरा पसंदीदा। बड़े फ़ैसलों वाला।
+	Align Bottom Center	नीचे बीच में संरेखित करें
+	Align Bottom Left	नीचे बाएँ संरेखित करें
+	Align Bottom Right	नीचे दाएँ संरेखित करें
+	Align Center	बीच में संरेखित करें
+	Align Center Left	बीच में बाएँ संरेखित करें
+	Align Center Right	बीच में दाएँ संरेखित करें
+	Align Top Center	ऊपर बीच में संरेखित करें
+	Align Top Left	ऊपर बाएँ संरेखित करें
+	Align Top Right	ऊपर दाएँ संरेखित करें
+	Aligned at:	यहाँ संरेखित:
+	All - Linear	सभी - रैखिक
+	All - Professional	सभी - प्रोफ़ेशनल
+	All Borders	सभी बॉर्डर
+	All caps	सभी बड़े अक्षर
+	All Commands	सभी कमांड
+	All documents based on the Normal template?	Normal टेम्पलेट पर आधारित सभी दस्तावेज़?
+	All Fonts	सभी फ़ॉन्ट
+	All Levels	सभी स्तर
+	All Markup	सभी मार्कअप
+	All pages in the range	रेंज के सभी पृष्ठ
+	All symbol sets	सभी सिंबल सेट
+	All system fonts are already available.	सिस्टम के सभी फ़ॉन्ट पहले से उपलब्ध हैं।
+	Allow hanging punctuation	लटकते विराम-चिह्नों की अनुमति दें
+	Allow Latin text to wrap in the middle of a word	लैटिन टेक्स्ट को शब्द के बीच में रैप होने दें
+	Allow line breaks	पंक्ति ब्रेक की अनुमति दें
+	Allow row to break across pages	पंक्ति को पृष्ठों में टूटने दें
+	Alphabetical	वर्णानुक्रम
+	Alt Text	वैकल्पिक टेक्स्ट
+	Alt text	वैकल्पिक टेक्स्ट
+	Alt Text Pane	वैकल्पिक टेक्स्ट फलक
+	Alt\nText	वैकल्पिक\nटेक्स्ट
+	an agent	एक एजेंट
+	And	और
+	Angle Brackets	कोण कोष्ठक
+	Angle Brackets with Separator	विभाजक के साथ कोण कोष्ठक
+	Angle Brackets with Two Separators	दो विभाजकों के साथ कोण कोष्ठक
+	Animate the caret (it glides and fades)	कैरेट को एनिमेट करें (यह सरकता और फीका होता है)
+	Animation effects:	एनिमेशन इफ़ेक्ट:
+	Annotation Reference	टिप्पणी संदर्भ
+	Annotation Subject	टिप्पणी विषय
+	Annotation Text	टिप्पणी टेक्स्ट
+	Annoying	परेशान करने वाला
+	Another file	दूसरी फ़ाइल
+	Any Character	कोई भी वर्ण
+	Any Digit	कोई भी अंक
+	Any field	कोई भी फ़ील्ड
+	Any Letter	कोई भी अक्षर
+	Anyone can open this document. Encrypt it with a password to keep it private.	कोई भी यह दस्तावेज़ खोल सकता है। इसे निजी रखने के लिए पासवर्ड से एन्क्रिप्ट करें।
+	Anyone who opens the document will need this password.	दस्तावेज़ खोलने वाले हर व्यक्ति को यह पासवर्ड चाहिए होगा।
+	Apply as you type	टाइप करते समय लागू करें
+	Apply Asian line-breaking rules (kinsoku)	एशियाई पंक्ति-विभाजन नियम लागू करें (kinsoku)
+	Apply Character Style	वर्ण शैली लागू करें
+	Apply formatting to:	फ़ॉर्मेटिंग यहाँ लागू करें:
+	Apply Style	शैली लागू करें
+	Apply Styles	शैलियाँ लागू करें
+	Arabic	अरबी
+numerals	Arabic	अरबी
+	Arch Down	नीचे की ओर मेहराब
+	Arch Up	ऊपर की ओर मेहराब
+	Area	एरिया
+	Arrange All	सभी व्यवस्थित करें
+	Arrange\nAll	सभी\nव्यवस्थित करें
+	Article I.	अनुच्छेद I.
+	Artistic Effects	कलात्मक इफ़ेक्ट
+	As Recommended	सुझाव के अनुसार
+	As you type	टाइप करते समय
+	ASAP	जल्द से जल्द
+	Asian text font:	एशियाई टेक्स्ट फ़ॉन्ट:
+	Asian Typography	एशियाई टाइपोग्राफ़ी
+	Assistant	असिस्टेंट
+	Assistant Suggestions	असिस्टेंट के सुझाव
+	At least	कम से कम
+	At least {n}	कम से कम {n}
+	Atmosphere	वायुमंडल
+	Attach Template	टेम्पलेट संलग्न करें
+	Attach…	संलग्न करें…
+	Auto orientation	स्वचालित दिशा
+	AutoCorrect	ऑटोकरेक्ट
+	AutoCorrect Options	ऑटोकरेक्ट विकल्प
+	AutoFit	ऑटोफ़िट
+	AutoFit behavior	ऑटोफ़िट व्यवहार
+	AutoFit Column by Double-Clicking	डबल-क्लिक से कॉलम ऑटोफ़िट करें
+	AutoFit Contents	सामग्री के अनुसार ऑटोफ़िट
+	AutoFit to contents	सामग्री के अनुसार ऑटोफ़िट
+	AutoFit to window	विंडो के अनुसार ऑटोफ़िट
+	AutoFit Window	विंडो के अनुसार ऑटोफ़िट
+	AutoFormat As You Type	टाइप करते समय ऑटोफ़ॉर्मेट
+	Automatic	स्वचालित
+	Automatic ({language})	स्वचालित ({language})
+	Automatic ({region})	स्वचालित ({region})
+	Automatic bulleted lists	स्वचालित बुलेट सूचियाँ
+	Automatic follows your system's language. Menus and commands change; your documents don't.	स्वचालित आपके सिस्टम की भाषा अपनाता है। मेनू और कमांड बदलते हैं; आपके दस्तावेज़ नहीं।
+	Automatic numbered lists	स्वचालित क्रमांकित सूचियाँ
+	Automatic Table 1 (3 levels)	स्वचालित तालिका 1 (3 स्तर)
+	Automatic Table 2 (2 levels)	स्वचालित तालिका 2 (2 स्तर)
+	Automatically add words to list (First Letter)	शब्दों को सूची में अपने-आप जोड़ें (पहला अक्षर)
+	Automatically add words to list (INitial CAps)	शब्दों को सूची में अपने-आप जोड़ें (शुरू के दो बड़े अक्षर)
+	Automatically hyphenate document	दस्तावेज़ में अपने-आप हाइफ़नेशन करें
+	Automatically Update Document Styles	दस्तावेज़ शैलियाँ अपने-आप अपडेट करें
+	Automatically update document styles	दस्तावेज़ शैलियाँ अपने-आप अपडेट करें
+	AutoSave	ऑटोसेव
+	AutoSave documents you have saved in WordCraft	WordCraft में सहेजे गए दस्तावेज़ों को ऑटोसेव करें
+	AutoSave failed: {error}. Save the document to turn AutoSave back on.	ऑटोसेव विफल: {error}। ऑटोसेव फिर से चालू करने के लिए दस्तावेज़ सहेजें।
+	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	ब्राउज़र में ऑटोसेव उपलब्ध नहीं है: यह आपकी फ़ाइलों में नहीं लिख सकता। सहेजें एक कॉपी डाउनलोड करता है।
+	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	ऑटोसेव केवल .docx, .odt और .rtf फ़ाइलें रखता है; {name} सारी फ़ॉर्मेटिंग नहीं रख सकती। ऑटोसेव चालू करने के लिए .docx के रूप में सहेजें।
+	AutoSave saves every change to the file (needs a saved document)	ऑटोसेव हर परिवर्तन को फ़ाइल में सहेजता है (सहेजा गया दस्तावेज़ चाहिए)
+	AutoSave writes your changes to the file a moment after you stop typing.	टाइप करना रोकने के कुछ पल बाद ऑटोसेव आपके परिवर्तन फ़ाइल में लिख देता है।
+	AutoText	ऑटोटेक्स्ट
+	Balloons	बैलून
+	Banded Columns	बैंडेड कॉलम
+	Banded Rows	बैंडेड पंक्तियाँ
+	Bar	बार
+	Base text:	मूल टेक्स्ट:
+	Based on: {style}	आधारित: {style}
+	Baseline Dots	बेसलाइन बिंदु
+	Basic Cycle	बुनियादी चक्र
+	Basic List	बुनियादी सूची
+	Basic Math	बुनियादी गणित
+	Basic Matrix	बुनियादी मैट्रिक्स
+	Basic Process	बुनियादी प्रक्रिया
+	Basic Pyramid	बुनियादी पिरामिड
+	Basic Radial	बुनियादी रेडियल
+	Basic Venn	बुनियादी वेन
+	Bayes' rule	बेयस का नियम
+	Before:	पहले:
+	Beginning of Word	शब्द की शुरुआत
+	Behind Text	टेक्स्ट के पीछे
+	Below text	टेक्स्ट के नीचे
+	Below the item	आइटम के नीचे
+	Between	बीच में
+	Bibliography	ग्रंथसूची
+	Binomial Coefficient	द्विपद गुणांक
+	Binomial Coefficient (angle)	द्विपद गुणांक (कोण)
+	Binomial Coefficient with Angle Brackets	कोण कोष्ठक के साथ द्विपद गुणांक
+	Binomial expansion of (x+a)ⁿ	(x+a)ⁿ का द्विपद प्रसार
+	Blank	खाली
+	Blank (Three Columns)	खाली (तीन कॉलम)
+	Blank document	खाली दस्तावेज़
+	Blank Page	खाली पृष्ठ
+	Block\nAuthors	लेखकों को\nब्लॉक करें
+	Blue:	नीला:
+	Body Text	मुख्य टेक्स्ट
+	Body text in a short paragraph to show spacing.	स्पेसिंग दिखाने के लिए छोटे अनुच्छेद में मुख्य टेक्स्ट।
+	Bold choice. Ctrl+Z is right there if you need it.	साहसी फ़ैसला। ज़रूरत हो तो Ctrl+Z पास ही है।
+	Book	पुस्तक
+	Book Title	पुस्तक शीर्षक
+	Book title	पुस्तक शीर्षक
+	Bookmark	बुकमार्क
+	Bookmark name:	बुकमार्क का नाम:
+	Bookmark text	बुकमार्क टेक्स्ट
+	Bookmarks	बुकमार्क
+	Border lines	बॉर्डर रेखाएँ
+	Border Painter	बॉर्डर पेंटर
+	Border\nPainter	बॉर्डर\nपेंटर
+	Borders and Shading	बॉर्डर और छायांकन
+	Borders and Shading…	बॉर्डर और छायांकन…
+	Both Sides	दोनों तरफ़
+	Bottom Border	नीचे का बॉर्डर
+	Bottom Left Cell	नीचे बायाँ सेल
+	Bottom Margin	नीचे का हाशिया
+	Bottom of Page	पृष्ठ के नीचे
+	Bottom Right Cell	नीचे दायाँ सेल
+	Box	बॉक्स
+	Boxed Formula	बॉक्स में सूत्र
+	Boxed Formula (example)	बॉक्स में सूत्र (उदाहरण)
+	Boxed Formulas	बॉक्स में सूत्र
+	Braces	मझले कोष्ठक
+	Braces with Separator	विभाजक के साथ मझले कोष्ठक
+	Bracket	ब्रैकेट
+	Brackets	कोष्ठक
+	Brackets with Separators	विभाजकों के साथ कोष्ठक
+	Break Link	लिंक तोड़ें
+	Breaks	ब्रेक
+	Breve	ब्रेव
+	Bright Green	चमकीला हरा
+	Brighter +20%	अधिक चमकीला +20%
+	Brightness, contrast and sharpness	चमक, कंट्रास्ट और शार्पनेस
+	Browse in WordCraft…	WordCraft में ब्राउज़ करें…
+	Building Block Gallery Content Control	बिल्डिंग ब्लॉक गैलरी कंटेंट कंट्रोल
+	Built-In	बिल्ट-इन
+	Built-in style	बिल्ट-इन शैली
+	Built-in styles can't be deleted.	बिल्ट-इन शैलियाँ हटाई नहीं जा सकतीं।
+	Bullet Library	बुलेट लाइब्रेरी
+	Bullets	बुलेट
+	By author	लेखक द्वारा
+	Calendar	कैलेंडर
+	Can't be deleted	हटाया नहीं जा सकता
+	Can't find a command? Press {key} and type what you want to do.	कोई कमांड नहीं मिल रहा? {key} दबाएँ और लिखें कि आप क्या करना चाहते हैं।
+	can't split at the first row	पहली पंक्ति पर विभाजित नहीं कर सकते
+	Canvas Member	कैनवास सदस्य
+	Capitalize Each Word	हर शब्द का पहला अक्षर बड़ा करें
+	Capitalize first letter of sentences	वाक्यों का पहला अक्षर बड़ा करें
+	Capitalize first letter of table cells	तालिका सेल का पहला अक्षर बड़ा करें
+	Capitalize names of days	दिनों के नाम का पहला अक्षर बड़ा करें
+	Capitalize the first word of a sentence	वाक्य के पहले शब्द का पहला अक्षर बड़ा करें
+	Caption Numbering	कैप्शन क्रमांकन
+	Caption text	कैप्शन टेक्स्ट
+	Caption:	कैप्शन:
+	Captions	कैप्शन
+	Careful, any further back and we'll undo the invention of paper.	सावधान, और पीछे गए तो काग़ज़ का आविष्कार ही पूर्ववत हो जाएगा।
+	Caret Character	कैरेट वर्ण
+	Case changes	केस परिवर्तन
+	Cases (Three Conditions)	स्थितियाँ (तीन शर्तें)
+	Cases (Two Conditions)	स्थितियाँ (दो शर्तें)
+	Cases and Stacks	स्थितियाँ और स्टैक
+	Categories	श्रेणियाँ
+	Categories:	श्रेणियाँ:
+	Category {n}	श्रेणी {n}
+	Ceiling	सीलिंग
+	Cell	सेल
+	Cell Margins	सेल हाशिये
+	Cell\nMargins	सेल\nहाशिये
+	Center Glow	बीच में चमक
+	Centered as Group	ग्रुप के रूप में बीच में
+	Change Chart Type	चार्ट का प्रकार बदलें
+	Change Colors	रंग बदलें
+	Change in y over change in x	x में परिवर्तन के सापेक्ष y में परिवर्तन
+	Change Layout	लेआउट बदलें
+	Change List Level	सूची स्तर बदलें
+	Change Password…	पासवर्ड बदलें…
+	Change Picture	चित्र बदलें
+	Change Picture…	चित्र बदलें…
+	Change Shape	आकृति बदलें
+	Change Structure	संरचना बदलें
+	Change to Display	डिस्प्ले में बदलें
+	Change to Inline	इनलाइन में बदलें
+	Change to Level 1	स्तर 1 में बदलें
+	Change to Level 2	स्तर 2 में बदलें
+	Change to Level 3	स्तर 3 में बदलें
+	Change to Level 4	स्तर 4 में बदलें
+	Change to Level 5	स्तर 5 में बदलें
+	Change to Level 6	स्तर 6 में बदलें
+	Change to Level 7	स्तर 7 में बदलें
+	Change to Level 8	स्तर 8 में बदलें
+	Change to Level 9	स्तर 9 में बदलें
+	Change\nChart Type	चार्ट का\nप्रकार बदलें
+	Change\nColors	रंग\nबदलें
+	Changed lines:	बदली गई पंक्तियाँ:
+	Changes	परिवर्तन
+	Chapter 1	अध्याय 1
+	Chapter in a book	पुस्तक का अध्याय
+	Chapters begin at:	अध्याय इस शैली से शुरू होते हैं:
+	Character Border	वर्ण बॉर्डर
+	Character code:	वर्ण कोड:
+	Character in Range	रेंज में वर्ण
+	Character level	वर्ण स्तर
+	Character Position	वर्ण स्थिति
+	Character Scale	वर्ण स्केल
+	Character Shading	वर्ण छायांकन
+	Character Spacing	वर्ण अंतराल
+	Character spacing	वर्ण अंतराल
+	Character style	वर्ण शैली
+	Characters (no spaces)	वर्ण (स्पेस के बिना)
+	Characters (with spaces)	वर्ण (स्पेस सहित)
+	Characters per line:	प्रति पंक्ति वर्ण:
+	Chart	चार्ट
+	Chart Design	चार्ट डिज़ाइन
+	Chart Layouts	चार्ट लेआउट
+	Chart Title	चार्ट शीर्षक
+	charts and diagrams can't be moved or resized yet	चार्ट और डायग्राम अभी खिसकाए या रीसाइज़ नहीं किए जा सकते
+	Check	चेक
+	Check Accessibility	सुगम्यता जाँचें
+	Check Box Content Control	चेक बॉक्स कंटेंट कंट्रोल
+	Check Compatibility	संगतता जाँचें
+	Check for Errors	त्रुटियाँ जाँचें
+	Check for\nUpdates…	अपडेट\nजाँचें…
+	Check Spelling as You Type	टाइप करते समय वर्तनी जाँचें
+	Check spelling as you type	टाइप करते समय वर्तनी जाँचें
+	Check\nAccessibility	सुगम्यता\nजाँचें
+	Checked styles are allowed:	चिह्नित शैलियों की अनुमति है:
+	Checked symbol	चिह्नित सिंबल
+	Chevron Down	नीचे शेवरॉन
+	Chevron Up	ऊपर शेवरॉन
+	Chinese (Simplified)	चीनी (सरलीकृत)
+	Chinese (Traditional)	चीनी (पारंपरिक)
+	Choose a command	कमांड चुनें
+	Choose a shortcut	शॉर्टकट चुनें
+	Choose List Item	सूची आइटम चुनें
+	Choose the sheet that holds the recipients.	वह शीट चुनें जिसमें प्राप्तकर्ता हैं।
+	Circle area from its radius	त्रिज्या से वृत्त का क्षेत्रफल
+	Circled Dot	वृत्त में बिंदु
+	Circled Plus	वृत्त में धन
+	Circled Times	वृत्त में गुणा
+	Citation Style	उद्धरण शैली
+	Citations	उद्धरण
+	Citations & Bibliography	उद्धरण और ग्रंथसूची
+	City	शहर
+	Clear All Formatting	सारी फ़ॉर्मेटिंग साफ़ करें
+	Clear Character Formatting	वर्ण फ़ॉर्मेटिंग साफ़ करें
+	Clear Character Style	वर्ण शैली साफ़ करें
+	Clear Formatting Level	फ़ॉर्मेटिंग स्तर साफ़ करें
+	Clear Paragraph Formatting	अनुच्छेद फ़ॉर्मेटिंग साफ़ करें
+	Click a border between two cells to merge them. Esc stops.	दो सेलों के बीच के बॉर्डर पर क्लिक करके उन्हें मर्ज करें। Esc से रुकें।
+	Click an item to paste it.	पेस्ट करने के लिए किसी आइटम पर क्लिक करें।
+	Click level to modify:	बदलने के लिए स्तर पर क्लिक करें:
+	Click the empty text box the text should continue in (Esc cancels)	उस खाली टेक्स्ट बॉक्स पर क्लिक करें जिसमें टेक्स्ट आगे जारी रहे (Esc से रद्द)
+	Click to switch back to inserting	फिर से प्रविष्ट करने पर लौटने के लिए क्लिक करें
+	Clipboard Contents	क्लिपबोर्ड की सामग्री
+	Clipboard Items	क्लिपबोर्ड आइटम
+	Clipboard Pane	क्लिपबोर्ड फलक
+	Close Document	दस्तावेज़ बंद करें
+	Close Equation	समीकरण बंद करें
+	Close Header and Footer	हेडर और फ़ुटर बंद करें
+	Close Outline View	आउटलाइन व्यू बंद करें
+	Close Outline\nView	आउटलाइन\nव्यू बंद करें
+	Clustered Bar	क्लस्टर्ड बार
+	Clustered Column	क्लस्टर्ड कॉलम
+	cm	सेमी
+	Col #:	कॉलम #:
+	Collapse Selection	चयन छोटा करें
+	Collate copies	प्रतियाँ क्रम से रखें
+	Collect entries from:	प्रविष्टियाँ यहाँ से लें:
+	Colon Equal	कोलन बराबर
+	Color model:	रंग मॉडल:
+	Color only	केवल रंग
+	Color: {color}	रंग: {color}
+	Colorful	रंगीन
+	Column	कॉलम
+	Column Break	कॉलम ब्रेक
+	Column Selection	कॉलम चयन
+	Column {n}	कॉलम {n}
+	Column:	कॉलम:
+	Combine Documents	दस्तावेज़ मिलाएँ
+	Combo Box Content Control	कॉम्बो बॉक्स कंटेंट कंट्रोल
+	Commands	कमांड
+	Commas	अल्पविराम
+	Comments beside each page and tracked changes in PDFs, prints and images; a comment list at the end of web pages, Markdown and text.	PDF, प्रिंट और इमेज में हर पृष्ठ के बगल में टिप्पणियाँ और ट्रैक किए गए परिवर्तन; वेब पेज, Markdown और टेक्स्ट में अंत में टिप्पणियों की सूची।
+	Comments Pane	टिप्पणी फलक
+	Common Accent Objects	सामान्य एक्सेंट ऑब्जेक्ट
+	Common Brackets	सामान्य कोष्ठक
+	Common Fractions	सामान्य भिन्न
+	Common Functions	सामान्य फ़ंक्शन
+	Common Large Operators	सामान्य बड़े ऑपरेटर
+	Common Operator Structures	सामान्य ऑपरेटर संरचनाएँ
+	Common Operators	सामान्य ऑपरेटर
+	Common Radicals	सामान्य मूलांक
+	Common Subscripts and Superscripts	सामान्य सबस्क्रिप्ट और सुपरस्क्रिप्ट
+	Communication	संचार
+	Community\nDiscord	कम्युनिटी\nDiscord
+	Compact	सघन
+	Compare Documents	दस्तावेज़ों की तुलना करें
+	Compare to	इससे तुलना करें
+	Compared: {changes} changes	तुलना की गई: {changes} परिवर्तन
+	Comparing with another file needs the desktop app.	किसी दूसरी फ़ाइल से तुलना के लिए डेस्कटॉप ऐप चाहिए।
+	Comparison settings	तुलना सेटिंग्स
+	Compress Pictures	चित्र कंप्रेस करें
+	Compress punctuation at the start of a line	पंक्ति की शुरुआत में विराम-चिह्न दबाएँ
+	Conference	सम्मेलन
+	Conference paper	सम्मेलन पत्र
+	CONFIDENTIAL	गोपनीय
+	Confirm password:	पासवर्ड की पुष्टि करें:
+	Connect Shapes	आकृतियाँ जोड़ें
+	Container Title	संग्रह का शीर्षक
+	Content Control at Selection	चयन पर कंटेंट कंट्रोल
+	Content Control Properties	कंटेंट कंट्रोल गुण
+	Contents can't be edited	सामग्री एडिट नहीं की जा सकती
+	Context	संदर्भ
+numerals	Context	संदर्भ
+	Continue from previous section	पिछले सेक्शन से जारी रखें
+	Continue without restoring	पुनर्स्थापित किए बिना जारी रखें
+	Continuous	लगातार
+	Continuous numbering	लगातार क्रमांकन
+	Contour Integral	कंटूर समाकल
+	Contour Integral with Limits	सीमाओं के साथ कंटूर समाकल
+	Contour Integral with Stacked Limits	ऊपर-नीचे सीमाओं के साथ कंटूर समाकल
+	Contour Integrals	कंटूर समाकल
+	Controls	कंट्रोल
+	Conversions	रूपांतरण
+	Convert between built-up and linear form	बिल्ट-अप और रैखिक रूप के बीच बदलें
+	Convert Notes	नोट्स बदलें
+	Convert Text to Table	टेक्स्ट को तालिका में बदलें
+	Convert Text to Table…	टेक्स्ट को तालिका में बदलें…
+	Convert to Shapes	आकृतियों में बदलें
+	Convert to Text	टेक्स्ट में बदलें
+	Coproduct	सहगुणनफल
+	Coproduct with Limits	सीमाओं के साथ सहगुणनफल
+	Coproduct with Lower Limit	निचली सीमा के साथ सहगुणनफल
+	Coproduct with Subscript-Superscript Limits	सबस्क्रिप्ट-सुपरस्क्रिप्ट सीमाओं के साथ सहगुणनफल
+	Copy Formatting	फ़ॉर्मेटिंग कॉपी करें
+	Copy of the text a bookmark marks	बुकमार्क से चिह्नित टेक्स्ट की कॉपी
+	Copy Styles	शैलियाँ कॉपी करें
+	Copy to	यहाँ कॉपी करें
+	Copyright Sign	कॉपीराइट चिह्न
+	Corporate Author	संस्थागत लेखक
+	Correct accidental usage of cAPS LOCK key	cAPS LOCK कुंजी के गलती से उपयोग को ठीक करें
+	Correct TWo INitial CApitals	शुरू के दो बड़े अक्षर ठीक करें
+	Corrections	सुधार
+	Cosecant Function	कोसेकेंट फ़ंक्शन
+	Cosine 2x	कोसाइन 2x
+	Cosine Function	कोसाइन फ़ंक्शन
+	Cotangent Function	कोटैंजेंट फ़ंक्शन
+	Couldn't download {name}: {error}	{name} डाउनलोड नहीं हो सका: {error}
+	Couldn't make WordCraft the default: {error}	WordCraft को डिफ़ॉल्ट नहीं बनाया जा सका: {error}
+	Couldn't open {path}: {error}	{path} नहीं खुल सका: {error}
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	{name} सहेजा नहीं जा सका, इसलिए यह अभी भी खुला है और कुछ नहीं खोया: {error}
+	Count by:	गिनती का अंतर:
+	Count words in text boxes and notes	टेक्स्ट बॉक्स और नोट्स के शब्द भी गिनें
+	Courtesy Title	संबोधन
+	Cover Page	कवर पृष्ठ
+	Create a Style	शैली बनाएँ
+	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	अपने दस्तावेज़ की इंटरैक्टिव आउटलाइन बनाएँ।\n\nयह जानने का बढ़िया तरीका है कि आप कहाँ हैं, और सामग्री को जल्दी से इधर-उधर करने का भी।\n\nशुरू करने के लिए होम टैब पर जाएँ और अपने दस्तावेज़ के शीर्षकों पर शीर्षक शैलियाँ लागू करें।
+	Create Graphic	ग्राफ़िक बनाएँ
+	Create Link	लिंक बनाएँ
+	Create New Style	नई शैली बनाएँ
+	Create Source	स्रोत बनाएँ
+	Croatian	क्रोएशियाई
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	पृष्ठ पर क्रॉप बिना घुमाए चित्रों पर काम करता है: पहले घुमाव को 0° करें, या क्रॉप बॉक्स इस्तेमाल करें
+	Cross-reference	क्रॉस-रेफ़रेंस
+	Cross-reference:	क्रॉस-रेफ़रेंस:
+	Dark Blue	गहरा नीला
+	Dark Red	गहरा लाल
+	Dark Yellow	गहरा पीला
+	Dock Left	बाईं ओर डॉक करें
+	Dock Right	दाईं ओर डॉक करें
+	Float	फ़्लोट
+	Gray-25%	ग्रे-25%
+	Gray-50%	ग्रे-50%
+	Macro name:	मैक्रो का नाम:
+	Move Pane: {title}	फलक खिसकाएँ: {title}
+	Pane Options	फलक विकल्प
+	Record…	रिकॉर्ड करें…
+	Reject All Changes and Stop Tracking	सभी परिवर्तन अस्वीकार करें और ट्रैक करना बंद करें
+	Reject and Move to Next	अस्वीकार करें और अगले पर जाएँ
+	Resize Pane	फलक का आकार बदलें
+	Run	चलाएँ
+	Scale Font Sizes	फ़ॉन्ट आकार स्केल करें
+	Separate text with	टेक्स्ट को इससे अलग करें
+	Styles Pane Position	शैली फलक की स्थिति
+	Teal	टील
+	There are no macros yet. Record one to add it here.	अभी कोई मैक्रो नहीं है। यहाँ जोड़ने के लिए एक रिकॉर्ड करें।
+	Turquoise	फ़िरोज़ी
+	View and edit the document's custom properties.	दस्तावेज़ के कस्टम गुण देखें और एडिट करें।
+	{key} starts a new page. Much tidier than pressing Enter until it happens.	{key} नया पृष्ठ शुरू करता है। नया पृष्ठ आने तक Enter दबाते रहने से कहीं ज़्यादा साफ़-सुथरा।
+	{key} finds and replaces text, formatting and special characters.	{key} टेक्स्ट, फ़ॉर्मेटिंग और विशेष वर्ण खोजता और बदलता है।
+	{key} turns the selected text into a link.	{key} चुने गए टेक्स्ट को लिंक बनाता है।
+	{key} counts your words, characters and paragraphs.	{key} आपके शब्द, वर्ण और अनुच्छेद गिनता है।
+	Cube Root	घनमूल
+	Current - Linear	वर्तमान - रैखिक
+	Current - Professional	वर्तमान - प्रोफ़ेशनल
+	Current Document	वर्तमान दस्तावेज़
+	Current Position	वर्तमान स्थिति
+	Current record	वर्तमान रिकॉर्ड
+	Current style: {style}	वर्तमान शैली: {style}
+	Curved Arrow Connector	घुमावदार तीर कनेक्टर
+	Curved Connector	घुमावदार कनेक्टर
+	Custom dictionary	कस्टम शब्दकोश
+	Custom Margins…	कस्टम हाशिये…
+	Custom mark:	कस्टम चिह्न:
+	Custom range	कस्टम रेंज
+	Custom size	कस्टम आकार
+	Custom Table of Contents…	कस्टम विषय-सूची…
+	Custom Watermark	कस्टम वॉटरमार्क
+	Custom Watermark…	कस्टम वॉटरमार्क…
+	Customize	अनुकूलित करें
+	Customize Keyboard	कीबोर्ड अनुकूलित करें
+	Customize Quick Access Toolbar	क्विक एक्सेस टूलबार अनुकूलित करें
+	Customize Quick Access Toolbar…	क्विक एक्सेस टूलबार अनुकूलित करें…
+	Customize Ribbon	रिबन अनुकूलित करें
+	Customize the Ribbon…	रिबन अनुकूलित करें…
+	Cycle	चक्र
+	Czech	चेक
+	Danish	डेनिश
+	Dark Mode	डार्क मोड
+	Dark page (white text on black)	गहरा पृष्ठ (काले पर सफ़ेद टेक्स्ट)
+	Dark Variations	गहरे रूप
+	Dark with Shadow	छाया के साथ गहरा
+	Darker −20%	अधिक गहरा −20%
+	Darkroom	डार्करूम
+	Data Labels	डेटा लेबल
+	Date & Time	दिनांक और समय
+	Date formats:	दिनांक फ़ॉर्मेट:
+	Date Picker Content Control	दिनांक पिकर कंटेंट कंट्रोल
+	Day	दिन
+	Decimal	दशमलव
+	Decorative objects only add visual interest: screen readers skip them.	सजावटी ऑब्जेक्ट केवल दिखावट के लिए होते हैं: स्क्रीन रीडर इन्हें छोड़ देते हैं।
+	Decrease Indent	इंडेंट घटाएँ
+	Deep	गहरा
+	Default formatting	डिफ़ॉल्ट फ़ॉर्मेटिंग
+	Default Paragraph Font	डिफ़ॉल्ट अनुच्छेद फ़ॉन्ट
+	Default tab stops:	डिफ़ॉल्ट टैब स्टॉप:
+	Define New Bullet	नया बुलेट परिभाषित करें
+	Define New Multilevel List	नई मल्टीलेवल सूची परिभाषित करें
+	Define New Multilevel List…	नई मल्टीलेवल सूची परिभाषित करें…
+	Define New Number Format	नया संख्या फ़ॉर्मेट परिभाषित करें
+	Deflate	पिचकाएँ
+	Delete Around Caret in Equation	समीकरण में कैरेट के आसपास हटाएँ
+	Delete Back in Equation	समीकरण में पीछे हटाएँ
+	Delete Bookmark	बुकमार्क हटाएँ
+	Delete Cells	सेल हटाएँ
+	Delete Clipboard Item	क्लिपबोर्ड आइटम हटाएँ
+	Delete Columns	कॉलम हटाएँ
+	Delete Comment	टिप्पणी हटाएँ
+	Delete in Equation	समीकरण में हटाएँ
+	Delete Label	लेबल हटाएँ
+	Delete Next Word	अगला शब्द हटाएँ
+	Delete Previous Word	पिछला शब्द हटाएँ
+	Delete Rows	पंक्तियाँ हटाएँ
+	Delete Selected Ink	चुनी गई इंक हटाएँ
+	Delete Table	तालिका हटाएँ
+	Delete Table Style	तालिका शैली हटाएँ
+	Deletions:	हटाए गए अंश:
+	Delivery address:	डिलीवरी का पता:
+	Delta Equal To	डेल्टा बराबर
+	Delta over arrow	तीर के ऊपर डेल्टा
+	Demote	स्तर घटाएँ
+	Demote to Body Text	मुख्य टेक्स्ट तक स्तर घटाएँ
+	Derivative as a limit	सीमा के रूप में अवकलज
+	Describe what this object shows, for people who can't see it.	बताएँ कि यह ऑब्जेक्ट क्या दिखाता है, उन लोगों के लिए जो इसे देख नहीं सकते।
+	Describe what this table shows, for people who can't see it.	बताएँ कि यह तालिका क्या दिखाती है, उन लोगों के लिए जो इसे देख नहीं सकते।
+	Design	डिज़ाइन
+	Design Mode	डिज़ाइन मोड
+	Detach Template	टेम्पलेट अलग करें
+	Detect language automatically	भाषा अपने-आप पहचानें
+	Developer	डेवलपर
+	development build	डेवलपमेंट बिल्ड
+	Diagonal Dots	तिरछे बिंदु
+	Dictate	बोलकर लिखें
+	Dictionaries	शब्दकोश
+	Dictionaries folder:	शब्दकोश फ़ोल्डर:
+	Different First Page	पहला पृष्ठ अलग
+	Different Odd & Even Pages	विषम और सम पृष्ठ अलग
+	Differential	अवकल
+	Differential theta	अवकल थीटा
+	Differential x	अवकल x
+	Differential y	अवकल y
+	Differentials	अवकल
+	Direct formatting	सीधी फ़ॉर्मेटिंग
+	Directory	डायरेक्टरी
+	Discard the recovery copy of {name}?	{name} की रिकवरी कॉपी हटा दें?
+	Discard…	हटा दें…
+	Discord community	Discord कम्युनिटी
+	Display for Review	समीक्षा के लिए दिखाएँ
+	Display text	दिखाया जाने वाला टेक्स्ट
+	Distance from text	टेक्स्ट से दूरी
+	Distance from text:	टेक्स्ट से दूरी:
+	Distribute Columns	कॉलम बराबर बाँटें
+	Distribute letters	अक्षर बराबर बाँटें
+	Distribute Rows	पंक्तियाँ बराबर बाँटें
+	Distribute spacing	अंतराल बराबर बाँटें
+	Distributed	बराबर बँटा हुआ
+	Do Not Check Spelling or Grammar	वर्तनी या व्याकरण न जाँचें
+	Do not check spelling or grammar	वर्तनी या व्याकरण न जाँचें
+	DO NOT COPY	कॉपी न करें
+	Do Not Show in TOC	विषय-सूची में न दिखाएँ
+	Do you want to save changes to {name}?	क्या आप {name} में किए गए परिवर्तन सहेजना चाहते हैं?
+	Document End	दस्तावेज़ का अंत
+	Document Formatting	दस्तावेज़ फ़ॉर्मेटिंग
+	Document Grid	दस्तावेज़ ग्रिड
+	Document Information	दस्तावेज़ जानकारी
+	Document name	दस्तावेज़ का नाम
+	Document Property	दस्तावेज़ गुण
+	Document Start	दस्तावेज़ की शुरुआत
+	Document template:	दस्तावेज़ टेम्पलेट:
+	Document Text	दस्तावेज़ टेक्स्ट
+	Document1	दस्तावेज़1
+	Document\nPreferences	दस्तावेज़\nप्राथमिकताएँ
+	Documents you open will show up here.	आप जो दस्तावेज़ खोलेंगे, वे यहाँ दिखेंगे।
+	Does not contain	इसमें नहीं है
+	Don't add space between paragraphs of the same style	एक ही शैली के अनुच्छेदों के बीच स्पेस न जोड़ें
+	Don't capitalize after:	इनके बाद बड़ा अक्षर न करें:
+	Don't hyphenate	हाइफ़नेशन न करें
+	Don't read Zotero, Mendeley or EndNote citations and bibliographies	Zotero, Mendeley या EndNote के उद्धरण और ग्रंथसूचियाँ न पढ़ें
+	Don't show me this tip again	यह टिप मुझे फिर न दिखाएँ
+	Dot dash	बिंदु डैश
+	Dot-dash	बिंदु-डैश
+	Dot-dot-dash	बिंदु-बिंदु-डैश
+	Dotted	बिंदुदार
+	Double	दोहरा
+	Double Bar	दोहरी बार
+	Double Closing Quote	दोहरा बंद उद्धरण चिह्न
+	Double Dot	दोहरा बिंदु
+	Double Integral	द्वि-समाकल
+	Double Integral with Limits	सीमाओं के साथ द्वि-समाकल
+	Double Integral with Stacked Limits	ऊपर-नीचे सीमाओं के साथ द्वि-समाकल
+	Double Left Arrow with Text Above	ऊपर टेक्स्ट के साथ दोहरा बायाँ तीर
+	Double Left Arrow with Text Below	नीचे टेक्स्ट के साथ दोहरा बायाँ तीर
+	Double Left Right Arrow with Text Above	ऊपर टेक्स्ट के साथ दोहरा बायाँ-दायाँ तीर
+	Double Left Right Arrow with Text Below	नीचे टेक्स्ट के साथ दोहरा बायाँ-दायाँ तीर
+	Double Opening Quote	दोहरा खुला उद्धरण चिह्न
+	Double Right Arrow with Text Above	ऊपर टेक्स्ट के साथ दोहरा दायाँ तीर
+	Double Right Arrow with Text Below	नीचे टेक्स्ट के साथ दोहरा दायाँ तीर
+	Double Spacing	दोहरा पंक्ति-अंतर
+	Double Square Brackets	दोहरे वर्ग कोष्ठक
+	Double Strikethrough	दोहरा स्ट्राइकथ्रू
+	Double strikethrough	दोहरा स्ट्राइकथ्रू
+	Double summation	दोहरा योग
+	Double Underline	दोहरा अधोरेखन
+	Double Vertical Bars	दोहरी खड़ी रेखाएँ
+	Doughnut	डोनट
+	DRAFT	ड्राफ़्ट
+	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	तालिका बनाने के लिए आयत ड्रैग करें, या सेल विभाजित करने के लिए उनके आर-पार रेखा खींचें। Esc से रुकें।
+	Draw Ink	इंक से ड्रॉ करें
+	Draw Table	तालिका बनाएँ
+	Draw\nTable	तालिका\nबनाएँ
+	Drawing Canvas	ड्रॉइंग कैनवास
+	Drawing Tools	ड्रॉइंग टूल
+	Drawing\nCanvas	ड्रॉइंग\nकैनवास
+	Drop Cap	ड्रॉप कैप
+	Drop cap	ड्रॉप कैप
+	Drop Cap Options…	ड्रॉप कैप विकल्प…
+	drop caps can't go in a table	ड्रॉप कैप तालिका में नहीं जा सकता
+	Drop-Down List Content Control	ड्रॉप-डाउन सूची कंटेंट कंट्रोल
+	Dropped	अंदर गिरा हुआ
+	Drops all formatting and pastes plain text.	सारी फ़ॉर्मेटिंग हटाकर सादा टेक्स्ट पेस्ट करता है।
+	E-mail Messages	ई-मेल संदेश
+	Edit Comment	टिप्पणी एडिट करें
+	Edit Data	डेटा एडिट करें
+	Edit Document	दस्तावेज़ एडिट करें
+	Edit Equation	समीकरण एडिट करें
+	Edit Field Code	फ़ील्ड कोड एडिट करें
+	Edit Field…	फ़ील्ड एडिट करें…
+	Edit Footer	फ़ुटर एडिट करें
+	Edit Header	हेडर एडिट करें
+	Edit Individual Documents…	अलग-अलग दस्तावेज़ एडिट करें…
+	Edit Items	आइटम एडिट करें
+	Edit Recipient List	प्राप्तकर्ता सूची एडिट करें
+	Edit Source	स्रोत एडिट करें
+	Edit\nData	डेटा\nएडिट करें
+	Edit\nRecipient List	प्राप्तकर्ता सूची\nएडिट करें
+	Edited	एडिट किया गया
+	Editing endnote	एंडनोट एडिट हो रहा है
+	Editing footnote	फ़ुटनोट एडिट हो रहा है
+	Editing header/footer	हेडर/फ़ुटर एडिट हो रहा है
+	Editing in this document is restricted.	इस दस्तावेज़ में एडिटिंग प्रतिबंधित है।
+	Editing — edit the document directly	एडिटिंग — दस्तावेज़ को सीधे एडिट करें
+	Edition	संस्करण
+	Editor	संपादक
+	Elbow Arrow Connector	कोहनीदार तीर कनेक्टर
+	Elbow Connector	कोहनीदार कनेक्टर
+	Emboss	उभार
+	Emphasis	ज़ोर
+	Empty Matrices	खाली मैट्रिक्स
+	Enclose Characters	वर्णों को घेरें
+	Enclosure	घेरा
+	Encrypt with Password	पासवर्ड से एन्क्रिप्ट करें
+	Encrypt with Password…	पासवर्ड से एन्क्रिप्ट करें…
+	End of document	दस्तावेज़ का अंत
+	End of section	सेक्शन का अंत
+	End of Word	शब्द का अंत
+	Endnote Reference	एंडनोट संदर्भ
+	Endnote Text	एंडनोट टेक्स्ट
+	Endnotes	एंडनोट
+	Endnotes to footnotes	एंडनोट से फ़ुटनोट
+	English (Australia)	अंग्रेज़ी (ऑस्ट्रेलिया)
+	English (Canada)	अंग्रेज़ी (कनाडा)
+	English (India)	अंग्रेज़ी (भारत)
+	English (Ireland)	अंग्रेज़ी (आयरलैंड)
+	English (New Zealand)	अंग्रेज़ी (न्यूज़ीलैंड)
+	English (South Africa)	अंग्रेज़ी (दक्षिण अफ़्रीका)
+	English (United Kingdom)	अंग्रेज़ी (यूनाइटेड किंगडम)
+	English (United States)	अंग्रेज़ी (संयुक्त राज्य)
+	Engrave	उकेरें
+	Enlarge symbol	सिंबल बड़ा करें
+	Enter a number.	एक संख्या दर्ज करें।
+	Enter bookmark name:	बुकमार्क का नाम दर्ज करें:
+	Enter formatting for number:	संख्या का फ़ॉर्मेट दर्ज करें:
+	Enter in Equation	समीकरण में Enter
+	Enter page number:	पृष्ठ संख्या दर्ज करें:
+	Entire caption	पूरा कैप्शन
+	Entry marked.	प्रविष्टि चिह्नित की गई।
+	Envelope #10	लिफ़ाफ़ा #10
+	Envelope Address	लिफ़ाफ़े का पता
+	Envelope Return	वापसी पता
+	Envelope size:	लिफ़ाफ़े का आकार:
+	Envelopes	लिफ़ाफ़े
+	Equal by Definition	परिभाषा से बराबर
+	Equal column width	सभी कॉलम बराबर चौड़े
+	Equal Equal	बराबर बराबर
+	Equal to	बराबर
+	Equals:	बराबर:
+	Equation	समीकरण
+	Equation Gallery	समीकरण गैलरी
+	Equation Info	समीकरण जानकारी
+	Equation Number	समीकरण संख्या
+	Equation Options	समीकरण विकल्प
+	Erase Ink	इंक मिटाएँ
+	Errors ({n})	त्रुटियाँ ({n})
+	Estonian	एस्टोनियाई
+	Euler's identity	ऑयलर की सर्वसमिका
+	Even Banded Columns	सम बैंडेड कॉलम
+	Even Banded Rows	सम बैंडेड पंक्तियाँ
+	Even Page	सम पृष्ठ
+	Every change is recorded as a tracked change.	हर परिवर्तन ट्रैक किए गए परिवर्तन के रूप में दर्ज होता है।
+	Every command is available to scripts and AI agents: run `wordcraft-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	हर कमांड स्क्रिप्ट और AI एजेंट के लिए उपलब्ध है: MCP सर्वर के लिए `wordcraft-cli mcp` चलाएँ, या JSON कंट्रोल चैनल के लिए ऐप को `--control <port>` के साथ शुरू करें।
+	Every field needs a name.	हर फ़ील्ड का नाम होना चाहिए।
+	Everyone	सभी लोग
+	Exactly	ठीक
+	Exactly {n}	ठीक {n}
+	Exceptions (optional)	अपवाद (वैकल्पिक)
+	Exceptions…	अपवाद…
+	Existing File or Web Page	मौजूदा फ़ाइल या वेब पेज
+	Expand or Collapse Heading	शीर्षक फैलाएँ या समेटें
+	Exponential	चरघातांकी
+	Exponential series	चरघातांकी श्रेणी
+	Export a copy to share (PDF, Word document)	साझा करने के लिए कॉपी एक्सपोर्ट करें (PDF, Word दस्तावेज़)
+	Export Page as PNG	पृष्ठ को PNG के रूप में एक्सपोर्ट करें
+	Export PDF	PDF एक्सपोर्ट करें
+	Exported {path}	{path} एक्सपोर्ट किया गया
+	Extend Selection	चयन बढ़ाएँ
+	Extend Selection by Units	इकाइयों के अनुसार चयन बढ़ाएँ
+	Extra space	अतिरिक्त स्पेस
+	{key} repeats your last action. Formatting ten headings is suddenly one click and nine taps.	{key} आपकी पिछली कार्रवाई दोहराता है। दस शीर्षकों की फ़ॉर्मेटिंग अब एक क्लिक और नौ बार दबाना है।
+	{key} checks the spelling and grammar of the whole document.	{key} पूरे दस्तावेज़ की वर्तनी और व्याकरण जाँचता है।
+	Faster: {command} is {key} on the keyboard.	और तेज़: {command} कीबोर्ड पर {key} है।
+	Field code:	फ़ील्ड कोड:
+	Field Codes	फ़ील्ड कोड
+	Field codes:	फ़ील्ड कोड:
+	Field name	फ़ील्ड का नाम
+	Field name:	फ़ील्ड का नाम:
+	Field names must be different.	फ़ील्ड के नाम अलग-अलग होने चाहिए।
+	Field names:	फ़ील्ड के नाम:
+	Field:	फ़ील्ड:
+	Field…	फ़ील्ड…
+	Figure	चित्र
+	File locations	फ़ाइल स्थान
+	File name:	फ़ाइल का नाम:
+	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	फ़ाइल › नया यहाँ के .dotx और .dotm टेम्पलेट व्यक्तिगत के अंतर्गत दिखाता है; Word टेम्पलेट के रूप में सहेजें यहीं से शुरू होता है।
+	Fill color:	फ़िल रंग:
+	Filling in forms	फ़ॉर्म भरना
+	Film	फ़िल्म
+	Filter and Sort	फ़िल्टर और क्रमबद्ध करें
+	Filter Recipients	प्राप्तकर्ता फ़िल्टर करें
+	Find in list:	सूची में खोजें:
+	Find Next Editable Region	अगला एडिट योग्य क्षेत्र खोजें
+	Find Previous	पिछला खोजें
+	Find Recipient	प्राप्तकर्ता खोजें
+	Find What Expression	खोजने का एक्सप्रेशन
+	Find What Text	खोजने का टेक्स्ट
+	Find what:	क्या खोजें:
+	Find “{text}” in the document	दस्तावेज़ में “{text}” खोजें
+	Finding printers…	प्रिंटर खोजे जा रहे हैं…
+	Finish & Merge	पूरा करें और मर्ज करें
+	Finish &\nMerge	पूरा करें और\nमर्ज करें
+	Finished	पूरा हुआ
+	Finnish	फ़िनिश
+	First Column	पहला कॉलम
+	First line	पहली पंक्ति
+	First line:	पहली पंक्ति:
+	First Name	पहला नाम
+	First Record	पहला रिकॉर्ड
+	First row of data contains column headers	डेटा की पहली पंक्ति में कॉलम शीर्षक हैं
+	Fix Position on Page	पृष्ठ पर स्थिति तय करें
+	Fixed Column Width	तय कॉलम चौड़ाई
+	Floor	फ़्लोर
+	Focus	फ़ोकस
+	Follow number with:	संख्या के बाद:
+	Font Color	फ़ॉन्ट रंग
+	Font color	फ़ॉन्ट रंग
+	Font color:	फ़ॉन्ट रंग:
+	Font Dialog	फ़ॉन्ट डायलॉग
+	Font: {font}	फ़ॉन्ट: {font}
+	Font…	फ़ॉन्ट…
+	Footer	फ़ुटर
+	Footnote and Endnote	फ़ुटनोट और एंडनोट
+	Footnote Reference	फ़ुटनोट संदर्भ
+	Footnote Text	फ़ुटनोट टेक्स्ट
+	Footnotes	फ़ुटनोट
+	Footnotes and endnotes	फ़ुटनोट और एंडनोट
+	Footnotes to endnotes	फ़ुटनोट से एंडनोट
+	For which item:	किस आइटम के लिए:
+	Format Page Numbers	पृष्ठ संख्याओं का फ़ॉर्मेट
+	Format Page Numbers…	पृष्ठ संख्याओं का फ़ॉर्मेट…
+	Format Painter	फ़ॉर्मेट पेंटर
+	Format Shape	आकृति फ़ॉर्मेट करें
+	Format Shape Pane	आकृति फ़ॉर्मेट फलक
+	Format Shape…	आकृति फ़ॉर्मेट करें…
+	Formatted	फ़ॉर्मेट किया गया
+	Formatted Text	फ़ॉर्मेट किया गया टेक्स्ट
+	Formatting	फ़ॉर्मेटिंग
+	Formatting at Selection	चयन पर फ़ॉर्मेटिंग
+	Formatting exceptions	फ़ॉर्मेटिंग अपवाद
+	Formatting marks	फ़ॉर्मेटिंग चिह्न
+	Formatting saved for new documents:	नए दस्तावेज़ों के लिए सहेजी गई फ़ॉर्मेटिंग:
+	Formatting, case changes, white space and tables are compared; the other settings are kept for later.	फ़ॉर्मेटिंग, केस परिवर्तन, खाली स्पेस और तालिकाओं की तुलना होती है; बाकी सेटिंग्स बाद के लिए रखी गई हैं।
+	Formula	सूत्र
+	Formula:	सूत्र:
+	Forward	आगे
+	Fraction	भिन्न
+	Fractions (1/2) as fraction characters (½)	भिन्न (1/2) को भिन्न वर्णों (½) में
+	Frames and effects	फ़्रेम और इफ़ेक्ट
+	French (France)	फ़्रेंच (फ़्रांस)
+	From Bottom Left Corner	नीचे बाएँ कोने से
+	From Bottom Right Corner	नीचे दाएँ कोने से
+	From Center	बीच से
+	From text:	टेक्स्ट से:
+	From Top Left Corner	ऊपर बाएँ कोने से
+	From Top Right Corner	ऊपर दाएँ कोने से
+	from Unicode (hex)	Unicode से (हेक्स)
+	From {name}	{name} से
+	From:	से:
+	Full page of the same label	एक ही लेबल का पूरा पृष्ठ
+	Full Saturation 100%	पूरी संतृप्ति 100%
+	Full Screen View	फ़ुल स्क्रीन व्यू
+	Full\nScreen	फ़ुल\nस्क्रीन
+	Fun fact: a blank page is just a draft that hasn't been told yet.	मज़ेदार तथ्य: खाली पृष्ठ बस एक ड्राफ़्ट है जिसे अभी बताया नहीं गया।
+	Function	फ़ंक्शन
+	Gallery	गैलरी
+	German (Germany)	जर्मन (जर्मनी)
+	Glow Colors	चमक के रंग
+	Go Back	वापस जाएँ
+	Go To	यहाँ जाएँ
+	Go to	यहाँ जाएँ
+	Go To (⌘⌥G)	यहाँ जाएँ (⌘⌥G)
+	Go to Record	रिकॉर्ड पर जाएँ
+	Go to what:	कहाँ जाएँ:
+	Go To…	यहाँ जाएँ…
+	Gone! Like it was never written. Mostly because it now wasn't.	गायब! जैसे कभी लिखा ही न गया हो। ज़्यादातर इसलिए कि अब लिखा हुआ है ही नहीं।
+	Good afternoon	शुभ दोपहर
+	Good evening	शुभ संध्या
+	Good morning	सुप्रभात
+	GOST (name sort)	GOST (नाम से क्रम)
+	GOST (title sort)	GOST (शीर्षक से क्रम)
+	Grab bag	मिली-जुली चीज़ें
+	Gradient fill	ग्रेडिएंट फ़िल
+	Gradient stops	ग्रेडिएंट स्टॉप
+	Grave	ग्रेव चिह्न
+	Gray 0%	ग्रे 0%
+	Greater than	से बड़ा
+	Greater than or equal	से बड़ा या बराबर
+	Greek	ग्रीक
+	Greek Letters	ग्रीक अक्षर
+	Green:	हरा:
+	Greeting Line	अभिवादन पंक्ति
+	Greeting\nLine	अभिवादन\nपंक्ति
+	Grid Table 1 Light	ग्रिड तालिका 1 हल्की
+	Grid Table 4 – Blue	ग्रिड तालिका 4 – नीली
+	Grid Table 4 – Green	ग्रिड तालिका 4 – हरी
+	Grid Table 4 – Orange	ग्रिड तालिका 4 – नारंगी
+	Grid Table 4 – Purple	ग्रिड तालिका 4 – बैंगनी
+	Gridlines	ग्रिडलाइन
+	Grouping Character Above	ऊपर समूहन वर्ण
+	Grouping Character Below	नीचे समूहन वर्ण
+	Grow Font 1 Point	फ़ॉन्ट 1 पॉइंट बड़ा करें
+	Hanging Indent	हैंगिंग इंडेंट
+	Hat	हैट
+	Header	हेडर
+	Header & Footer	हेडर और फ़ुटर
+	Header Row	हेडर पंक्ति
+	Header row	हेडर पंक्ति
+	Header/Footer Position	हेडर/फ़ुटर की स्थिति
+	Headers and footers	हेडर और फ़ुटर
+	Heading	शीर्षक
+	Heading 1	शीर्षक 1
+	Heading 2	शीर्षक 2
+	Heading 3	शीर्षक 3
+	Heading styles (levels 1–{n})	शीर्षक शैलियाँ (स्तर 1–{n})
+	Heading text	शीर्षक टेक्स्ट
+	Heading {n}	शीर्षक {n}
+	Hebrew	हिब्रू
+	Hex:	हेक्स:
+	Hi! I'm Nib, your writing assistant. I offer tips, shortcuts and the occasional unsolicited opinion. Shall I stick around?	नमस्ते! मैं Nib हूँ, आपका लेखन असिस्टेंट। मैं टिप्स, शॉर्टकट और कभी-कभार बिन माँगी राय देता हूँ। क्या मैं साथ रहूँ?
+	Hidden	छिपा हुआ
+	Hidden bookmarks	छिपे बुकमार्क
+	Hide Codes	कोड छिपाएँ
+	Hide from style lists	शैली सूचियों से छिपाएँ
+	Hide Ink	इंक छिपाएँ
+	Hide Quick Access Toolbar	क्विक एक्सेस टूलबार छिपाएँ
+	Hide White Space	खाली स्पेस छिपाएँ
+	Hide\nInk	इंक\nछिपाएँ
+	Hierarchy	पदानुक्रम
+	Highlight	हाइलाइट
+	Highlight Merge Fields	मर्ज फ़ील्ड हाइलाइट करें
+	Highlight\nMerge Fields	मर्ज फ़ील्ड\nहाइलाइट करें
+	Highlighter	हाइलाइटर
+numerals	Hindi	हिन्दी
+	Hollow	खोखला
+	Home folder	होम फ़ोल्डर
+	Horizontal Line	क्षैतिज रेखा
+	How many pages the whole document has	पूरे दस्तावेज़ में कितने पृष्ठ हैं
+	How many pages this section has	इस सेक्शन में कितने पृष्ठ हैं
+	How many words the document holds	दस्तावेज़ में कितने शब्द हैं
+	HTML Format	HTML फ़ॉर्मेट
+	Hue:	वर्ण (ह्यू):
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	यहाँ की Hunspell .aff और .dic फ़ाइलें (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) सिस्टम की फ़ाइलों से पहले इस्तेमाल होती हैं।
+	Hyperbolic Cosecant Function	अतिपरवलयिक कोसेकेंट फ़ंक्शन
+	Hyperbolic Cosine Function	अतिपरवलयिक कोसाइन फ़ंक्शन
+	Hyperbolic Cotangent Function	अतिपरवलयिक कोटैंजेंट फ़ंक्शन
+	Hyperbolic Functions	अतिपरवलयिक फ़ंक्शन
+	Hyperbolic Secant Function	अतिपरवलयिक सेकेंट फ़ंक्शन
+	Hyperbolic Sine Function	अतिपरवलयिक साइन फ़ंक्शन
+	Hyperbolic Tangent Function	अतिपरवलयिक टैंजेंट फ़ंक्शन
+	Hyperlink	हाइपरलिंक
+	Hyphenate at:	यहाँ हाइफ़नेट करें:
+	Hyphenate words in CAPS	बड़े अक्षरों वाले शब्दों में हाइफ़नेशन करें
+	Hyphenation Options…	हाइफ़नेशन विकल्प…
+	Hyphenation zone:	हाइफ़नेशन क्षेत्र:
+	Hyphens (--) as dashes (—)	हाइफ़न (--) को डैश (—) में
+	Hypotenuse	कर्ण
+	I promise it's saved. I checked. Twice.	वादा करता हूँ, सहेजा हुआ है। मैंने जाँचा। दो बार।
+	I'd write something myself, but I'm all nib and no ink.	मैं ख़ुद कुछ लिख देता, पर मैं तो बस निब हूँ, स्याही है ही नहीं।
+	Icon Color	आइकन रंग
+	Icons	आइकन
+	Identity Matrices	तत्समक मैट्रिक्स
+	If…Then…Else	यदि…तो…अन्यथा
+	If…Then…Else…	यदि…तो…अन्यथा…
+	Ignore All	सभी को अनदेखा करें
+	Ignore punctuation characters	विराम-चिह्नों को अनदेखा करें
+	Ignore web and file addresses	वेब और फ़ाइल पतों को अनदेखा करें
+	Ignore white-space characters	खाली स्पेस वाले वर्णों को अनदेखा करें
+	Ignore words in capitals	बड़े अक्षरों वाले शब्दों को अनदेखा करें
+	Ignore words with numbers	अंकों वाले शब्दों को अनदेखा करें
+	Illustrations	चित्रण
+	Immersive	तल्लीन
+	Immersive Reader	तल्लीन रीडर
+	Immersive\nReader	तल्लीन\nरीडर
+	Imported 1 source	1 स्रोत इम्पोर्ट किया गया
+	Imported {n} sources	{n} स्रोत इम्पोर्ट किए गए
+	In Default apps, choose WordCraft for the document types you want it to open.	डिफ़ॉल्ट ऐप में, उन दस्तावेज़ प्रकारों के लिए WordCraft चुनें जिन्हें आप इससे खोलना चाहते हैं।
+	In equations, typing a name after a backslash replaces it with its symbol.	समीकरणों में, बैकस्लैश के बाद नाम लिखने पर वह उसके सिंबल से बदल जाता है।
+	In Front of Text	टेक्स्ट के आगे
+	In Line with Text	टेक्स्ट के साथ पंक्ति में
+	In margin	हाशिये में
+	In the margin	हाशिये में
+	Include label and number	लेबल और संख्या शामिल करें
+	Include level number from:	स्तर संख्या यहाँ से शामिल करें:
+	Include page numbers	पृष्ठ संख्याएँ शामिल करें
+	Increase Indent	इंडेंट बढ़ाएँ
+	Indent	इंडेंट बढ़ाएँ
+	Indent from left:	बाएँ से इंडेंट:
+	Indentation	इंडेंटेशन
+	Indented	इंडेंट किया हुआ
+	Indents	इंडेंट
+	Indents and Spacing	इंडेंट और अंतराल
+	Index and Tables	अनुक्रमणिका और तालिकाएँ
+	Index Heading	अनुक्रमणिका शीर्षक
+	Index {n}	अनुक्रमणिका {n}
+	Indonesian	इंडोनेशियाई
+	Inflate	फुलाएँ
+	Initial column width:	शुरुआती कॉलम चौड़ाई:
+	Initials:	आद्याक्षर:
+	Ink	इंक
+	Ink Replay	इंक रीप्ले
+	Ink to Shape	इंक से आकृति
+	Ink to\nMath	इंक से\nगणित
+	Ink to\nShape	इंक से\nआकृति
+	Ink\nReplay	इंक\nरीप्ले
+	Inline	इनलाइन
+	Input Format	इनपुट फ़ॉर्मेट
+	Insert a new equation (Alt+=)	नया समीकरण प्रविष्ट करें (Alt+=)
+	Insert Above	ऊपर प्रविष्ट करें
+	Insert Below	नीचे प्रविष्ट करें
+	Insert Caption	कैप्शन प्रविष्ट करें
+	Insert Caption…	कैप्शन प्रविष्ट करें…
+	Insert Chart	चार्ट प्रविष्ट करें
+	Insert Citation	उद्धरण प्रविष्ट करें
+	Insert Columns to the Left	बाईं ओर कॉलम प्रविष्ट करें
+	Insert Columns to the Right	दाईं ओर कॉलम प्रविष्ट करें
+	Insert Date Field	दिनांक फ़ील्ड प्रविष्ट करें
+	Insert Endnote	एंडनोट प्रविष्ट करें
+	Insert Footnote	फ़ुटनोट प्रविष्ट करें
+	Insert Hyperlink	हाइपरलिंक प्रविष्ट करें
+	Insert Index	अनुक्रमणिका प्रविष्ट करें
+	Insert Left	बाईं ओर प्रविष्ट करें
+	Insert Merge Field	मर्ज फ़ील्ड प्रविष्ट करें
+	Insert Merge\nField	मर्ज फ़ील्ड\nप्रविष्ट करें
+	Insert New Equation	नया समीकरण प्रविष्ट करें
+	Insert one text or another, depending on a field's value.	किसी फ़ील्ड के मान के अनुसार एक या दूसरा टेक्स्ट प्रविष्ट करें।
+	Insert Page Field	पृष्ठ फ़ील्ड प्रविष्ट करें
+	Insert reference to:	इसका संदर्भ प्रविष्ट करें:
+	Insert Right	दाईं ओर प्रविष्ट करें
+	Insert Row or Column by Clicking	क्लिक करके पंक्ति या कॉलम प्रविष्ट करें
+	Insert Rows Above	ऊपर पंक्तियाँ प्रविष्ट करें
+	Insert Rows Below	नीचे पंक्तियाँ प्रविष्ट करें
+	Insert Shapes	आकृतियाँ प्रविष्ट करें
+	Insert Spike	संग्रह प्रविष्ट करें
+	Insert Structure	संरचना प्रविष्ट करें
+	Insert Symbol	सिंबल प्रविष्ट करें
+	Insert Table	तालिका प्रविष्ट करें
+	Insert Table of Authorities	प्राधिकरणों की तालिका प्रविष्ट करें
+	Insert Table of Figures	चित्रों की तालिका प्रविष्ट करें
+	Insert Table…	तालिका प्रविष्ट करें…
+	Insert Time Field	समय फ़ील्ड प्रविष्ट करें
+	Insert\nAbove	ऊपर\nप्रविष्ट करें
+	Insert\nCaption	कैप्शन\nप्रविष्ट करें
+	Insert\nCitation	उद्धरण\nप्रविष्ट करें
+	Insert\nFootnote	फ़ुटनोट\nप्रविष्ट करें
+	Insertions and Deletions	जोड़े और हटाए गए अंश
+	Insertions:	जोड़े गए अंश:
+	Inside Borders	अंदरूनी बॉर्डर
+	Inside Horizontal Border	अंदरूनी क्षैतिज बॉर्डर
+	Inside Vertical Border	अंदरूनी ऊर्ध्वाधर बॉर्डर
+	Inside:	अंदर:
+	Inspect Document	दस्तावेज़ जाँचें
+	Inspect Styles at Selection	चयन पर शैलियाँ जाँचें
+	Institution	संस्थान
+	Integral	समाकल
+	Integral of e^(−x²)	e^(−x²) का समाकल
+	Integral with Limits	सीमाओं के साथ समाकल
+	Integral with Stacked Limits	ऊपर-नीचे सीमाओं के साथ समाकल
+	Integrals	समाकल
+	Intense Emphasis	तीव्र ज़ोर
+	Intense Quote	तीव्र उद्धरण
+	Intense Reference	तीव्र संदर्भ
+	Interface language:	इंटरफ़ेस की भाषा:
+	Interface size:	इंटरफ़ेस का आकार:
+	Interface theme:	इंटरफ़ेस थीम:
+	Interface\nTheme	इंटरफ़ेस\nथीम
+	Internet addresses as links	इंटरनेट पतों को लिंक में
+	Intersection with Limits	सीमाओं के साथ सर्वनिष्ठ
+	Intersection with Lower Limit	निचली सीमा के साथ सर्वनिष्ठ
+	Intersection with Subscript-Superscript Limits	सबस्क्रिप्ट-सुपरस्क्रिप्ट सीमाओं के साथ सर्वनिष्ठ
+	Inverse Cosecant Function	व्युत्क्रम कोसेकेंट फ़ंक्शन
+	Inverse Cosine Function	व्युत्क्रम कोसाइन फ़ंक्शन
+	Inverse Cotangent Function	व्युत्क्रम कोटैंजेंट फ़ंक्शन
+	Inverse Functions	व्युत्क्रम फ़ंक्शन
+	Inverse Hyperbolic Cosecant Function	व्युत्क्रम अतिपरवलयिक कोसेकेंट फ़ंक्शन
+	Inverse Hyperbolic Cosine Function	व्युत्क्रम अतिपरवलयिक कोसाइन फ़ंक्शन
+	Inverse Hyperbolic Cotangent Function	व्युत्क्रम अतिपरवलयिक कोटैंजेंट फ़ंक्शन
+	Inverse Hyperbolic Functions	व्युत्क्रम अतिपरवलयिक फ़ंक्शन
+	Inverse Hyperbolic Secant Function	व्युत्क्रम अतिपरवलयिक सेकेंट फ़ंक्शन
+	Inverse Hyperbolic Sine Function	व्युत्क्रम अतिपरवलयिक साइन फ़ंक्शन
+	Inverse Hyperbolic Tangent Function	व्युत्क्रम अतिपरवलयिक टैंजेंट फ़ंक्शन
+	Inverse Secant Function	व्युत्क्रम सेकेंट फ़ंक्शन
+	Inverse Sine Function	व्युत्क्रम साइन फ़ंक्शन
+	Inverse Tangent Function	व्युत्क्रम टैंजेंट फ़ंक्शन
+	Ionosphere	आयनमंडल
+	Is blank	खाली है
+	Is not blank	खाली नहीं है
+	ISO 690 (author-date)	ISO 690 (लेखक-तिथि)
+	ISO 690 (numerical)	ISO 690 (संख्यात्मक)
+	Issue	अंक
+	It looks like you're writing a letter. Want an envelope for it, or a letter template to start from?	लगता है आप पत्र लिख रहे हैं। इसके लिए लिफ़ाफ़ा चाहिए, या शुरू करने के लिए पत्र टेम्पलेट?
+	Join the ArtCraft community on Discord	Discord पर ArtCraft कम्युनिटी से जुड़ें
+	Join us on Discord: discord.gg/artcraft	Discord पर हमसे जुड़ें: discord.gg/artcraft
+	Journal	पत्रिका
+	Journal article	पत्रिका लेख
+	Justification	जस्टिफ़िकेशन
+	Justification of a display equation	डिस्प्ले समीकरण का संरेखण
+	Justified	जस्टिफ़ाइड
+	Keep Lines Together	पंक्तियाँ साथ रखें
+	Keep lines together	पंक्तियाँ साथ रखें
+	Keep me around	मुझे साथ रखें
+	Keep Text Only	केवल टेक्स्ट रखें
+	Keep the password somewhere safe: without it nobody, WordCraft included, can open the document. Leave both boxes empty to remove the password.	पासवर्ड किसी सुरक्षित जगह रखें: इसके बिना कोई भी, WordCraft भी, दस्तावेज़ नहीं खोल सकता। पासवर्ड हटाने के लिए दोनों बॉक्स खाली छोड़ें।
+	Keep with Next	अगले के साथ रखें
+	Keep with next	अगले के साथ रखें
+	Keeps the fonts and formatting of the copied text.	कॉपी किए गए टेक्स्ट के फ़ॉन्ट और फ़ॉर्मेटिंग रखता है।
+	Kerning for fonts:	फ़ॉन्ट के लिए कर्निंग:
+	Keyboard shortcuts:	कीबोर्ड शॉर्टकट:
+	Keys for this command:	इस कमांड की कुंजियाँ:
+	Label changes with:	लेबल इसके साथ बदलता है:
+	Label:	लेबल:
+	Language Preferences…	भाषा प्राथमिकताएँ…
+	Large	बड़ा
+	Large\nOperator	बड़ा\nऑपरेटर
+	Largest Only	केवल सबसे बड़ा
+	Lasso Select	लैसो से चुनें
+	Last Column	अंतिम कॉलम
+	Last Name	उपनाम
+	Last Record	अंतिम रिकॉर्ड
+	Last, First; Last, First	उपनाम, नाम; उपनाम, नाम
+	Latin text font:	लैटिन टेक्स्ट फ़ॉन्ट:
+	Layout Summary	लेआउट सारांश
+	Layouts	लेआउट
+	Leader	लीडर
+	Leave a recipient out of the merge when a field has this value.	जब किसी फ़ील्ड का यह मान हो, तो प्राप्तकर्ता को मर्ज से बाहर रखें।
+	Leave Equation	समीकरण से बाहर निकलें
+	Leave out the date and time of comments and tracked changes when saving	सहेजते समय टिप्पणियों और ट्रैक किए गए परिवर्तनों का दिनांक और समय छोड़ दें
+	Leave the equation (Esc)	समीकरण से बाहर निकलें (Esc)
+	leave the equation first	पहले समीकरण से बाहर निकलें
+	Leave the label out of the caption	कैप्शन से लेबल हटा दें
+	Left Arrow with Text Above	ऊपर टेक्स्ट के साथ बायाँ तीर
+	Left Arrow with Text Below	नीचे टेक्स्ट के साथ बायाँ तीर
+	Left Border	बायाँ बॉर्डर
+	Left border	बायाँ बॉर्डर
+	Left Bracket Twice	बायाँ कोष्ठक दो बार
+	Left indent	बायाँ इंडेंट
+	Left Margin	बायाँ हाशिया
+	Left Only	केवल बायाँ
+	Left Right Arrow Above	ऊपर बायाँ-दायाँ तीर
+	Left Right Arrow with Text Above	ऊपर टेक्स्ट के साथ बायाँ-दायाँ तीर
+	Left Right Arrow with Text Below	नीचे टेक्स्ट के साथ बायाँ-दायाँ तीर
+	Left Subscript-Superscript	बाएँ सबस्क्रिप्ट-सुपरस्क्रिप्ट
+	Left-to-right	बाएँ से दाएँ
+	Left-to-Right Text Direction	बाएँ से दाएँ टेक्स्ट दिशा
+	Leftwards Arrow Above	ऊपर बाईं ओर तीर
+	Leftwards Harpoon Above	ऊपर बाईं ओर हार्पून
+	Legal style numbering	कानूनी शैली क्रमांकन
+	Legend	लेजेंड
+	Less Contrast −20%	कम कंट्रास्ट −20%
+	Less than	से छोटा
+	Less than or equal	से छोटा या बराबर
+	Letter	पत्र
+	Letter headings	पत्र शीर्षक
+	Letter template	पत्र टेम्पलेट
+	Letter-Like Symbols	अक्षर जैसे सिंबल
+	Letters	पत्र
+	Level 5	स्तर 5
+	Level 6	स्तर 6
+	Level 7	स्तर 7
+	Level 8	स्तर 8
+	Level 9	स्तर 9
+	Level {n}	स्तर {n}
+	Levels:	स्तर:
+	Light Variations	हल्के रूप
+	Light with Outline	आउटलाइन के साथ हल्का
+	Limit	सीमा
+	Limit and	सीमा और
+	Limit and\nLog	सीमा और\nलघुगणक
+	Limit consecutive hyphens to:	लगातार हाइफ़न की सीमा:
+	Limit Example	सीमा का उदाहरण
+	Limit formatting to a selection of styles	फ़ॉर्मेटिंग को चुनी हुई शैलियों तक सीमित करें
+	Line and Page Breaks	पंक्ति और पृष्ठ ब्रेक
+	Line and Paragraph Spacing	पंक्ति और अनुच्छेद अंतराल
+	Line between	बीच में रेखा
+	Line Break	पंक्ति ब्रेक
+	Line breaking	पंक्ति-विभाजन
+	Line End	पंक्ति का अंत
+	Line Number	पंक्ति संख्या
+	Line Numbering Options…	पंक्ति क्रमांकन विकल्प…
+	Line Numbers	पंक्ति संख्याएँ
+	Line Spacing	पंक्ति-अंतर
+	Line Spacing Options…	पंक्ति-अंतर विकल्प…
+	Line spacing:	पंक्ति-अंतर:
+	Line Start	पंक्ति की शुरुआत
+	Linear Diagonal - Bottom Left to Top Right	रैखिक तिरछा - नीचे बाएँ से ऊपर दाएँ
+	Linear Diagonal - Bottom Right to Top Left	रैखिक तिरछा - नीचे दाएँ से ऊपर बाएँ
+	Linear Diagonal - Top Left to Bottom Right	रैखिक तिरछा - ऊपर बाएँ से नीचे दाएँ
+	Linear Diagonal - Top Right to Bottom Left	रैखिक तिरछा - ऊपर दाएँ से नीचे बाएँ
+	Linear Down	रैखिक नीचे
+	Linear Fraction	रैखिक भिन्न
+	Linear Left	रैखिक बाएँ
+	Linear Right	रैखिक दाएँ
+	Linear Up	रैखिक ऊपर
+	Lines and characters	पंक्तियाँ और वर्ण
+	Lines only	केवल पंक्तियाँ
+	Lines per page:	प्रति पृष्ठ पंक्तियाँ:
+	Lines to drop:	नीचे गिरने वाली पंक्तियाँ:
+	Link entries to their headings	प्रविष्टियों को उनके शीर्षकों से लिंक करें
+	Link level to style:	स्तर को शैली से लिंक करें:
+	Link to Previous	पिछले से लिंक करें
+	Link to:	यहाँ लिंक करें:
+	Linked style (paragraph and character)	लिंक की गई शैली (अनुच्छेद और वर्ण)
+	Links	लिंक
+	Links and References	लिंक और संदर्भ
+	Link…	लिंक…
+	List Definition	सूची परिभाषा
+	List entries	सूची प्रविष्टियाँ
+	List Paragraph	सूची अनुच्छेद
+	List Table 3 – Blue	सूची तालिका 3 – नीली
+	List Table 3 – Green	सूची तालिका 3 – हरी
+	List Table 3 – Orange	सूची तालिका 3 – नारंगी
+	List Table 3 – Purple	सूची तालिका 3 – बैंगनी
+	Lit from Bottom	नीचे से रोशनी
+	Lit from Top	ऊपर से रोशनी
+	Load System Installed Fonts…	सिस्टम में इंस्टॉल फ़ॉन्ट लोड करें…
+	Loaded {count} system fonts.	सिस्टम के {count} फ़ॉन्ट लोड किए गए।
+	Local font access is not supported by your browser.	आपका ब्राउज़र लोकल फ़ॉन्ट एक्सेस सपोर्ट नहीं करता।
+	Local font access was denied.	लोकल फ़ॉन्ट एक्सेस की अनुमति नहीं मिली।
+	Local recovery is unavailable or still loading.	लोकल रिकवरी उपलब्ध नहीं है या अभी लोड हो रही है।
+	Location: {path}	स्थान: {path}
+	Lock aspect ratio	अनुपात लॉक करें
+	Lock Fields	फ़ील्ड लॉक करें
+	Log	लघुगणक
+	Logarithm	लघुगणक
+	Logarithm with Base	आधार के साथ लघुगणक
+	Logical AND	तार्किक AND
+	Logical AND with Limits	सीमाओं के साथ तार्किक AND
+	Logical OR	तार्किक OR
+	Logical OR with Limits	सीमाओं के साथ तार्किक OR
+	Lorem ipsum: because the real words are still at the café.	Lorem ipsum: क्योंकि असली शब्द अभी कैफ़े में बैठे हैं।
+	Lum:	चमक:
+	Macros	मैक्रो
+	Made from the author and year when empty	खाली होने पर लेखक और वर्ष से बनता है
+	Magazine or newspaper article	पत्रिका या समाचार-पत्र का लेख
+	Mail Merge	मेल मर्ज
+	Mailings	मेलिंग
+	Main entry:	मुख्य प्रविष्टि:
+	Make WordCraft the default for Word documents…	WordCraft को Word दस्तावेज़ों के लिए डिफ़ॉल्ट बनाएँ…
+	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	रिबन, मेनू और डायलॉग को बड़ा या छोटा करता है। स्वचालित आपके सिस्टम के डिस्प्ले स्केलिंग को अपनाता है; 100% का मतलब एक पॉइंट पर एक स्क्रीन पिक्सेल। दस्तावेज़ ज़ूम अलग है।
+	Manage Sources	स्रोत प्रबंधित करें
+	Manage Styles	शैलियाँ प्रबंधित करें
+	Manage Styles…	शैलियाँ प्रबंधित करें…
+	Manual Hyphenation	मैन्युअल हाइफ़नेशन
+	Manual hyphenation is complete.	मैन्युअल हाइफ़नेशन पूरा हुआ।
+	Manual Line Break	मैन्युअल पंक्ति ब्रेक
+	Manual Page Break	मैन्युअल पृष्ठ ब्रेक
+	Manual…	मैन्युअल…
+	Many pages	कई पृष्ठ
+	Mark	चिह्नित करें
+	Mark All	सभी चिह्नित करें
+	Mark as decorative	सजावटी के रूप में चिह्नित करें
+	Mark Citation	उद्धरण चिह्नित करें
+	Mark Entry	प्रविष्टि चिह्नित करें
+	Mark Entry…	प्रविष्टि चिह्नित करें…
+	Mark grammar errors as you type	टाइप करते समय व्याकरण की त्रुटियाँ चिह्नित करें
+	Mark Index Entry	अनुक्रमणिका प्रविष्टि चिह्नित करें
+	Mark selected text as:	चुने गए टेक्स्ट को इस रूप में चिह्नित करें:
+	Mark\nCitation	उद्धरण\nचिह्नित करें
+	Mark\nEntry	प्रविष्टि\nचिह्नित करें
+	Match case	अक्षरों का केस मिलाएँ
+	Match Fields	फ़ील्ड मिलाएँ
+	Match prefix	उपसर्ग मिलाएँ
+	Match suffix	प्रत्यय मिलाएँ
+	Matches: {count}	मेल: {count}
+	Math AutoCorrect	गणित ऑटोकरेक्ट
+	Matrices with Brackets	कोष्ठक वाले मैट्रिक्स
+	Matrix	मैट्रिक्स
+	Maximum Example	अधिकतम का उदाहरण
+	Measured By	इससे मापा गया
+	Measurement units:	माप की इकाइयाँ:
+	Merge cells before split	विभाजित करने से पहले सेल मर्ज करें
+	Merge Formatting	फ़ॉर्मेटिंग मर्ज करें
+	Merge Record #	मर्ज रिकॉर्ड #
+	Mesosphere	मध्यमंडल
+	Midline Dots	बीच की रेखा पर बिंदु
+	Minus Equal	ऋण बराबर
+	Mirror indents	मिरर इंडेंट
+	Mirror margins	मिरर हाशिये
+	Mirrored	मिरर किया हुआ
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0। कॉपीराइट (c) 2026 ArtCraft टीम और WordCraft योगदानकर्ता।
+	mm	मिमी
+	Moderate	मध्यम
+	Modify Style	शैली बदलें
+	Modify Table Style	तालिका शैली बदलें
+	Modify Table Style…	तालिका शैली बदलें…
+	Modify…	बदलें…
+	Mon	सोम
+	Month	महीना
+	More >>	और >>
+	More Colors…	और रंग…
+	More Columns…	और कॉलम…
+	More Commands…	और कमांड…
+	More Contrast +20%	अधिक कंट्रास्ट +20%
+	More Gradients…	और ग्रेडिएंट…
+	More Paper Sizes…	और काग़ज़ आकार…
+	More Symbols…	और सिंबल…
+	More tabs	और टैब
+	More templates →	और टेम्पलेट →
+	More Underlines…	और अधोरेखन…
+	Move in Equation	समीकरण में चलें
+	Move or Resize	खिसकाएँ या आकार बदलें
+	Move Paragraph Down	अनुच्छेद नीचे ले जाएँ
+	Move Paragraph Up	अनुच्छेद ऊपर ले जाएँ
+	Move Past Citation	उद्धरण के आगे जाएँ
+	Move Past\nCitation	उद्धरण के\nआगे जाएँ
+	Move Selected Ink	चुनी गई इंक खिसकाएँ
+	Move Table by Dragging	ड्रैग करके तालिका खिसकाएँ
+	Move with Text	टेक्स्ट के साथ खिसकें
+	Moved from	यहाँ से हटाया गया
+	Moved from:	यहाँ से हटाया गया:
+	Moved objects snap to the page's edges and centre, the margins and other objects. Hold Alt to move freely.	खिसकाए गए ऑब्जेक्ट पृष्ठ के किनारों और बीच, हाशियों और दूसरे ऑब्जेक्ट से चिपकते हैं। खुलकर खिसकाने के लिए Alt दबाए रखें।
+	Moved to	यहाँ ले जाया गया
+	Moved to:	यहाँ ले जाया गया:
+	Moves	स्थानांतरण
+	Multilevel List	मल्टीलेवल सूची
+	Multilevel List Library	मल्टीलेवल सूची लाइब्रेरी
+	Multiple Pages	कई पृष्ठ
+	Mute agent messages	एजेंट के संदेश म्यूट करें
+	Muted 50%	धीमा 50%
+	My list has	मेरी सूची में है
+	Name of the file this document is saved as	उस फ़ाइल का नाम जिसके रूप में यह दस्तावेज़ सहेजा गया है
+	Narrow	संकरा
+	Narrow  {size} all	संकरा  {size} सभी ओर
+	Natural Logarithm	प्राकृतिक लघुगणक
+	Nature	प्रकृति
+	Navigation Pane	नेविगेशन फलक
+	Negated Relations	निषेधित संबंध
+	New Comment	नई टिप्पणी
+	New comments and tracked changes are recorded under this name and these initials.	नई टिप्पणियाँ और ट्रैक किए गए परिवर्तन इसी नाम और आद्याक्षरों के तहत दर्ज होते हैं।
+	New Documents Based on This Template	इस टेम्पलेट पर आधारित नए दस्तावेज़
+	New documents based on this template	इस टेम्पलेट पर आधारित नए दस्तावेज़
+	New documents will use this font.	नए दस्तावेज़ यह फ़ॉन्ट इस्तेमाल करेंगे।
+	New documents will use this page setup.	नए दस्तावेज़ यह पृष्ठ सेटअप इस्तेमाल करेंगे।
+	New documents will use this paragraph formatting.	नए दस्तावेज़ यह अनुच्छेद फ़ॉर्मेटिंग इस्तेमाल करेंगे।
+	New documents will use this style.	नए दस्तावेज़ यह शैली इस्तेमाल करेंगे।
+	New documents will use WordCraft's built-in formatting.	नए दस्तावेज़ WordCraft की बिल्ट-इन फ़ॉर्मेटिंग इस्तेमाल करेंगे।
+	New documents will use WordCraft's built-in formatting. Your saved defaults can't be recovered. Reset?	नए दस्तावेज़ WordCraft की बिल्ट-इन फ़ॉर्मेटिंग इस्तेमाल करेंगे। आपके सहेजे गए डिफ़ॉल्ट वापस नहीं मिल सकेंगे। रीसेट करें?
+	New Drawing Canvas	नया ड्रॉइंग कैनवास
+	New Entry	नई प्रविष्टि
+	New Label	नया लेबल
+	New Label…	नया लेबल…
+	New Paragraph	नया अनुच्छेद
+	New shortcut:	नया शॉर्टकट:
+	New Tab	नया टैब
+	New Table Style	नई तालिका शैली
+	New Table Style…	नई तालिका शैली…
+	New word	नया शब्द
+	New\nComment	नई\nटिप्पणी
+	New\nWindow	नई\nविंडो
+	Next Comment	अगली टिप्पणी
+	Next Field	अगला फ़ील्ड
+	Next Footnote	अगला फ़ुटनोट
+	Next Record	अगला रिकॉर्ड
+	Next Section	अगला सेक्शन
+	Next Sentence	अगला वाक्य
+	Next sentence	अगला वाक्य
+	Nib floats over the window with tips and the occasional remark.	Nib टिप्स और कभी-कभार किसी टिप्पणी के साथ विंडो के ऊपर तैरता है।
+	Nib, your assistant. Drag to move; right-click for options.	Nib, आपका असिस्टेंट। खिसकाने के लिए ड्रैग करें; विकल्पों के लिए राइट-क्लिक करें।
+	No accessibility issues found.	सुगम्यता की कोई समस्या नहीं मिली।
+	No Border	कोई बॉर्डर नहीं
+	No changes (read only)	कोई परिवर्तन नहीं (केवल पढ़ने के लिए)
+	No contributor data was built into this copy.	इस प्रति में योगदानकर्ता डेटा शामिल नहीं किया गया।
+	No document is open. Create a document or open one first.	कोई दस्तावेज़ खुला नहीं है। पहले दस्तावेज़ बनाएँ या खोलें।
+	no equation at the caret	कैरेट पर कोई समीकरण नहीं
+	No errors found: every merge field is in the recipient list.	कोई त्रुटि नहीं मिली: हर मर्ज फ़ील्ड प्राप्तकर्ता सूची में है।
+	No Fill	कोई फ़िल नहीं
+	No fill	कोई फ़िल नहीं
+	No Glow	कोई चमक नहीं
+	No Gradient	कोई ग्रेडिएंट नहीं
+	No grid	कोई ग्रिड नहीं
+	No header row	कोई हेडर पंक्ति नहीं
+	No icons match your search.	आपकी खोज से कोई आइकन मेल नहीं खाता।
+	No items to show.	दिखाने के लिए कोई आइटम नहीं।
+	No Markup	कोई मार्कअप नहीं
+	No model credits were built into this copy.	इस प्रति में मॉडल श्रेय शामिल नहीं किए गए।
+	No new sources in that file	उस फ़ाइल में कोई नया स्रोत नहीं
+	No other WordCraft windows are open.	WordCraft की कोई और विंडो खुली नहीं है।
+	No Outline	कोई आउटलाइन नहीं
+	No Paragraph Space	अनुच्छेद स्पेस नहीं
+	No printers found. Configure a system printer or export a PDF.	कोई प्रिंटर नहीं मिला। सिस्टम प्रिंटर कॉन्फ़िगर करें या PDF एक्सपोर्ट करें।
+	No recovery copies.	कोई रिकवरी कॉपी नहीं।
+	No Reflection	कोई प्रतिबिंब नहीं
+	No Scaling	कोई स्केलिंग नहीं
+	No Shadow	कोई छाया नहीं
+	No Soft Edges	कोई मुलायम किनारे नहीं
+	No sources yet.	अभी कोई स्रोत नहीं।
+	No Spacing	कोई अंतराल नहीं
+	No spelling dictionary for {language} is installed, so it isn't checked. WordCraft looks for the Hunspell dictionary {name} in the WORDCRAFT_DICTIONARIES folder and in the usual system locations.	{language} के लिए कोई वर्तनी शब्दकोश इंस्टॉल नहीं है, इसलिए उसकी जाँच नहीं होती। WordCraft Hunspell शब्दकोश {name} को WORDCRAFT_DICTIONARIES फ़ोल्डर और सिस्टम की सामान्य जगहों पर खोजता है।
+	No templates match your search.	आपकी खोज से कोई टेम्पलेट मेल नहीं खाता।
+	No Transform	कोई रूपांतरण नहीं
+	No words yet. Add to Dictionary on a misspelled word puts it here.	अभी कोई शब्द नहीं। ग़लत वर्तनी वाले शब्द पर शब्दकोश में जोड़ें चुनने से वह यहाँ आता है।
+	No-Width Non Break	शून्य-चौड़ाई अटूट
+	No-Width Optional Break	शून्य-चौड़ाई वैकल्पिक ब्रेक
+	Nonbreaking Hyphen	नॉन-ब्रेकिंग हाइफ़न
+	Normal  {size} all	सामान्य  {size} सभी ओर
+	Normal Indent	सामान्य इंडेंट
+	Normal probability density	सामान्य प्रायिकता घनत्व
+	Normal speed	सामान्य गति
+	Normal Style	सामान्य शैली
+	Normal Table	सामान्य तालिका
+	Normal Text	सामान्य टेक्स्ट
+	Normal Word Document	सामान्य Word दस्तावेज़
+	North	उत्तर
+	Norwegian (Bokmål)	नॉर्वेजियन (बोकमाल)
+	Not	नहीं
+	Not available right now	अभी उपलब्ध नहीं
+	not editing an equation	समीकरण एडिट नहीं हो रहा
+	Not equal to	बराबर नहीं
+	Not linked: click a text box	लिंक नहीं: किसी टेक्स्ट बॉक्स पर क्लिक करें
+	Not now	अभी नहीं
+	Not saved	सहेजा नहीं गया
+	Not saved yet	अभी सहेजा नहीं गया
+	Not set	सेट नहीं
+	Not set: the system's usual places	सेट नहीं: सिस्टम की सामान्य जगहें
+	Not used by any command	किसी कमांड में इस्तेमाल नहीं
+	Not {name}	{name} नहीं
+	Nothing	कुछ नहीं
+	Nothing collected yet. Items you copy or cut appear here.	अभी कुछ इकट्ठा नहीं हुआ। आप जो कॉपी या कट करेंगे, वह यहाँ दिखेगा।
+	nothing is selected	कुछ भी चुना नहीं गया
+	Nothing of this type in the document.	दस्तावेज़ में इस प्रकार का कुछ नहीं है।
+	Now used by {command}	अब {command} में इस्तेमाल होता है
+	Nudge	हल्का खिसकाएँ
+	Num Occurrences	घटनाओं की संख्या
+	Number alignment:	संख्या संरेखण:
+	Number format	संख्या फ़ॉर्मेट
+	Number of columns:	कॉलम की संख्या:
+	Number of rows:	पंक्तियों की संख्या:
+	Number of the page the field sits on	उस पृष्ठ की संख्या जिस पर फ़ील्ड है
+	Number of the section the field sits in	उस सेक्शन की संख्या जिसमें फ़ील्ड है
+	Number only, without the label's words	केवल संख्या, लेबल के शब्दों के बिना
+	Number style for this level:	इस स्तर के लिए संख्या शैली:
+	Number the equation; the number sits at the right margin (or type # then the number)	समीकरण को क्रमांक दें; संख्या दाएँ हाशिये पर रहती है (या # लिखकर संख्या लिखें)
+	Numbering	क्रमांकन
+	Numbering:	क्रमांकन:
+	Numbering…	क्रमांकन…
+	Numerals	अंक
+	Numerals:	अंक:
+	n×n Identity Matrix	n×n तत्समक मैट्रिक्स
+	n×n Matrix	n×n मैट्रिक्स
+	Odd Banded Columns	विषम बैंडेड कॉलम
+	Odd Banded Rows	विषम बैंडेड पंक्तियाँ
+	Odd Page	विषम पृष्ठ
+	Office	ऑफ़िस
+	Office 2003 Default	Office 2003 डिफ़ॉल्ट
+	Offset (pt):	ऑफ़सेट (pt):
+	Offset: Bottom	ऑफ़सेट: नीचे
+	Offset: Bottom Left	ऑफ़सेट: नीचे बाएँ
+	Offset: Bottom Right	ऑफ़सेट: नीचे दाएँ
+	Offset: Center	ऑफ़सेट: बीच में
+	Offset: Left	ऑफ़सेट: बाएँ
+	Offset: Right	ऑफ़सेट: दाएँ
+	Offset: Top	ऑफ़सेट: ऊपर
+	Offset: Top Left	ऑफ़सेट: ऊपर बाएँ
+	Offset: Top Right	ऑफ़सेट: ऊपर दाएँ
+	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	पुरानी मेनू कुंजियाँ: Alt, {keys}। टाइप करते रहें, या रद्द करने के लिए Esc दबाएँ।
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	चालू: टाइप करने या तीर कुंजियाँ इस्तेमाल करने पर कैरेट सरककर अपनी नई जगह पहुँचता है, और उसका टिमटिमाना धीरे-धीरे होता है। बंद: वह कूदकर जाता है और जलता-बुझता है।
+	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	चालू: WordCraft फ़ाइल › होम पर खुलता है, जिसमें खाली दस्तावेज़, टेम्पलेट और आपके हाल के दस्तावेज़ होते हैं। बंद: यह खाली दस्तावेज़ खोलता है।
+	One	एक
+	One half	आधा
+	One label per recipient	हर प्राप्तकर्ता के लिए एक लेबल
+	One line per item. Enter adds an item.	हर आइटम के लिए एक पंक्ति। Enter से आइटम जुड़ता है।
+	One Page	एक पृष्ठ
+	One-sided	एक-तरफ़ा
+	Only allow this kind of editing:	केवल इस तरह की एडिटिंग की अनुमति दें:
+	Only comments can be added, except in regions marked editable.	केवल टिप्पणियाँ जोड़ी जा सकती हैं, एडिट योग्य चिह्नित क्षेत्रों को छोड़कर।
+	Only for the selected text	केवल चुने गए टेक्स्ट के लिए
+	Only form fields can be filled in.	केवल फ़ॉर्म फ़ील्ड भरे जा सकते हैं।
+	only in Outline view	केवल आउटलाइन व्यू में
+	Only in this document	केवल इस दस्तावेज़ में
+	Only label and number	केवल लेबल और संख्या
+	Only the allowed styles can be applied.	केवल अनुमत शैलियाँ लागू की जा सकती हैं।
+	only the desktop app has several windows	कई विंडो केवल डेस्कटॉप ऐप में होती हैं
+	Only web (http, https) and email (mailto) links can be followed	केवल वेब (http, https) और ईमेल (mailto) लिंक खोले जा सकते हैं
+	Open a document first	पहले एक दस्तावेज़ खोलें
+	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	जब सिस्टम का फ़ाइल डायलॉग न दिखे, तो WordCraft के अपने ब्राउज़र से फ़ाइल खोलें।
+	OpenDocument Text (*.odt)	OpenDocument टेक्स्ट (*.odt)
+	Opening print dialog…	प्रिंट डायलॉग खुल रहा है…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	अब से .docx, .doc, .rtf और .odt फ़ाइलें और Word टेम्पलेट WordCraft में खुलेंगे।
+	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	सेटिंग्स › डिफ़ॉल्ट ऐप खोलता है, जहाँ आप .docx और दूसरे दस्तावेज़ प्रकारों के लिए WordCraft चुनते हैं।
+	Operator	ऑपरेटर
+	Operator Structures	ऑपरेटर संरचनाएँ
+	Operators	ऑपरेटर
+	Optional Hyphen	वैकल्पिक हाइफ़न
+	Or	या
+	Or save a copy in another format:	या किसी दूसरे फ़ॉर्मेट में कॉपी सहेजें:
+	Ordinals (1st) as superscript	क्रमसूचक (1st) को सुपरस्क्रिप्ट में
+	Organizer	ऑर्गनाइज़र
+	Organizer…	ऑर्गनाइज़र…
+	Original document	मूल दस्तावेज़
+	Original size	मूल आकार
+	Other Large Operators	अन्य बड़े ऑपरेटर
+	Other styles and their TOC level:	अन्य शैलियाँ और उनका विषय-सूची स्तर:
+	Other:	अन्य:
+	Otherwise insert:	अन्यथा प्रविष्ट करें:
+	Outline Level	आउटलाइन स्तर
+	Outline level	आउटलाइन स्तर
+	Outline levels	आउटलाइन स्तर
+	Outline State	आउटलाइन स्थिति
+	Outline Tools	आउटलाइन टूल
+	Outlining	आउटलाइनिंग
+	Outside border	बाहरी बॉर्डर
+	Outside Borders	बाहरी बॉर्डर
+	Outside:	बाहर:
+	Outward Brackets	बाहर की ओर कोष्ठक
+	Overbar	ऊपरी रेखा
+	Overbars and Underbars	ऊपरी और निचली रेखाएँ
+	Overbrace	ऊपरी मझला कोष्ठक
+	Overtype	ओवरटाइप
+	Overtype (typing replaces the characters after the caret)	ओवरटाइप (टाइप करने पर कैरेट के बाद के वर्ण बदल जाते हैं)
+	Page Background	पृष्ठ पृष्ठभूमि
+	Page Border	पृष्ठ बॉर्डर
+	Page Borders	पृष्ठ बॉर्डर
+	Page Break	पृष्ठ ब्रेक
+	Page Break Before	पहले पृष्ठ ब्रेक
+	Page break before	पहले पृष्ठ ब्रेक
+	Page Breaks	पृष्ठ ब्रेक
+	Page Color	पृष्ठ रंग
+	Page color	पृष्ठ रंग
+	Page display	पृष्ठ प्रदर्शन
+	Page Down	पृष्ठ नीचे
+	Page image (*.png)	पृष्ठ इमेज (*.png)
+	Page Movement	पृष्ठ की गति
+	Page Number	पृष्ठ संख्या
+	Page number	पृष्ठ संख्या
+	Page Number Format	पृष्ठ संख्या फ़ॉर्मेट
+	Page number style	पृष्ठ संख्या शैली
+	Page numbering	पृष्ठ क्रमांकन
+	Page numbers at the right margin	दाएँ हाशिये पर पृष्ठ संख्याएँ
+	Page on which a bookmarked passage falls	वह पृष्ठ जिस पर बुकमार्क किया गया अंश है
+	Page Setup	पृष्ठ सेटअप
+	Page title	पृष्ठ शीर्षक
+	Page Up	पृष्ठ ऊपर
+	Page Width	पृष्ठ की चौड़ाई
+	Page width	पृष्ठ की चौड़ाई
+	Page X of Y	पृष्ठ X / Y
+	Page {page}	पृष्ठ {page}
+	Page\nBorders	पृष्ठ\nबॉर्डर
+	Page\nColor	पृष्ठ\nरंग
+	Page\nNumber	पृष्ठ\nसंख्या
+	Pages like 1-3, 5	पृष्ठ, जैसे 1-3, 5
+	Pages of bookmark:	बुकमार्क के पृष्ठ:
+	Paper size:	काग़ज़ का आकार:
+	Paragraph Character	अनुच्छेद वर्ण
+	Paragraph Details	अनुच्छेद विवरण
+	Paragraph Down	अनुच्छेद नीचे
+	Paragraph Mark	अनुच्छेद चिह्न
+	Paragraph marks	अनुच्छेद चिह्न
+	Paragraph Settings	अनुच्छेद सेटिंग्स
+	Paragraph Spacing	अनुच्छेद अंतराल
+	Paragraph style	अनुच्छेद शैली
+	Paragraph Up	अनुच्छेद ऊपर
+	Paragraphs	अनुच्छेद
+	Paragraph…	अनुच्छेद…
+	Parentheses	गोल कोष्ठक
+	Parentheses with Separator	विभाजक के साथ गोल कोष्ठक
+	Partial Differential	आंशिक अवकल
+	Password:	पासवर्ड:
+	Paste (⌘V)	पेस्ट करें (⌘V)
+	Paste All	सभी पेस्ट करें
+	Paste as:	इस रूप में पेस्ट करें:
+	Paste Clipboard Item	क्लिपबोर्ड आइटम पेस्ट करें
+	Paste Formatting	फ़ॉर्मेटिंग पेस्ट करें
+	Paste function:	फ़ंक्शन पेस्ट करें:
+	Paste Special…	विशेष पेस्ट…
+	Paste: Keep Text Only	पेस्ट: केवल टेक्स्ट रखें
+	Paste: Merge Formatting	पेस्ट: फ़ॉर्मेटिंग मर्ज करें
+	Pastes the clipboard's picture.	क्लिपबोर्ड का चित्र पेस्ट करता है।
+	Pause	रोकें
+	Paused	रुका हुआ
+	PDF document (*.pdf)	PDF दस्तावेज़ (*.pdf)
+	Pens	पेन
+	People	लोग
+	Periodical	पत्रिका
+	Personal	व्यक्तिगत
+	Personal Templates	व्यक्तिगत टेम्पलेट
+	Personalize	वैयक्तिकृत करें
+	Phonetic Guide	उच्चारण गाइड
+	Pi Over 2	पाई बटा 2
+	Pick a custom group (New Group makes one)	कोई कस्टम ग्रुप चुनें (नया ग्रुप एक बनाता है)
+	Pick a field from the list	सूची से कोई फ़ील्ड चुनें
+	Picture	चित्र
+	Picture Border	चित्र बॉर्डर
+	Picture border	चित्र बॉर्डर
+	Picture Content Control	चित्र कंटेंट कंट्रोल
+	Picture Format	चित्र फ़ॉर्मेट
+	Picture Styles	चित्र शैलियाँ
+	Picture transparency	चित्र पारदर्शिता
+	Pictures	चित्र
+	Pie	पाई
+	Place in This Document	इस दस्तावेज़ में जगह
+	Placeholder text	प्लेसहोल्डर टेक्स्ट
+	Plain Table 1	सादी तालिका 1
+	Plain text (*.txt)	सादा टेक्स्ट (*.txt)
+	Plain Text Content Control	सादा टेक्स्ट कंटेंट कंट्रोल
+	Play/Pause	चलाएँ/रोकें
+	Plus Equal	धन बराबर
+	Points and above	इतने पॉइंट और उससे ऊपर
+	Polish	पोलिश
+	Portuguese (Brazil)	पुर्तगाली (ब्राज़ील)
+	Portuguese (Portugal)	पुर्तगाली (पुर्तगाल)
+	Possible spelling mistake	संभावित वर्तनी ग़लती
+	Postal Code	पिन कोड
+	Power series of (1+x)ⁿ	(1+x)ⁿ की घात श्रेणी
+	Preferred width:	पसंदीदा चौड़ाई:
+	Preserve formatting during updates	अपडेट के दौरान फ़ॉर्मेटिंग बनाए रखें
+	Preset gradients	प्रीसेट ग्रेडिएंट
+	Press a key combination	कोई कुंजी संयोजन दबाएँ
+	Preview Results	परिणामों का प्रीव्यू
+	Preview\nResults	परिणामों का\nप्रीव्यू
+	Previous 1 or More	पिछला 1 या अधिक
+	Previous Comment	पिछली टिप्पणी
+	Previous Field	पिछला फ़ील्ड
+	Previous Record	पिछला रिकॉर्ड
+	Previous Section	पिछला सेक्शन
+	Previous Sentence	पिछला वाक्य
+	Previous sentence	पिछला वाक्य
+	Print Documents	दस्तावेज़ प्रिंट करें
+	Print Documents…	दस्तावेज़ प्रिंट करें…
+	Print failed: the printing worker stopped.	प्रिंट विफल: प्रिंटिंग वर्कर रुक गया।
+	Print failed: {error}	प्रिंट विफल: {error}
+	Print job submitted.	प्रिंट जॉब भेजा गया।
+	Print job submitted: spooled {count} sheet(s)	प्रिंट जॉब भेजा गया: {count} शीट स्पूल की गईं
+	Print job submitted: {receipt}	प्रिंट जॉब भेजा गया: {receipt}
+	Print Layout	प्रिंट लेआउट
+	Print Markup	मार्कअप प्रिंट करें
+	Print settings	प्रिंट सेटिंग्स
+	Print the page color	पृष्ठ रंग प्रिंट करें
+	Print to PDF	PDF में प्रिंट करें
+	Print\nLayout	प्रिंट\nलेआउट
+	Printer default	प्रिंटर डिफ़ॉल्ट
+	Printer discovery failed.	प्रिंटर खोजना विफल रहा।
+	Privacy for this document	इस दस्तावेज़ की गोपनीयता
+	Privacy Options	गोपनीयता विकल्प
+	Privacy Settings	गोपनीयता सेटिंग्स
+	Process	प्रक्रिया
+	Product	गुणनफल
+	Product of A	A का गुणनफल
+	Product with Limits	सीमाओं के साथ गुणनफल
+	Product with Lower Limit	निचली सीमा के साथ गुणनफल
+	Product with Subscript-Superscript Limits	सबस्क्रिप्ट-सुपरस्क्रिप्ट सीमाओं के साथ गुणनफल
+	Products and Coproducts	गुणनफल और सहगुणनफल
+	Professional	प्रोफ़ेशनल
+	Promote	स्तर बढ़ाएँ
+	Promote to Heading 1	शीर्षक 1 तक स्तर बढ़ाएँ
+	Proofing	प्रूफ़िंग
+	Proofing Issues	प्रूफ़िंग समस्याएँ
+	Proofing language	प्रूफ़िंग भाषा
+	Protect Document	दस्तावेज़ सुरक्षित करें
+	Publisher	प्रकाशक
+	Put the caret in a content control first.	पहले कैरेट को किसी कंटेंट कंट्रोल में रखें।
+	Put the default commands back on the Quick Access Toolbar?	क्विक एक्सेस टूलबार पर डिफ़ॉल्ट कमांड वापस रखें?
+	Quadratic Root	द्विघात मूल
+	Quick Access Toolbar	क्विक एक्सेस टूलबार
+	Quick Parts	क्विक पार्ट्स
+	Quick Tables	क्विक तालिकाएँ
+	Quote	उद्धरण
+	Radical	मूलांक
+	Radical with Degree	घात के साथ मूलांक
+	Radicals	मूलांक
+	Raised/lowered	ऊपर/नीचे किया हुआ
+	Read Aloud	ज़ोर से पढ़ें
+	Read Aloud Status	ज़ोर से पढ़ने की स्थिति
+	Read Mode	पढ़ने का मोड
+	Read\nAloud	ज़ोर से\nपढ़ें
+	Read\nMode	पढ़ने का\nमोड
+	Reading	पढ़ना
+	Reading Column Width	पढ़ने के कॉलम की चौड़ाई
+	Reading Highlight	पढ़ने का हाइलाइट
+	Reading Line Spacing	पढ़ने का पंक्ति-अंतर
+	Reading Mode	पढ़ने का मोड
+	Reading Page Color	पढ़ने का पृष्ठ रंग
+	Reading Speed	पढ़ने की गति
+	Reading Text Size	पढ़ने के टेक्स्ट का आकार
+	Reads the clipboard's rich text and keeps its formatting.	क्लिपबोर्ड का रिच टेक्स्ट पढ़ता है और उसकी फ़ॉर्मेटिंग रखता है।
+	Reads the clipboard's web content and keeps its formatting.	क्लिपबोर्ड की वेब सामग्री पढ़ता है और उसकी फ़ॉर्मेटिंग रखता है।
+	Recent documents to show:	दिखाने के लिए हाल के दस्तावेज़:
+	Recently Used Fonts	हाल में इस्तेमाल किए गए फ़ॉन्ट
+	Recently used symbols:	हाल में इस्तेमाल किए गए सिंबल:
+	Recipient List	प्राप्तकर्ता सूची
+	Recipient lists	प्राप्तकर्ता सूचियाँ
+	Recipients: {count}	प्राप्तकर्ता: {count}
+	Recolor a one-color picture, such as an icon	एक-रंगी चित्र, जैसे आइकन, का रंग बदलें
+	Recolor Selected Ink	चुनी गई इंक का रंग बदलें
+	Record Macro	मैक्रो रिकॉर्ड करें
+	Recover documents	दस्तावेज़ रिकवर करें
+	Recover Unsaved Documents	बिना सहेजे दस्तावेज़ रिकवर करें
+	Recovery copy	रिकवरी कॉपी
+	Recovery is disabled while this document has a password.	इस दस्तावेज़ में पासवर्ड होने तक रिकवरी बंद है।
+	Red:	लाल:
+	Reduce Hanging Indent	हैंगिंग इंडेंट घटाएँ
+	Reference type:	संदर्भ का प्रकार:
+	References	संदर्भ
+	Reflection	प्रतिबिंब
+	Refresh printers	प्रिंटर रीफ़्रेश करें
+	Region:	क्षेत्र:
+	Registered	पंजीकृत
+	Registered Sign	पंजीकृत चिह्न
+	Regular expressions	रेगुलर एक्सप्रेशन
+	Reject	अस्वीकार करें
+	Reject All Changes	सभी परिवर्तन अस्वीकार करें
+	Reject Change	परिवर्तन अस्वीकार करें
+	Relationship	संबंध
+	Relative to original picture size	मूल चित्र के आकार के सापेक्ष
+	Remove Added Font	जोड़ा गया फ़ॉन्ट हटाएँ
+	Remove condition	शर्त हटाएँ
+	Remove Content Control	कंटेंट कंट्रोल हटाएँ
+	Remove every custom shortcut and restore the built-in keys?	हर कस्टम शॉर्टकट हटाकर बिल्ट-इन कुंजियाँ वापस लाएँ?
+	Remove every custom tab and group and show all tabs again?	हर कस्टम टैब और ग्रुप हटाकर सभी टैब फिर से दिखाएँ?
+	Remove field	फ़ील्ड हटाएँ
+	Remove Footer	फ़ुटर हटाएँ
+	Remove from Quick Access Toolbar	क्विक एक्सेस टूलबार से हटाएँ
+	Remove gradient stop	ग्रेडिएंट स्टॉप हटाएँ
+	Remove Header	हेडर हटाएँ
+	Remove Hyperlink	हाइपरलिंक हटाएँ
+	Remove my name from comments, changes and file properties when saving	सहेजते समय टिप्पणियों, परिवर्तनों और फ़ाइल गुणों से मेरा नाम हटाएँ
+	Remove Password	पासवर्ड हटाएँ
+	Remove Pen	पेन हटाएँ
+	Remove recipient	प्राप्तकर्ता हटाएँ
+	Remove row	पंक्ति हटाएँ
+	Remove series	सीरीज़ हटाएँ
+	Remove Space After Paragraph	अनुच्छेद के बाद का स्पेस हटाएँ
+	Remove Table of Contents	विषय-सूची हटाएँ
+	Remove the control once edited	एडिट होने के बाद कंट्रोल हटा दें
+	Remove the space before the punctuation	विराम-चिह्न से पहले का स्पेस हटाएँ
+	Remove Watermark	वॉटरमार्क हटाएँ
+	No watermark	कोई वॉटरमार्क नहीं
+	Picture watermark	चित्र वॉटरमार्क
+	Text watermark	टेक्स्ट वॉटरमार्क
+	Select Picture…	चित्र चुनें…
+	Semitransparent	अर्ध-पारदर्शी
+	Transparency:	पारदर्शिता:
+	Select a picture first.	पहले एक चित्र चुनें।
+	Rename Document	दस्तावेज़ का नाम बदलें
+	Reopen	फिर से खोलें
+	Repeat as header row on each page	हर पृष्ठ पर हेडर पंक्ति के रूप में दोहराएँ
+	Repeat Header Rows	हेडर पंक्तियाँ दोहराएँ
+	Repeating Section Content Control	दोहराने वाला सेक्शन कंटेंट कंट्रोल
+	Replace All	सभी बदलें
+	Replace as you type	टाइप करते समय बदलें
+	Replace Document Text	दस्तावेज़ का टेक्स्ट बदलें
+	Replace text as you type	टाइप करते समय टेक्स्ट बदलें
+	Replace with:	इससे बदलें:
+	Replay	रीप्ले
+	Research	शोध
+	Researcher	शोधकर्ता
+	Researcher needs an online service; WordCraft keeps your documents offline.	शोधकर्ता को एक ऑनलाइन सेवा चाहिए; WordCraft आपके दस्तावेज़ ऑफ़लाइन रखता है।
+	Reset All…	सब रीसेट करें…
+	Reset Character Formatting	वर्ण फ़ॉर्मेटिंग रीसेट करें
+	Reset Crop	क्रॉप रीसेट करें
+	Reset Default Formatting	डिफ़ॉल्ट फ़ॉर्मेटिंग रीसेट करें
+	Reset Graphic	ग्राफ़िक रीसेट करें
+	Reset Paragraph Formatting	अनुच्छेद फ़ॉर्मेटिंग रीसेट करें
+	Reset Picture	चित्र रीसेट करें
+	Reset tips	टिप्स रीसेट करें
+	Reset to Normal	सामान्य पर रीसेट करें
+	Reset\nGraphic	ग्राफ़िक\nरीसेट करें
+	Resize Table by Dragging	ड्रैग करके तालिका का आकार बदलें
+	Resolve	हल करें
+	Resolved	हल हो गया
+	Restart at 1	1 से फिर शुरू करें
+	Restart Each Page	हर पृष्ठ पर फिर शुरू करें
+	Restart Each Section	हर सेक्शन में फिर शुरू करें
+	Restart list after:	इसके बाद सूची फिर शुरू करें:
+	Restore opens an unsaved copy. Your original file stays unchanged.	पुनर्स्थापित करने पर एक बिना सहेजी कॉपी खुलती है। आपकी मूल फ़ाइल नहीं बदलती।
+	Restrict Editing	एडिटिंग प्रतिबंधित करें
+	Restrict\nEditing	एडिटिंग\nप्रतिबंधित करें
+	Results	परिणाम
+	Return address labels	वापसी पते के लेबल
+	Return address:	वापसी पता:
+	Reviewing	समीक्षा
+	Reviewing Pane	समीक्षा फलक
+	Reviewing — edits become suggestions	समीक्षा — एडिट सुझाव बन जाते हैं
+	Revised document	संशोधित दस्तावेज़
+	Rewind	रिवाइंड करें
+	Rewinding. Tell me when to stop.	रिवाइंड हो रहा है। रुकना हो तो बताइए।
+	Ribbon	रिबन
+	Ribbon and Quick Access Toolbar:	रिबन और क्विक एक्सेस टूलबार:
+	Ribbon tabs	रिबन टैब
+	Rich Text Content Control	रिच टेक्स्ट कंटेंट कंट्रोल
+	Rich Text Format (*.rtf)	रिच टेक्स्ट फ़ॉर्मेट (*.rtf)
+	Rich Text Format (RTF)	रिच टेक्स्ट फ़ॉर्मेट (RTF)
+	Right (vertical)	दाएँ (ऊर्ध्वाधर)
+	Right Arrow with Text Above	ऊपर टेक्स्ट के साथ दायाँ तीर
+	Right Arrow with Text Below	नीचे टेक्स्ट के साथ दायाँ तीर
+	Right Border	दायाँ बॉर्डर
+	Right border	दायाँ बॉर्डर
+	Right Bracket Twice	दायाँ कोष्ठक दो बार
+	Right indent	दायाँ इंडेंट
+	Right Margin	दायाँ हाशिया
+	Right Only	केवल दायाँ
+	Right-to-left	दाएँ से बाएँ
+	Right-to-Left Section	दाएँ से बाएँ सेक्शन
+	Right-to-Left Table	दाएँ से बाएँ तालिका
+	Right-to-Left Text Direction	दाएँ से बाएँ टेक्स्ट दिशा
+	Rightwards Arrow Above	ऊपर दाईं ओर तीर
+	Rightwards Harpoon Above	ऊपर दाईं ओर हार्पून
+	Romanian	रोमानियाई
+	Roots of ax²+bx+c	ax²+bx+c के मूल
+	Rotate all text 270°	सारा टेक्स्ट 270° घुमाएँ
+	Rotate all text 90°	सारा टेक्स्ट 90° घुमाएँ
+	Rotate Left 90°	बाईं ओर 90° घुमाएँ
+	Rotate Right 90°	दाईं ओर 90° घुमाएँ
+	Rotate with shape	आकृति के साथ घुमाएँ
+	Rounded	गोल
+	Row	पंक्ति
+	Row:	पंक्ति:
+	Rows & Columns	पंक्तियाँ और कॉलम
+	Ruby text:	रूबी टेक्स्ट:
+	Rules	नियम
+	Run-in	साथ में चलने वाला
+	Résumé	बायोडेटा
+	SAMPLE	नमूना
+	Sat:	संतृप्ति:
+	Saturation and recolor	संतृप्ति और रंग बदलें
+	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	किसी दूसरे फ़ॉर्मेट में कॉपी सहेजें। प्रिंटिंग एक PDF के ज़रिए होती है जिसे आप किसी भी व्यूअर से प्रिंट कर सकते हैं।
+	Save as Word Template…	Word टेम्पलेट के रूप में सहेजें…
+	Save documents	दस्तावेज़ सहेजें
+	Save the document to turn on AutoSave	ऑटोसेव चालू करने के लिए दस्तावेज़ सहेजें
+	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)	ऑटोसेव चालू करने के लिए दस्तावेज़ सहेजें (जो फ़ाइल आपने केवल खोली है, वह सहेजने तक दोबारा नहीं लिखी जाती)
+	Save these pages as PDF…	इन पृष्ठों को PDF के रूप में सहेजें…
+	Saved. Saved again. Still saved. It's very saved.	सहेज लिया। फिर से सहेज लिया। अब भी सहेजा हुआ है। बहुत ज़्यादा सहेजा हुआ है।
+	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	आपके टेम्पलेट फ़ोल्डर में .dotx टेम्पलेट सहेजता है। यह फ़ाइल › नया में व्यक्तिगत के अंतर्गत दिखता है।
+	Saving {name} was cancelled, so it is still open and nothing was lost.	{name} को सहेजना रद्द हुआ, इसलिए यह अभी भी खुला है और कुछ नहीं खोया।
+	Sayings	कहावतें
+	Sayings:	कहावतें:
+	Scale	स्केल
+	Scale Drawing	ड्रॉइंग स्केल करें
+	Scale to paper size	काग़ज़ के आकार के अनुसार स्केल करें
+	Scatter	स्कैटर
+	Script	स्क्रिप्ट
+	Scroll ribbon left	रिबन बाईं ओर स्क्रॉल करें
+	Scroll ribbon right	रिबन दाईं ओर स्क्रॉल करें
+	Search Commands	कमांड खोजें
+	Search commands and help	कमांड और सहायता खोजें
+	Search document	दस्तावेज़ में खोजें
+	Search for templates	टेम्पलेट खोजें
+	Search icons	आइकन खोजें
+	Search Options	खोज विकल्प
+	Secant Function	सेकेंट फ़ंक्शन
+	Section 1.01	सेक्शन 1.01
+	Section Break	सेक्शन ब्रेक
+	Section Breaks	सेक्शन ब्रेक
+	Section Character	सेक्शन वर्ण
+	Section direction:	सेक्शन की दिशा:
+	Section Mark	सेक्शन चिह्न
+	Section Properties	सेक्शन गुण
+	Sections	सेक्शन
+	See	देखें
+	select a chart first	पहले एक चार्ट चुनें
+	select a connector first	पहले एक कनेक्टर चुनें
+	select a drawing canvas first	पहले एक ड्रॉइंग कैनवास चुनें
+	select a floating picture or shape first	पहले कोई तैरता चित्र या आकृति चुनें
+	select a group first	पहले एक ग्रुप चुनें
+	select a picture first	पहले एक चित्र चुनें
+	select a picture or shape first	पहले कोई चित्र या आकृति चुनें
+	Select a picture, shape, chart or table to describe it.	किसी चित्र, आकृति, चार्ट या तालिका का विवरण लिखने के लिए उसे चुनें।
+	Select a place in this document:	इस दस्तावेज़ में कोई जगह चुनें:
+	Select a printer	एक प्रिंटर चुनें
+	select a shape first	पहले एक आकृति चुनें
+	Select a shape, text box or drawing canvas to format its fill.	फ़िल फ़ॉर्मेट करने के लिए कोई आकृति, टेक्स्ट बॉक्स या ड्रॉइंग कैनवास चुनें।
+	select a text box first	पहले एक टेक्स्ट बॉक्स चुनें
+	select a text box linked to another first	पहले किसी दूसरे से लिंक किया गया टेक्स्ट बॉक्स चुनें
+	Select Cell	सेल चुनें
+	Select Column	कॉलम चुनें
+	Select Heading and Content	शीर्षक और सामग्री चुनें
+	Select Line	पंक्ति चुनें
+	Select Paragraph	अनुच्छेद चुनें
+	Select Range	रेंज चुनें
+	Select Recipients	प्राप्तकर्ता चुनें
+	select recipients first	पहले प्राप्तकर्ता चुनें
+	Select recipients first to choose from their fields.	उनके फ़ील्ड में से चुनने के लिए पहले प्राप्तकर्ता चुनें।
+	Select recipients first to match their fields.	उनके फ़ील्ड मिलाने के लिए पहले प्राप्तकर्ता चुनें।
+	Select Row	पंक्ति चुनें
+	Select Sentence	वाक्य चुनें
+	Select Table	तालिका चुनें
+	Select Table Cells by Clicking	क्लिक करके तालिका सेल चुनें
+	Select Text	टेक्स्ट चुनें
+	Select Text with Similar Formatting	मिलती-जुलती फ़ॉर्मेटिंग वाला टेक्स्ट चुनें
+	Select text, then tick who can still edit it.	टेक्स्ट चुनें, फिर चिह्नित करें कि कौन अब भी उसे एडिट कर सकता है।
+	select two or more cells to merge	मर्ज करने के लिए दो या अधिक सेल चुनें
+	select two or more pictures or shapes first (Shift+click)	पहले दो या अधिक चित्र या आकृतियाँ चुनें (Shift+क्लिक)
+	Select Word	शब्द चुनें
+	Select\nRecipients	प्राप्तकर्ता\nचुनें
+	Selected Fields	चुने गए फ़ील्ड
+	Selected text	चुना गया टेक्स्ट
+	Selection Pane	चयन फलक
+	Send the document straight to the system print dialog, or save a copy in another format below.	दस्तावेज़ को सीधे सिस्टम के प्रिंट डायलॉग में भेजें, या नीचे किसी दूसरे फ़ॉर्मेट में कॉपी सहेजें।
+	Sentence	वाक्य
+	Sentence case.	वाक्य केस।
+	Separate text at	टेक्स्ट को यहाँ से अलग करें
+	Separator:	विभाजक:
+	Sepia	सेपिया
+	Sequence name:	क्रम का नाम:
+	Serbian (Cyrillic)	सर्बियाई (सिरिलिक)
+	Serbian (Latin)	सर्बियाई (लैटिन)
+	Series name	सीरीज़ का नाम
+	Series {n}	सीरीज़ {n}
+	Set As Default	डिफ़ॉल्ट के रूप में सेट करें
+	Set As Default (Font)	डिफ़ॉल्ट के रूप में सेट करें (फ़ॉन्ट)
+	Set As Default (Page Setup)	डिफ़ॉल्ट के रूप में सेट करें (पृष्ठ सेटअप)
+	Set As Default (Paragraph)	डिफ़ॉल्ट के रूप में सेट करें (अनुच्छेद)
+	Set Caret	कैरेट सेट करें
+	Set Character Formatting	वर्ण फ़ॉर्मेटिंग सेट करें
+	Set Date	दिनांक सेट करें
+	Set Equation	समीकरण सेट करें
+	Set Numbering Value	क्रमांकन मान सेट करें
+	Set Paragraph Formatting	अनुच्छेद फ़ॉर्मेटिंग सेट करें
+	Set Proofing Language…	प्रूफ़िंग भाषा सेट करें…
+	Setting:	सेटिंग:
+	Shading	छायांकन
+	Shadow, glow and soft edges	छाया, चमक और मुलायम किनारे
+	Shape Fill	आकृति फ़िल
+	Shape Format	आकृति फ़ॉर्मेट
+	Shape Outline	आकृति आउटलाइन
+	Shape Styles	आकृति शैलियाँ
+	{key} starts a new line without starting a new paragraph.	{key} नया अनुच्छेद शुरू किए बिना नई पंक्ति शुरू करता है।
+	Shipping labels	शिपिंग लेबल
+	Shortcut key:	शॉर्टकट कुंजी:
+	Show alignment guides when moving pictures and shapes	चित्र और आकृतियाँ खिसकाते समय संरेखण गाइड दिखाएँ
+	Show all formatting marks	सभी फ़ॉर्मेटिंग चिह्न दिखाएँ
+	Show All Levels	सभी स्तर दिखाएँ
+	Show all revisions inline	सभी संशोधन इनलाइन दिखाएँ
+	Show changes at:	परिवर्तन यहाँ दिखाएँ:
+	Show changes in:	परिवर्तन इसमें दिखाएँ:
+	Show Comments	टिप्पणियाँ दिखाएँ
+	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	दस्तावेज़ों को उलटे रंगों में दिखाएँ, जैसे व्यू › मोड बदलें। सहेजना, प्रिंट और PDF नहीं बदलते।
+	Show every bibliography field	ग्रंथसूची का हर फ़ील्ड दिखाएँ
+	Show First Line Only	केवल पहली पंक्ति दिखाएँ
+	Show in the Styles gallery	शैली गैलरी में दिखाएँ
+	Show its list number	इसकी सूची संख्या दिखाएँ
+	Show its number relative to this field	इस फ़ील्ड के सापेक्ष इसकी संख्या दिखाएँ
+	Show its number with all higher levels	सभी ऊँचे स्तरों के साथ इसकी संख्या दिखाएँ
+	Show KeyTips (Alt or F10)	कीटिप्स दिखाएँ (Alt या F10)
+	Show Level	स्तर दिखाएँ
+	Show Level 1	स्तर 1 दिखाएँ
+	Show Level 2	स्तर 2 दिखाएँ
+	Show Level 3	स्तर 3 दिखाएँ
+	Show Level 4	स्तर 4 दिखाएँ
+	Show Level 5	स्तर 5 दिखाएँ
+	Show Level 6	स्तर 6 दिखाएँ
+	Show Level 7	स्तर 7 दिखाएँ
+	Show Level 8	स्तर 8 दिखाएँ
+	Show Level 9	स्तर 9 दिखाएँ
+	Show Markup	मार्कअप दिखाएँ
+	Show Notes	नोट्स दिखाएँ
+	Show only comments and formatting in balloons	बैलून में केवल टिप्पणियाँ और फ़ॉर्मेटिंग दिखाएँ
+	Show only records that will be merged	केवल वे रिकॉर्ड दिखाएँ जो मर्ज होंगे
+	Show or Hide Style	शैली दिखाएँ या छिपाएँ
+	Show Quick Access Toolbar	क्विक एक्सेस टूलबार दिखाएँ
+	Show revisions in balloons	संशोधन बैलून में दिखाएँ
+	Show Text Formatting	टेक्स्ट फ़ॉर्मेटिंग दिखाएँ
+	Show the Assistant	असिस्टेंट दिखाएँ
+	Show the community button in the title bar	टाइटल बार में कम्युनिटी बटन दिखाएँ
+	Show the equation in the line of text	समीकरण को टेक्स्ट की पंक्ति में दिखाएँ
+	Show the equation on a line of its own	समीकरण को अलग पंक्ति में दिखाएँ
+	Show the mini toolbar when text is selected	टेक्स्ट चुनने पर मिनी टूलबार दिखाएँ
+	Show the ribbon	रिबन दिखाएँ
+	Show the Start screen when WordCraft starts	WordCraft शुरू होने पर स्टार्ट स्क्रीन दिखाएँ
+	Show the tips you asked not to see again.	वे टिप्स दिखाएँ जिन्हें आपने फिर न दिखाने को कहा था।
+	Show/Hide ¶	दिखाएँ/छिपाएँ ¶
+	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	दिखाएँ/छिपाएँ ¶ ({key}) आपके टेक्स्ट में छिपे स्पेस, टैब और ब्रेक दिखाता है।
+	Show\nComments	टिप्पणियाँ\nदिखाएँ
+	Showing the first {count} items.	पहले {count} आइटम दिखाए जा रहे हैं।
+	Shows a tree: each item below the item it belongs to.	एक ट्री दिखाता है: हर आइटम उस आइटम के नीचे जिससे वह जुड़ा है।
+	Shows items around a central idea: the first item is the centre.	एक केंद्रीय विचार के चारों ओर आइटम दिखाता है: पहला आइटम केंद्र है।
+	Shows items of equal weight as blocks in rows.	बराबर महत्व वाले आइटम को पंक्तियों में ब्लॉक के रूप में दिखाता है।
+	Shows overlapping ideas as overlapping circles.	एक-दूसरे पर चढ़े विचारों को एक-दूसरे पर चढ़े वृत्तों के रूप में दिखाता है।
+	Shows parts of a whole as quadrants.	पूरे के हिस्सों को चतुर्थांशों के रूप में दिखाता है।
+	Shows parts that build on each other, largest at the bottom.	एक-दूसरे पर टिके हिस्से दिखाता है, सबसे बड़ा सबसे नीचे।
+	Shows steps in order, left to right, with arrows between them.	चरणों को क्रम से, बाएँ से दाएँ, बीच में तीरों के साथ दिखाता है।
+	Shows steps that repeat, around a circle.	दोहराए जाने वाले चरणों को एक वृत्त में दिखाता है।
+	Shrink Font 1 Point	फ़ॉन्ट 1 पॉइंट छोटा करें
+	Shrink text	टेक्स्ट छोटा करें
+	Side to Side	अगल-बगल
+	Side\nto Side	अगल-\nबगल
+	Sides of a right triangle	समकोण त्रिभुज की भुजाएँ
+	Signature Line	हस्ताक्षर पंक्ति
+	Simple Frame	सादा फ़्रेम
+	Sine and cosine series of f(x)	f(x) की साइन और कोसाइन श्रेणी
+	Sine Function	साइन फ़ंक्शन
+	Sine theta	साइन थीटा
+	Single	एकल
+	Single Brackets	एकल कोष्ठक
+	Single Closing Quote	एकल बंद उद्धरण चिह्न
+	Single label	एकल लेबल
+	Single Left Angle	एकल बायाँ कोण कोष्ठक
+	Single Left Bar	एकल बाईं खड़ी रेखा
+	Single Left Brace	एकल बायाँ मझला कोष्ठक
+	Single Left Bracket	एकल बायाँ वर्ग कोष्ठक
+	Single Left Parenthesis	एकल बायाँ गोल कोष्ठक
+	Single Opening Quote	एकल खुला उद्धरण चिह्न
+	Single Right Brace	एकल दायाँ मझला कोष्ठक
+	Single Right Bracket	एकल दायाँ वर्ग कोष्ठक
+	Single Right Parenthesis	एकल दायाँ गोल कोष्ठक
+	Single Spacing	एकल पंक्ति-अंतर
+	Site name	साइट का नाम
+	Size (pt):	आकार (pt):
+	Size and Crop…	आकार और क्रॉप…
+	Sketchbook	स्केचबुक
+	Skewed Fraction	तिरछी भिन्न
+	Skip citations & bibliography	उद्धरण और ग्रंथसूची छोड़ें
+	Skip Citations and Bibliography	उद्धरण और ग्रंथसूची छोड़ें
+	Skip Record If	रिकॉर्ड छोड़ें यदि
+	Skip Record If…	रिकॉर्ड छोड़ें यदि…
+	Slant Down	नीचे की ओर झुका
+	Slant Up	ऊपर की ओर झुका
+	Small caps	छोटे बड़े अक्षर
+	Small change	छोटा परिवर्तन
+	Smart quotes instead of straight quotes	सीधे उद्धरण चिह्नों की जगह स्मार्ट उद्धरण चिह्न
+	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	सहज स्क्रॉलिंग और ज़ूमिंग, और धीरे से उभरते मेनू और बटन। बंद करने पर हर परिवर्तन तुरंत दिखता है।
+	Soft Edge	मुलायम किनारा
+	Soft Edges	मुलायम किनारे
+	Soft Glow	हल्की चमक
+	Solid Accent	ठोस एक्सेंट
+	Solid fill	ठोस फ़िल
+	Sometimes	कभी-कभी
+	Sort by:	इससे क्रमबद्ध करें:
+	Sort order:	क्रम:
+	Sort Recipients	प्राप्तकर्ता क्रमबद्ध करें
+	Source code: github.com/storytold/wordcraft	सोर्स कोड: github.com/storytold/wordcraft
+	Source Manager	स्रोत प्रबंधक
+	Source type:	स्रोत का प्रकार:
+	Sources in this document:	इस दस्तावेज़ के स्रोत:
+	South	दक्षिण
+	Space	स्पेस
+	Space after	बाद में स्पेस
+	Space after: {pt} pt	बाद में स्पेस: {pt} pt
+	Space before	पहले स्पेस
+	Space before/after:	पहले/बाद में स्पेस:
+	Space before: {pt} pt	पहले स्पेस: {pt} pt
+	Spacing (pt):	अंतराल (pt):
+	Spanish (Latin America)	स्पेनिश (लैटिन अमेरिका)
+	Spanish (Mexico)	स्पेनिश (मेक्सिको)
+	Spanish (Spain)	स्पेनिश (स्पेन)
+	Spanish (Uruguay)	स्पेनिश (उरुग्वे)
+	Sparse Matrices	विरल मैट्रिक्स
+	Special Characters	विशेष वर्ण
+	Specify height:	ऊँचाई बताएँ:
+	Speech	वाणी
+	Spelling & Grammar	वर्तनी और व्याकरण
+	Spelling &\nGrammar	वर्तनी और\nव्याकरण
+	Spelling and grammar are checked in {language}.	वर्तनी और व्याकरण की जाँच {language} में होती है।
+	Spelling Suggestions	वर्तनी सुझाव
+	Spike	संग्रह
+	Split Cells	सेल विभाजित करें
+	Split Table	तालिका विभाजित करें
+	Spreadsheet Table	स्प्रेडशीट तालिका
+	Square Root	वर्गमूल
+	Square Root with Degree	घात के साथ वर्गमूल
+	Square Union	वर्ग संघ
+	Stack Object	स्टैक ऑब्जेक्ट
+	Stack Object (Three)	स्टैक ऑब्जेक्ट (तीन)
+	Stacked	ऊपर-नीचे रखा
+	Stacked Bar	स्टैक्ड बार
+	Stacked Column	स्टैक्ड कॉलम
+	Stacked Fraction	ऊपर-नीचे भिन्न
+	Stacked, no bar	ऊपर-नीचे, बिना रेखा
+	Standard Colors	मानक रंग
+	Start Enforcing Protection	सुरक्षा लागू करना शुरू करें
+	Start Mail Merge	मेल मर्ज शुरू करें
+	Start Mail\nMerge	मेल मर्ज\nशुरू करें
+	Start-up	स्टार्ट-अप
+	State	राज्य
+	Still there? I can hear you thinking.	अभी भी हैं? मुझे आपके सोचने की आवाज़ आ रही है।
+	Stop Protection	सुरक्षा बंद करें
+	Stop Reading	पढ़ना बंद करें
+	Stopped	रुका हुआ
+	Straight Arrow Connector	सीधा तीर कनेक्टर
+	Straight Connector	सीधा कनेक्टर
+	Stroke {n} of {total}	स्ट्रोक {n} / {total}
+	Strong	प्रबल
+	Structure Actions	संरचना कार्रवाइयाँ
+	Structures	संरचनाएँ
+	Studio cover	स्टूडियो कवर
+	Studio handbook (sample)	स्टूडियो हैंडबुक (नमूना)
+	Style based on:	शैली इस पर आधारित:
+	Style Inspector	शैली निरीक्षक
+	Style name:	शैली का नाम:
+	Style Set	शैली सेट
+	Style: {style}	शैली: {style}
+	Styles Pane	शैली फलक
+	Styles:	शैलियाँ:
+	Subentry:	उप-प्रविष्टि:
+	Submit print job	प्रिंट जॉब भेजें
+	Submitting print job…	प्रिंट जॉब भेजा जा रहा है…
+	Subscript-Superscript	सबस्क्रिप्ट-सुपरस्क्रिप्ट
+	Subscripts and Superscripts	सबस्क्रिप्ट और सुपरस्क्रिप्ट
+	Subset:	उपसमुच्चय:
+	Subtle Emphasis	हल्का ज़ोर
+	Subtle Reference	हल्का संदर्भ
+	Suggested	सुझाया गया
+	Sum	योग
+	Sum of cosines	कोसाइनों का योग
+	Sum or difference of sines	साइनों का योग या अंतर
+	Summation	योग
+	Summation from 0 to n	0 से n तक योग
+	Summation over binomials	द्विपदों पर योग
+	Summation with Limits	सीमाओं के साथ योग
+	Summation with Lower Limit	निचली सीमा के साथ योग
+	Summation with Subscript Limit	सबस्क्रिप्ट सीमा के साथ योग
+	Summation with Subscript-Superscript Limits	सबस्क्रिप्ट-सुपरस्क्रिप्ट सीमाओं के साथ योग
+	Summations	योग
+	Suppress line numbers	पंक्ति संख्याएँ न दिखाएँ
+	Surface Integral	पृष्ठ समाकल
+	Surface Integral with Limits	सीमाओं के साथ पृष्ठ समाकल
+	Surface Integral with Stacked Limits	ऊपर-नीचे सीमाओं के साथ पृष्ठ समाकल
+	Swap footnotes and endnotes	फ़ुटनोट और एंडनोट आपस में बदलें
+	Swedish	स्वीडिश
+	Switch Modes	मोड बदलें
+	Switch Windows	विंडो बदलें
+	Switch\nModes	मोड\nबदलें
+	Switch\nWindows	विंडो\nबदलें
+	Synchronous Scrolling	एक साथ स्क्रॉलिंग
+	Synonyms	पर्यायवाची
+numerals	System	सिस्टम
+	Tab Character	टैब वर्ण
+	Tab character	टैब वर्ण
+	Tab characters	टैब वर्ण
+	Tab leader:	टैब लीडर:
+	Tab stop position:	टैब स्टॉप की स्थिति:
+	Tab stops to be cleared:	साफ़ किए जाने वाले टैब स्टॉप:
+	Table Column Width	तालिका कॉलम की चौड़ाई
+	Table Design	तालिका डिज़ाइन
+	Table direction:	तालिका की दिशा:
+	Table Grid	तालिका ग्रिड
+	Table Layout	तालिका लेआउट
+	Table of Authorities	प्राधिकरणों की तालिका
+	Table of Contents	विषय-सूची
+	Table of Contents Options	विषय-सूची विकल्प
+	Table of Contents Styles	विषय-सूची शैलियाँ
+	Table of Figures	चित्रों की तालिका
+	Table of\nContents	विषय-\nसूची
+	Table Properties	तालिका गुण
+	Table Properties…	तालिका गुण…
+	Table Row Height	तालिका पंक्ति की ऊँचाई
+	Table size	तालिका का आकार
+	Table Style Options	तालिका शैली विकल्प
+	Table Styles	तालिका शैलियाँ
+	Tabs…	टैब…
+	Tabular List	सारणीबद्ध सूची
+	Tag	टैग
+	Take the last match on the page	पृष्ठ पर अंतिम मेल लें
+	Take your time. The page isn't going anywhere. Neither am I. Ever.	आराम से। पृष्ठ कहीं नहीं जा रहा। मैं भी नहीं। कभी नहीं।
+	Tangent formula	टैंजेंट सूत्र
+	Tangent Function	टैंजेंट फ़ंक्शन
+	TC entry fields	TC प्रविष्टि फ़ील्ड
+	Technology	तकनीक
+	Templates and Add-ins	टेम्पलेट और ऐड-इन
+	Templates you save in your templates folder show up here.	आप अपने टेम्पलेट फ़ोल्डर में जो टेम्पलेट सहेजेंगे, वे यहाँ दिखेंगे।
+	Text Box	टेक्स्ट बॉक्स
+	Text boxes	टेक्स्ट बॉक्स
+	text boxes can't go inside a text box	टेक्स्ट बॉक्स किसी टेक्स्ट बॉक्स के अंदर नहीं जा सकते
+	Text Direction	टेक्स्ट दिशा
+	Text Effects	टेक्स्ट इफ़ेक्ट
+	Text Effects and Typography	टेक्स्ट इफ़ेक्ट और टाइपोग्राफ़ी
+	Text Fill	टेक्स्ट फ़िल
+	Text from File	फ़ाइल से टेक्स्ट
+	Text Highlight Color	टेक्स्ट हाइलाइट रंग
+	Text indent at:	टेक्स्ट इंडेंट:
+	Text of the nearest paragraph with a given style (running headers)	दी गई शैली वाले सबसे पास के अनुच्छेद का टेक्स्ट (चलते हेडर)
+	Text Outline	टेक्स्ट आउटलाइन
+	Text over Colon Equal	कोलन बराबर के ऊपर टेक्स्ट
+	Text over Equal	बराबर के ऊपर टेक्स्ट
+	Text Pane	टेक्स्ट फलक
+	Text size	टेक्स्ट का आकार
+	Text snaps to characters	टेक्स्ट वर्णों पर चिपकता है
+	Text to display:	दिखाने के लिए टेक्स्ट:
+	Text Wrapping	टेक्स्ट रैपिंग
+	Text\nBox	टेक्स्ट\nबॉक्स
+	Text\nDirection	टेक्स्ट\nदिशा
+	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	वह फ़ॉर्मेट सब कुछ नहीं रखता, इसलिए दस्तावेज़ अभी भी खुला है। आगे बढ़ने के लिए इसे Word दस्तावेज़ (.docx) के रूप में सहेजें।
+	That password isn't right. Check it (passwords are case-sensitive) and try again.	वह पासवर्ड सही नहीं है। इसे जाँचें (पासवर्ड में छोटे-बड़े अक्षर मायने रखते हैं) और फिर कोशिश करें।
+	The clipboard is empty.	क्लिपबोर्ड खाली है।
+	the Clipboard pane is empty	क्लिपबोर्ड फलक खाली है
+	the cursor isn't in a table	कर्सर तालिका में नहीं है
+	The date it is today	आज का दिनांक
+	The document has no bookmarks yet.	दस्तावेज़ में अभी कोई बुकमार्क नहीं है।
+	the document is protected	दस्तावेज़ सुरक्षित है
+	The document is read only, except for regions marked editable.	दस्तावेज़ केवल पढ़ने के लिए है, एडिट योग्य चिह्नित क्षेत्रों को छोड़कर।
+	The document will be saved with a password. Save it to protect it.	दस्तावेज़ पासवर्ड के साथ सहेजा जाएगा। इसे सुरक्षित करने के लिए सहेजें।
+	The document you are editing keeps the names and dates; only the saved file leaves them out.	आप जिस दस्तावेज़ को एडिट कर रहे हैं उसमें नाम और दिनांक रहते हैं; केवल सहेजी गई फ़ाइल में वे नहीं होते।
+	The margins don't fit on a page this size; make the margins smaller first.	इस आकार के पृष्ठ पर हाशिये नहीं समाते; पहले हाशिये छोटे करें।
+	The measurement must be between {min} and {max}.	माप {min} और {max} के बीच होना चाहिए।
+	The new style takes the formatting of the current paragraph.	नई शैली वर्तमान अनुच्छेद की फ़ॉर्मेटिंग लेती है।
+	The Normal template couldn't be read, so this document uses WordCraft's built-in formatting.	Normal टेम्पलेट पढ़ा नहीं जा सका, इसलिए यह दस्तावेज़ WordCraft की बिल्ट-इन फ़ॉर्मेटिंग इस्तेमाल करता है।
+	The number must be a divisor of {max}.	संख्या {max} का भाजक होनी चाहिए।
+	The number must be between 1 and {max}.	संख्या 1 और {max} के बीच होनी चाहिए।
+	the paragraph is empty	अनुच्छेद खाली है
+	the paragraph starts with a space	अनुच्छेद स्पेस से शुरू होता है
+	The password is optional; without it anyone can stop the protection.	पासवर्ड वैकल्पिक है; इसके बिना कोई भी सुरक्षा बंद कर सकता है।
+	The password is removed. Save the document to keep the change.	पासवर्ड हटा दिया गया। परिवर्तन रखने के लिए दस्तावेज़ सहेजें।
+	The printer, two-sided printing and pages per sheet are chosen in that dialog.	प्रिंटर, दोनों तरफ़ प्रिंटिंग और प्रति शीट पृष्ठ उसी डायलॉग में चुने जाते हैं।
+	The recipient-list field that fills each part of an address block and greeting line.	प्राप्तकर्ता सूची का वह फ़ील्ड जो पता ब्लॉक और अभिवादन पंक्ति का हर हिस्सा भरता है।
+	The spelling and grammar check is complete.	वर्तनी और व्याकरण की जाँच पूरी हुई।
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	{language} का वर्तनी शब्दकोश पढ़ा नहीं जा सका, इसलिए उसकी जाँच नहीं होती। फ़ाइल: {file}। कारण: {reason}
+	the Spike is empty	संग्रह खाली है
+	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	सिस्टम का फ़ाइल डायलॉग उपलब्ध नहीं है, इसलिए WordCraft अपना डायलॉग दिखाता है। सिस्टम डायलॉग के लिए कोई फ़ाइल चूज़र पोर्टल (जैसे xdg-desktop-portal-gtk) या zenity इंस्टॉल करें।
+	The text at the insertion point is marked Do not check spelling or grammar.	प्रविष्टि बिंदु के टेक्स्ट पर “वर्तनी या व्याकरण न जाँचें” चिह्नित है।
+	The time right now	अभी का समय
+	Theme Colors	थीम रंग
+	Theme Fonts	थीम फ़ॉन्ट
+	Theme List	थीम सूची
+	Themes	थीम
+	Then by	फिर इससे
+	Then insert:	तो प्रविष्ट करें:
+	there is no ink to replay	रीप्ले करने के लिए कोई इंक नहीं है
+	there is nothing to undo	पूर्ववत करने के लिए कुछ नहीं है
+	there's no citation after the caret	कैरेट के बाद कोई उद्धरण नहीं है
+	Thesaurus	शब्दकोश (समानार्थी)
+	These marks show even when Show/Hide ¶ is off.	ये चिह्न दिखाएँ/छिपाएँ ¶ बंद होने पर भी दिखते हैं।
+	These merge fields aren't in the recipient list:	ये मर्ज फ़ील्ड प्राप्तकर्ता सूची में नहीं हैं:
+	These settings will be used for new documents.	ये सेटिंग्स नए दस्तावेज़ों के लिए इस्तेमाल होंगी।
+	Thick	मोटी
+	Thick Frame	मोटा फ़्रेम
+	Thin	पतली
+	This cannot be undone. Your original file stays unchanged.	इसे पूर्ववत नहीं किया जा सकता। आपकी मूल फ़ाइल नहीं बदलती।
+	this chart was made in another program: WordCraft shows it but can't edit it	यह चार्ट किसी दूसरे प्रोग्राम में बना था: WordCraft इसे दिखाता है पर एडिट नहीं कर सकता
+	This document	यह दस्तावेज़
+	This document only?	केवल यह दस्तावेज़?
+	This field has no options.	इस फ़ील्ड के कोई विकल्प नहीं हैं।
+	This folder can't be read: {error}	यह फ़ोल्डर पढ़ा नहीं जा सकता: {error}
+	This font has no characters to show.	इस फ़ॉन्ट में दिखाने के लिए कोई वर्ण नहीं है।
+	this item is already at the top level	यह आइटम पहले से सबसे ऊपरी स्तर पर है
+	This page	यह पृष्ठ
+	This password type isn't supported.	यह पासवर्ड प्रकार सपोर्ट नहीं होता।
+	This point forward	यहाँ से आगे
+	This section	यह सेक्शन
+	this session has no Normal template (headless or without preferences)	इस सत्र में कोई Normal टेम्पलेट नहीं है (हेडलेस या प्राथमिकताओं के बिना)
+	this session has no Normal template (headless or without preferences): use "scope": "document"	इस सत्र में कोई Normal टेम्पलेट नहीं है (हेडलेस या प्राथमिकताओं के बिना): "scope": "document" इस्तेमाल करें
+	this text box is already linked: break the link first	यह टेक्स्ट बॉक्स पहले से लिंक है: पहले लिंक तोड़ें
+	Three	तीन
+	Through	आर-पार
+	Tight	सटा हुआ
+	Tilde	टिल्ड
+	Tip	टिप
+	Tips ({n})	टिप्स ({n})
+preview	Title	शीर्षक
+	Title Bar	टाइटल बार
+	Title from the document properties	दस्तावेज़ गुणों से शीर्षक
+	Title:	शीर्षक:
+	To open Word documents with WordCraft by default: select one in Finder, choose File › Get Info, pick WordCraft under Open with, then click Change All.	Word दस्तावेज़ों को डिफ़ॉल्ट रूप से WordCraft में खोलने के लिए: Finder में एक चुनें, फ़ाइल › जानकारी लें चुनें, इससे खोलें के अंतर्गत WordCraft चुनें, फिर सभी बदलें पर क्लिक करें।
+	To:	तक:
+	TOA Heading	TOA शीर्षक
+	TOC Heading	विषय-सूची शीर्षक
+	TOC {n}	विषय-सूची {n}
+	Today	आज
+	tOGGLE cASE	केस उलटें
+	Toggle Check Box	चेक बॉक्स टॉगल करें
+	Toggle Field Codes	फ़ील्ड कोड टॉगल करें
+	Toggle Unicode Character	Unicode वर्ण टॉगल करें
+	Top and Bottom	ऊपर और नीचे
+	Top Border	ऊपरी बॉर्डर
+	Top Left Cell	ऊपर बायाँ सेल
+	Top Margin	ऊपरी हाशिया
+	Top of Page	पृष्ठ के ऊपर
+	Top of the Document	दस्तावेज़ का शीर्ष
+	Top Right Cell	ऊपर दायाँ सेल
+	Total Row	कुल पंक्ति
+	Track Changes	परिवर्तन ट्रैक करें
+	Track Changes Options	परिवर्तन ट्रैकिंग विकल्प
+	Track Changes: On	परिवर्तन ट्रैकिंग: चालू
+	Track formatting	फ़ॉर्मेटिंग ट्रैक करें
+	Track\nChanges	परिवर्तन\nट्रैक करें
+	Track\nChanges ✓	परिवर्तन\nट्रैक करें ✓
+	Tracked changes	ट्रैक किए गए परिवर्तन
+	Trademark	ट्रेडमार्क
+	Trademark Sign	ट्रेडमार्क चिह्न
+	Transport	परिवहन
+	Triangle Down	नीचे त्रिभुज
+	Triangle Up	ऊपर त्रिभुज
+	Trigonometric Functions	त्रिकोणमितीय फ़ंक्शन
+	Triple	तिहरा
+	Triple Dot	तिहरा बिंदु
+	Triple Integral	त्रि-समाकल
+	Triple Integral with Limits	सीमाओं के साथ त्रि-समाकल
+	Triple Integral with Stacked Limits	ऊपर-नीचे सीमाओं के साथ त्रि-समाकल
+	Trust Center	ट्रस्ट सेंटर
+	Tue	मंगल
+	Turkish	तुर्की
+	turn on View Side by Side first	पहले अगल-बगल देखें चालू करें
+	Two	दो
+	Two-sided printing	दोनों तरफ़ प्रिंटिंग
+	Two-sided: long edge	दोनों तरफ़: लंबा किनारा
+	Two-sided: short edge	दोनों तरफ़: छोटा किनारा
+	Type +2 or -1 to move from the page you are on.	जिस पृष्ठ पर हैं वहाँ से जाने के लिए +2 या -1 लिखें।
+	Type a command, e.g. "insert table"	कमांड लिखें, जैसे "तालिका प्रविष्ट करें"
+	Type a New List…	नई सूची लिखें…
+	Type a page number, or +2 / -1.	पृष्ठ संख्या लिखें, या +2 / -1।
+	Type a size in any unit, such as 5 cm or 300 px. The other side follows, so the picture keeps its proportions.	किसी भी इकाई में आकार लिखें, जैसे 5 cm या 300 px। दूसरी तरफ़ अपने-आप बदलती है, ताकि चित्र का अनुपात बना रहे।
+	Type at least one recipient.	कम से कम एक प्राप्तकर्ता लिखें।
+	Type Character Code	वर्ण कोड लिखें
+	Type equations in LaTeX	समीकरण LaTeX में लिखें
+	Type equations in the linear format (UnicodeMath)	समीकरण रैखिक फ़ॉर्मेट (UnicodeMath) में लिखें
+	Type in Equation	समीकरण में लिखें
+	Type normal (non-math) text in the equation	समीकरण में सामान्य (गैर-गणितीय) टेक्स्ट लिखें
+	Type Text	टेक्स्ट लिखें
+	Type the categories down the side and a column of values per series.	बगल में नीचे की ओर श्रेणियाँ और हर सीरीज़ के लिए मानों का एक कॉलम लिखें।
+	Type the field's name and its switches, for example PAGE \\* roman.	फ़ील्ड का नाम और उसके स्विच लिखें, जैसे PAGE \\* roman।
+	Type the password to stop the protection.	सुरक्षा बंद करने के लिए पासवर्ड लिखें।
+	Type the recipients, or load them from a file.	प्राप्तकर्ता लिखें, या उन्हें फ़ाइल से लोड करें।
+	Typing replaces selected text	टाइप करने पर चुना गया टेक्स्ट बदल जाता है
+	Ukrainian	यूक्रेनी
+	Unchecked symbol	अचिह्नित सिंबल
+	Underbar	निचली रेखा
+	Underbrace	निचला मझला कोष्ठक
+	Underline Color	अधोरेखन रंग
+	Underline color	अधोरेखन रंग
+	Underline Words Only	केवल शब्दों का अधोरेखन
+	Undo 1 Action	1 कार्रवाई पूर्ववत करें
+	Undo Actions	कार्रवाइयाँ पूर्ववत करें
+	Undo History	पूर्ववत इतिहास
+	Undo {n} Actions	{n} कार्रवाइयाँ पूर्ववत करें
+	Undo, undo, undo… we're time travelling now.	पूर्ववत, पूर्ववत, पूर्ववत… अब हम समय यात्रा कर रहे हैं।
+	Unformatted Text	बिना फ़ॉर्मेट का टेक्स्ट
+	Union of intersections	सर्वनिष्ठों का संघ
+	Union with Limits	सीमाओं के साथ संघ
+	Union with Lower Limit	निचली सीमा के साथ संघ
+	Union with Plus	धन के साथ संघ
+	Union with Subscript-Superscript Limits	सबस्क्रिप्ट-सुपरस्क्रिप्ट सीमाओं के साथ संघ
+	Unions and Intersections	संघ और सर्वनिष्ठ
+	Unlink Fields	फ़ील्ड अनलिंक करें
+	Unlink\nCitations	उद्धरण\nअनलिंक करें
+	Unlock Fields	फ़ील्ड अनलॉक करें
+	Up Diagonal Dots	ऊपर की ओर तिरछे बिंदु
+	Up one level	एक स्तर ऊपर
+	Update Field	फ़ील्ड अपडेट करें
+	Update fields before printing	प्रिंट से पहले फ़ील्ड अपडेट करें
+	Update Index	अनुक्रमणिका अपडेट करें
+	Update Style to Match Selection	शैली को चयन के अनुसार अपडेट करें
+	Update Styles from Template	टेम्पलेट से शैलियाँ अपडेट करें
+	Update Table	तालिका अपडेट करें
+	Update Table of Figures	चित्रों की तालिका अपडेट करें
+	Update to Match	मेल खाने के लिए अपडेट करें
+	Update to Match Selection	चयन के अनुसार अपडेट करें
+	URGENT	अत्यावश्यक
+	Use "a" before a consonant sound	व्यंजन ध्वनि से पहले "a" इस्तेमाल करें
+	Use "an" before a vowel sound	स्वर ध्वनि से पहले "an" इस्तेमाल करें
+	Use an Existing List…	मौजूदा सूची इस्तेमाल करें…
+	Use system setting	सिस्टम सेटिंग का उपयोग करें
+	Use the browser's full screen (F11)	ब्राउज़र की फ़ुल स्क्रीन इस्तेमाल करें (F11)
+	Use the current style set and theme for all new documents?	सभी नए दस्तावेज़ों के लिए वर्तमान शैली सेट और थीम इस्तेमाल करें?
+	Use the Insert key to switch overtype on and off	ओवरटाइप चालू-बंद करने के लिए Insert कुंजी इस्तेमाल करें
+	Use this formatting as the default for:	यह फ़ॉर्मेटिंग इसके लिए डिफ़ॉल्ट रखें:
+	Use wildcards	वाइल्डकार्ड इस्तेमाल करें
+	User Name	उपयोगकर्ता नाम
+	User name:	उपयोगकर्ता नाम:
+	User templates:	उपयोगकर्ता टेम्पलेट:
+	Vector A	सदिश A
+	Vector AB	सदिश AB
+	Version History	संस्करण इतिहास
+	Version {version} ({build})	संस्करण {version} ({build})
+	Vertical alignment:	ऊर्ध्वाधर संरेखण:
+	Vertical Bars	खड़ी रेखाएँ
+	Vertical Dots	खड़े बिंदु
+	View Alt Text…	वैकल्पिक टेक्स्ट देखें…
+	View Gridlines	ग्रिडलाइन देखें
+	View Side by Side	अगल-बगल देखें
+	View State	व्यू की स्थिति
+	View › Focus hides everything but your words. I'll wait outside.	व्यू › फ़ोकस आपके शब्दों के अलावा सब छिपा देता है। मैं बाहर इंतज़ार करूँगा।
+	Views	व्यू
+	Visual effects	दृश्य इफ़ेक्ट
+	Vivid 200%	चटक 200%
+	Volume	वॉल्यूम
+	Volume Integral	आयतन समाकल
+	Volume Integral with Limits	सीमाओं के साथ आयतन समाकल
+	Volume Integral with Stacked Limits	ऊपर-नीचे सीमाओं के साथ आयतन समाकल
+	Wait for the print job to finish submitting before closing.	बंद करने से पहले प्रिंट जॉब भेजे जाने तक प्रतीक्षा करें।
+	Waiting for the save to finish…	सहेजना पूरा होने की प्रतीक्षा…
+	Waiting for Zotero…	Zotero की प्रतीक्षा…
+	Warm Gradient with Outline	आउटलाइन के साथ गर्म ग्रेडिएंट
+	Warnings ({n})	चेतावनियाँ ({n})
+	Washout	फीका
+	Wave	लहर
+	Weather	मौसम
+	Web Layout	वेब लेआउट
+	Web page (*.html)	वेब पेज (*.html)
+	Web\nLayout	वेब\nलेआउट
+	Wed	बुध
+	West	पश्चिम
+	When this document was first created	यह दस्तावेज़ पहली बार कब बना
+	When this document was most recently printed	यह दस्तावेज़ आख़िरी बार कब प्रिंट हुआ
+	When this document was most recently saved	यह दस्तावेज़ आख़िरी बार कब सहेजा गया
+	White Space	खाली स्पेस
+	White space	खाली स्पेस
+	Who the document properties name as author	दस्तावेज़ गुणों में लेखक के रूप में किसका नाम है
+	Whole document	पूरा दस्तावेज़
+	Whole page	पूरा पृष्ठ
+	Whole Table	पूरी तालिका
+	Whole words	पूरे शब्द
+	Wide	चौड़ा
+	Widow/Orphan Control	अकेली पंक्ति नियंत्रण
+	Widow/Orphan control	अकेली पंक्ति नियंत्रण
+	Width and spacing	चौड़ाई और अंतराल
+	Wildcards (regex)	वाइल्डकार्ड (regex)
+	With:	इससे:
+	Word 2003 XML Document (*.xml)	Word 2003 XML दस्तावेज़ (*.xml)
+	Word Count	शब्द गणना
+	Word document	Word दस्तावेज़
+	Word document (*.docx)	Word दस्तावेज़ (*.docx)
+	Word Left	एक शब्द बाएँ
+	Word level	शब्द स्तर
+	Word Right	एक शब्द दाएँ
+	Word sources	Word स्रोत
+	Word XML Document (*.xml)	Word XML दस्तावेज़ (*.xml)
+	WordCraft is now the default app for Word documents.	WordCraft अब Word दस्तावेज़ों के लिए डिफ़ॉल्ट ऐप है।
+	Words only	केवल शब्द
+	Wrap Text	टेक्स्ट रैप करें
+	Wrap Text Sides	टेक्स्ट रैप की तरफ़ें
+	Wrap\nText	टेक्स्ट\nरैप करें
+	Write & Insert Fields	फ़ील्ड लिखें और प्रविष्ट करें
+	Write a reply	जवाब लिखें
+	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	लिखने में अटक गए? मुझे तो कर्सर को घूरना मदद करता है। वह सालों से मुझ पर टिमटिमा रहा है।
+	x bar	x बार
+	Year	वर्ष
+	Yields	परिणाम देता है
+	You haven't saved in a while, and AutoSave is off. Save now?	आपने काफ़ी देर से सहेजा नहीं है, और ऑटोसेव बंद है। अभी सहेजें?
+	You started a list. Press Enter twice to end it, or Backspace at the start of an item to turn it back into text.	आपने एक सूची शुरू की है। इसे ख़त्म करने के लिए Enter दो बार दबाएँ, या आइटम को फिर से टेक्स्ट बनाने के लिए उसकी शुरुआत में Backspace दबाएँ।
+	Your document is now the most saved document in history.	आपका दस्तावेज़ अब इतिहास का सबसे ज़्यादा सहेजा गया दस्तावेज़ है।
+	Your system doesn't report an animation setting, so animation effects stay on.	आपका सिस्टम एनिमेशन सेटिंग नहीं बताता, इसलिए एनिमेशन इफ़ेक्ट चालू रहते हैं।
+	Your system has animation effects turned off.	आपके सिस्टम में एनिमेशन इफ़ेक्ट बंद हैं।
+	Your system has animation effects turned on.	आपके सिस्टम में एनिमेशन इफ़ेक्ट चालू हैं।
+	Zotero: cancelled	Zotero: रद्द किया गया
+	Zotero: done	Zotero: पूरा हुआ
+	{added}; {count} couldn't be read: {names}	{added}; {count} पढ़ी नहीं जा सकीं: {names}
+	{added}; {n} skipped (limit {max})	{added}; {n} छोड़ी गईं (सीमा {max})
+	{cols}×{rows} Table	{cols}×{rows} तालिका
+	{contributors} contributors · {commits} commits	{contributors} योगदानकर्ता · {commits} कमिट
+	{count} items highlighted	{count} आइटम हाइलाइट किए गए
+	{count} of {total} pages will print	{total} में से {count} पृष्ठ प्रिंट होंगे
+	{count} of {total} recipients will be merged.	{total} में से {count} प्राप्तकर्ता मर्ज होंगे।
+	{group} settings	{group} सेटिंग्स
+	{key}+Click to follow link	लिंक खोलने के लिए {key}+क्लिक करें
+	{language} (dictionary unreadable)	{language} (शब्दकोश पढ़ा नहीं जा सकता)
+	{language} (no dictionary)	{language} (कोई शब्दकोश नहीं)
+	{language} is now the document's default language.	{language} अब दस्तावेज़ की डिफ़ॉल्ट भाषा है।
+	{language}: no dictionary found	{language}: कोई शब्दकोश नहीं मिला
+	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft अभी इस भाषा में वर्तनी या व्याकरण नहीं जाँचता।
+	{language}: {file} (unreadable: {reason})	{language}: {file} (पढ़ा नहीं जा सकता: {reason})
+	{names} and {n} more	{names} और {n} अन्य
+	{name} already exists. Choose Save again to replace it.	{name} पहले से मौजूद है। उसे बदलने के लिए फिर से सहेजें चुनें।
+	{name} is protected with a password.	{name} पासवर्ड से सुरक्षित है।
+	{name} options	{name} विकल्प
+	{name} wasn't found.	{name} नहीं मिला।
+	{n} entries marked.	{n} प्रविष्टियाँ चिह्नित की गईं।
+	{n} lines	{n} पंक्तियाँ
+	{selected} of {words} words	{words} में से {selected} शब्द
+	{width} × {height} pixels	{width} × {height} पिक्सेल
+	{words} words	{words} शब्द
+	{words} words and counting. Literally. I'm counting.	{words} शब्द और गिनती जारी है। सचमुच। मैं गिन रहा हूँ।
+	{words} words! I'd throw confetti but I'd have to clean it up.	{words} शब्द! मैं कॉन्फ़ेटी उछालता, पर फिर साफ़ भी मुझे ही करना पड़ता।
+	{words} words. That's {words} more than I've written today.	{words} शब्द। यह आज मेरे लिखे शब्दों से {words} ज़्यादा है।
+	“{text}” ({row}, {series}) isn't a number.	“{text}” ({row}, {series}) संख्या नहीं है।
+	✓ None	✓ कोई नहीं
+	➕ New comment	➕ नई टिप्पणी
+	📂  Browse…	📂  ब्राउज़ करें…
+	Add a language…	भाषा जोड़ें…
+	Add a language	भाषा जोड़ें
+	Your languages	आपकी भाषाएँ
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	अंग्रेज़ी, इस दस्तावेज़ की भाषाएँ और हर इंस्टॉल किया गया भाषा पैक। भाषा पैक वर्तनी शब्दकोश और हाइफ़नेशन जोड़ते हैं।
+	Set as default	डिफ़ॉल्ट के रूप में सेट करें
+	New blank documents are written in this language	नए खाली दस्तावेज़ इस भाषा में लिखे जाते हैं
+	{language} (default)	{language} (डिफ़ॉल्ट)
+	Built in	बिल्ट-इन
+	Your own dictionary	आपका अपना शब्दकोश
+	System dictionary	सिस्टम शब्दकोश
+	Not available yet	अभी उपलब्ध नहीं
+	Grammar built in	व्याकरण बिल्ट-इन
+	Install spelling ({size})	वर्तनी इंस्टॉल करें ({size})
+	Its dictionary couldn't be read: {reason}	इसका शब्दकोश पढ़ा नहीं जा सका: {reason}
+	Downloading is off. Clicking Add a language… or Install turns it on: WordCraft then downloads language packs and fonts from GitHub.	डाउनलोड करना बंद है। भाषा जोड़ें… या इंस्टॉल करें पर क्लिक करने से यह चालू होता है: फिर WordCraft GitHub से भाषा पैक और फ़ॉन्ट डाउनलोड करता है।
+	Search:	खोजें:
+	Dutch, Nederlands or nl	डच, Nederlands या nl
+	No languages to show yet.	अभी दिखाने के लिए कोई भाषा नहीं।
+	No language matches your search.	आपकी खोज से कोई भाषा मेल नहीं खाती।
+	An installed Language pack is used after this folder.	इंस्टॉल किया गया भाषा पैक इस फ़ोल्डर के बाद इस्तेमाल होता है।
+	Dictionary files	शब्दकोश फ़ाइलें
+	Gets the list of Language packs, then this language's pack if there is one.	भाषा पैकों की सूची लाता है, फिर इस भाषा का पैक, अगर कोई हो।
+	Afrikaans	अफ़्रीकांस
+	Belarusian	बेलारूसी
+	Bulgarian	बुल्गारियाई
+	Bosnian	बोस्नियाई
+	Catalan	कातालान
+	Catalan (Valencian)	कातालान (वालेंसियाई)
+	Welsh	वेल्श
+	Esperanto	एस्पेरांतो
+	Persian	फ़ारसी
+	Irish	आयरिश
+	Galician	गैलिशियाई
+	Hungarian	हंगेरियाई
+	Armenian	आर्मेनियाई
+	Icelandic	आइसलैंडिक
+	Georgian	जॉर्जियाई
+	Lithuanian	लिथुआनियाई
+	Latvian	लातवियाई
+	Macedonian	मैसेडोनियाई
+	Norwegian (Nynorsk)	नॉर्वेजियन (नीनॉर्स्क)
+	Slovak	स्लोवाक
+	Slovenian	स्लोवेनियाई
+	Albanian	अल्बानियाई
+	Swahili	स्वाहिली
+	Tamil	तमिल
+	Thai	थाई
+	Vietnamese	वियतनामी
+	Set as Default Language	डिफ़ॉल्ट भाषा के रूप में सेट करें
+	U.A.E.	संयुक्त अरब अमीरात
+	Angola	अंगोला
+	Argentina	अर्जेंटीना
+	Austria	ऑस्ट्रिया
+	Australia	ऑस्ट्रेलिया
+	Bosnia and Herzegovina	बोस्निया और हर्ज़ेगोविना
+	Belgium	बेल्जियम
+	Bolivia	बोलीविया
+	Brazil	ब्राज़ील
+	Belarus	बेलारूस
+	Canada	कनाडा
+	Switzerland	स्विट्ज़रलैंड
+	Chile	चिली
+	China	चीन
+	Colombia	कोलंबिया
+	Costa Rica	कोस्टा रिका
+	Cuba	क्यूबा
+	Cabo Verde	काबो वर्डे
+	Cyprus	साइप्रस
+	Germany	जर्मनी
+	Dominican Republic	डोमिनिकन गणराज्य
+	Ecuador	इक्वाडोर
+	Egypt	मिस्र
+	Spain	स्पेन
+	Finland	फ़िनलैंड
+	France	फ़्रांस
+	United Kingdom	यूनाइटेड किंगडम
+	Equatorial Guinea	इक्वेटोरियल गिनी
+	Guatemala	ग्वाटेमाला
+	Hong Kong SAR	हांगकांग SAR
+	Honduras	होंडुरास
+	Ireland	आयरलैंड
+	India	भारत
+	Iraq	इराक़
+	Italy	इटली
+	Jamaica	जमैका
+	Jordan	जॉर्डन
+	Kuwait	कुवैत
+	Kazakhstan	कज़ाख़स्तान
+	Lebanon	लेबनान
+	Liechtenstein	लिक्टेंस्टाइन
+	Luxembourg	लक्ज़मबर्ग
+	Morocco	मोरक्को
+	Monaco	मोनाको
+	Montenegro	मोंटेनेग्रो
+	Macao SAR	मकाओ SAR
+	Mexico	मेक्सिको
+	Malaysia	मलेशिया
+	Mozambique	मोज़ाम्बिक
+	Nicaragua	निकारागुआ
+	Netherlands	नीदरलैंड
+	New Zealand	न्यूज़ीलैंड
+	Panama	पनामा
+	Peru	पेरू
+	Philippines	फ़िलीपींस
+	Puerto Rico	प्यूर्टो रिको
+	Portugal	पुर्तगाल
+	Paraguay	पराग्वे
+	Qatar	क़तर
+	Russia	रूस
+	Singapore	सिंगापुर
+	El Salvador	अल सल्वाडोर
+	Syria	सीरिया
+	Taiwan	ताइवान
+	Ukraine	यूक्रेन
+	United States	संयुक्त राज्य
+	Uruguay	उरुग्वे
+	Venezuela	वेनेज़ुएला
+	South Africa	दक्षिण अफ़्रीका
+	Diagram	डायग्राम
+	Insert Diagram	डायग्राम प्रविष्ट करें
+	Diagram Design	डायग्राम डिज़ाइन
+	Diagram Styles	डायग्राम शैलियाँ
+	Decorative Text	सजावटी टेक्स्ट
+	Decorative Text Styles	सजावटी टेक्स्ट शैलियाँ
+	select a diagram first	पहले एक डायग्राम चुनें
+	this diagram was made in another program: WordCraft shows it but can't edit it	यह डायग्राम किसी दूसरे प्रोग्राम में बना था: WordCraft इसे दिखाता है पर एडिट नहीं कर सकता
+	this diagram can't be edited	यह डायग्राम एडिट नहीं किया जा सकता
+@msg	a diagram holds at most {MAX_ITEMS} items	एक डायग्राम में अधिकतम {MAX_ITEMS} आइटम हो सकते हैं
+@msg	unknown decorative text style `{id}`	अज्ञात सजावटी टेक्स्ट शैली `{id}`
+	select a shape or decorative text first	पहले कोई आकृति या सजावटी टेक्स्ट चुनें
+	(Custom)	(कस्टम)
+	Add to Dictionary	शब्दकोश में जोड़ें
+	Adjust	समायोजित करें
+	Align Left	बाएँ संरेखित करें
+	Align Right	दाएँ संरेखित करें
+	Align Text	टेक्स्ट संरेखित करें
+	Alignment	संरेखण
+	All Caps	सभी बड़े अक्षर
+	Animation	एनिमेशन
+	Apply to:	इस पर लागू करें:
+	Arrows	तीर
+	Ascending	आरोही
+	Assign	असाइन करें
+	Borders	बॉर्डर
+	Bring Forward	आगे लाएँ
+	Bullet	बुलेट
+	Caption	कैप्शन
+	Cell Size	सेल का आकार
+	Centered	बीच में
+	Change Case	केस बदलें
+	Character	वर्ण
+	Colors	रंग
+	Colors:	रंग:
+	Column width	कॉलम की चौड़ाई
+	Columns:	कॉलम:
+	Commands:	कमांड:
+	Comparison	तुलना
+	Contains	इसमें है
+	Copies	प्रतियाँ
+	Copyright	कॉपीराइट
+	Country	देश
+	Current	वर्तमान
+	Customize…	अनुकूलित करें…
+	Data	डेटा
+	Date and Time	दिनांक और समय
+	Decrease Font Size	फ़ॉन्ट आकार घटाएँ
+	Delete Style	शैली हटाएँ
+	Descending	अवरोही
+	Diagonal	तिरछा
+	Direction	दिशा
+	Dots	बिंदु
+	Down	नीचे
+	Dutch	डच
+	Editing	एडिटिंग
+	Edit…	एडिट करें…
+	Ellipsis	पदलोप चिह्न
+	Em Dash	एम डैश
+	Em Space	एम स्पेस
+	En Dash	एन डैश
+	En Space	एन स्पेस
+	Expression	एक्सप्रेशन
+	Fields:	फ़ील्ड:
+	Find	खोजें
+	Find and Replace	खोजें और बदलें
+	Find Next	अगला खोजें
+	Find:	खोजें:
+	Finish	पूरा करें
+	Font Size	फ़ॉन्ट आकार
+	Functions	फ़ंक्शन
+	Geometry	ज्यामिति
+	Glow	चमक
+	Gradient	ग्रेडिएंट
+	Group	ग्रुप
+	Heart	दिल
+	Hide	छिपाएँ
+	Hindi	हिन्दी
+	Hyphenation	हाइफ़नेशन
+	Import…	इम्पोर्ट करें…
+	Increase Font Size	फ़ॉन्ट आकार बढ़ाएँ
+	Interface	इंटरफ़ेस
+	Interface Theme	इंटरफ़ेस थीम
+	Italian	इतालवी
+	Japanese	जापानी
+	Korean	कोरियाई
+	Lasso	लैसो
+template	Letter	पत्र
+	Level 1	स्तर 1
+	Level 2	स्तर 2
+	Level 3	स्तर 3
+	Level 4	स्तर 4
+	Linear	रैखिक
+	Next Change	अगला परिवर्तन
+	Omit	छोड़ दें
+	Page {page} of {pages}	पृष्ठ {page} / {pages}
+	Paper	काग़ज़
+	Paragraph	अनुच्छेद
+	Previous Change	पिछला परिवर्तन
+	Relaxed	ढीला
+	Select	चुनें
+	Select Objects	ऑब्जेक्ट चुनें
+	Set	सेट करें
+	Shadow	छाया
+	Shape Effects	आकृति इफ़ेक्ट
+	Share	साझा करें
+	Show rulers	रूलर दिखाएँ
+	Small Caps	छोटे बड़े अक्षर
+	Spacing	अंतराल
+	Start at:	यहाँ से शुरू करें:
+	Style: APA	शैली: APA
+	Symbol	सिंबल
+	Symbols	सिंबल
+	Templates	टेम्पलेट
+	Type	प्रकार
+	Type:	प्रकार:
+	Union	संघ
+	Weight	मोटाई
+	Viewing	देखना
+	Viewing — view the file but make no changes	देखना — फ़ाइल देखें पर कोई परिवर्तन न करें
+	Editing is blocked in Viewing mode.	देखने के मोड में एडिटिंग बंद है।
+
+# Strings WordCraft added after this catalog was first written.
+	*Bold* and _italic_ as real formatting	*बोल्ड* और _इटैलिक_ असली फ़ॉर्मेटिंग के रूप में
+	<<Selection in document>>	<<दस्तावेज़ में चयन>>
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	कस्टम शब्दों की शब्दकोश फ़ाइल (.dic या सादा टेक्स्ट), जो मुख्य शब्दकोश के साथ इस्तेमाल होती है। खाली छोड़ने पर custom-dictionary.txt इस्तेमाल होती है।
+	A window for “{name}” could not be opened, so that document has no window.	“{name}” के लिए विंडो नहीं खुल सकी, इसलिए उस दस्तावेज़ की कोई विंडो नहीं है।
+	Accessibility findings	सुलभता से जुड़ी समस्याएँ
+	Add a period with double-space	दो बार स्पेस दबाने पर पूर्ण विराम जोड़ें
+	Add to AutoCorrect	ऑटोकरेक्ट में जोड़ें
+	Address part	पते का हिस्सा
+	Address parts	पते के हिस्से
+	After	बाद में
+	Agents can't open or save files: there is no agent folder. Choose one below.	एजेंट फ़ाइलें खोल या सहेज नहीं सकते: कोई एजेंट फ़ोल्डर नहीं है। नीचे एक चुनें।
+	Agents can't open or save files: {error}	एजेंट फ़ाइलें खोल या सहेज नहीं सकते: {error}
+	Animation effects are turned off because the window is drawn using software rendering.	एनिमेशन इफ़ेक्ट बंद हैं, क्योंकि विंडो सॉफ़्टवेयर रेंडरिंग से बनाई जा रही है।
+	Applies the next time WordCraft starts.	WordCraft के अगली बार शुरू होने पर लागू होगा।
+	Apply to the whole document	पूरे दस्तावेज़ पर लागू करें
+	AutoCorrect Options…	ऑटोकरेक्ट विकल्प…
+	Automatically as you type	टाइप करते समय अपने-आप
+	Before	पहले
+	Booklets: duplex on the short edge. Blank pages are added at the end.	बुकलेट: छोटे किनारे पर दोनों तरफ़ प्रिंट। अंत में खाली पृष्ठ जोड़े जाते हैं।
+	Bookmark:	बुकमार्क:
+	Border	बॉर्डर
+	Built-in Heading styles	बिल्ट-इन शीर्षक शैलियाँ
+	Bullet character	बुलेट वर्ण
+	Cancel printing	प्रिंट करना रद्द करें
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	रद्द होने की पुष्टि यहाँ नहीं हो सकी। हो सकता है प्रिंटर ड्राइवर अभी भी यह जॉब प्रोसेस कर रहा हो। अगर यह सिस्टम की प्रिंट कतार में दिखे, तो उसे वहीं रद्द करें।
+	Cap type	कैप प्रकार
+	Change to Level {n}	स्तर {n} में बदलें
+	Change to:	इसमें बदलें:
+	Change…	बदलें…
+	Chart data	चार्ट डेटा
+	Chart types	चार्ट प्रकार
+	Check Again	फिर से जाँचें
+	Check box	चेक बॉक्स
+	Check for Updates	अपडेट के लिए जाँचें
+	Choose date	तारीख़ चुनें
+	Choose item	आइटम चुनें
+	Citation Provider	उद्धरण प्रदाता
+	Close\nOutline View	आउटलाइन व्यू\nबंद करें
+	Comment edits paused. Reopen the comment with the draft.	टिप्पणी का संपादन रुका हुआ है। ड्राफ़्ट वाली टिप्पणी फिर से खोलें।
+	Connection sites	कनेक्शन बिंदु
+	Content controls	कंटेंट कंट्रोल
+	Context Menu	संदर्भ मेनू
+	Contextual Tabs	संदर्भ टैब
+	Convert Indents to Spaces	इंडेंट को स्पेस में बदलें
+	Convert Line Breaks to Paragraphs	लाइन ब्रेक को अनुच्छेदों में बदलें
+	Convert Spaces to Indentation	स्पेस को इंडेंट में बदलें
+	Could not save the preferences: {error}	प्राथमिकताएँ सहेजी नहीं जा सकीं: {error}
+	Couldn't get the list of languages: {error}	भाषाओं की सूची नहीं मिल सकी: {error}
+	Couldn't install: {error}	इंस्टॉल नहीं हो सका: {error}
+	Couldn't remove: {error}	हटाया नहीं जा सका: {error}
+	Couldn't turn on downloading: {error}	डाउनलोड करना चालू नहीं हो सका: {error}
+	Cross-reference text:	क्रॉस-रेफ़रेंस टेक्स्ट:
+	Custom Properties	कस्टम गुण
+	Dash type	डैश प्रकार
+	Default (field language)	डिफ़ॉल्ट (फ़ील्ड की भाषा)
+	Default format saved.	डिफ़ॉल्ट फ़ॉर्मेट सहेजा गया।
+	Define New Bullet…	नया बुलेट परिभाषित करें…
+	Delete All Comments in Document	दस्तावेज़ की सभी टिप्पणियाँ हटाएँ
+	Delete All Resolved Comments	हल की गई सभी टिप्पणियाँ हटाएँ
+	Delete Blank Paragraphs	खाली अनुच्छेद हटाएँ
+	Delete Previous Sentence	पिछला वाक्य हटाएँ
+	Dictionary file:	शब्दकोश फ़ाइल:
+	Discard recovery copy	रिकवरी कॉपी हटा दें
+	Display server:	डिस्प्ले सर्वर:
+	Don't show this again	इसे फिर से न दिखाएँ
+	Download the font. If it comes as a .zip file, unpack it.	फ़ॉन्ट डाउनलोड करें। अगर यह .zip फ़ाइल में आए, तो उसे अनपैक करें।
+	Emphasis Mark	ज़ोर चिह्न
+	Equation frame	समीकरण फ़्रेम
+	Equation options	समीकरण विकल्प
+	Exit Focus	फ़ोकस से बाहर निकलें
+	Exit Focus (Esc)	फ़ोकस से बाहर निकलें (Esc)
+	Field Code	फ़ील्ड कोड
+	Field codes	फ़ील्ड कोड
+	Fit\nOne Page	एक पृष्ठ में\nफ़िट करें
+	Fit One Page	एक पृष्ठ में फ़िट करें
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	फ़ॉन्ट लाइसेंस की शर्तों के साथ आते हैं। डाउनलोड पेज पर प्रकाशक की शर्तें पढ़ें: उनका पालन करना आपकी ज़िम्मेदारी है।
+	Get the Missing Fonts	गायब फ़ॉन्ट पाएँ
+	Get the Missing Fonts…	गायब फ़ॉन्ट पाएँ…
+	Getting the list of languages…	भाषाओं की सूची ली जा रही है…
+	Grid	ग्रिड
+	Gujarati	गुजराती
+	Hidden text is not shown unless you display it.	छिपा हुआ टेक्स्ट तब तक नहीं दिखता जब तक आप उसे न दिखाएँ।
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	यहाँ की Hunspell .aff और .dic फ़ाइलें (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) सिस्टम की फ़ाइलों से पहले इस्तेमाल होती हैं।\nइंस्टॉल किया गया भाषा पैक इस फ़ोल्डर के बाद इस्तेमाल होता है।
+	Ignore Once	एक बार अनदेखा करें
+	Indent from left	बाईं ओर से इंडेंट
+	Insert Blank Paragraphs Between	बीच में खाली अनुच्छेद डालें
+	Inserted	डाला गया
+	Install	इंस्टॉल करें
+	Install ({size})	इंस्टॉल करें ({size})
+	Install Language Pack	भाषा पैक इंस्टॉल करें
+	Installed	इंस्टॉल है
+	Installing turns on downloading of fonts and Language packs from GitHub.	इंस्टॉल करने से GitHub से फ़ॉन्ट और भाषा पैक डाउनलोड करना चालू हो जाता है।
+	Installing… {percent}%	इंस्टॉल हो रहा है… {percent}%
+	Inverse	उलटे रंग
+	Item Color	आइटम का रंग
+	Its licence limits who may use it: read the terms first.	इसका लाइसेंस तय करता है कि इसे कौन इस्तेमाल कर सकता है: पहले शर्तें पढ़ें।
+	Language Packs	भाषा पैक
+	Language data	भाषा डेटा
+	Language packs aren't available in the browser.	ब्राउज़र में भाषा पैक उपलब्ध नहीं हैं।
+	Language packs come from a test source: {source}	भाषा पैक एक टेस्ट स्रोत से आ रहे हैं: {source}
+	Language packs need the font store folder, and there is none on this computer.	भाषा पैक के लिए फ़ॉन्ट स्टोर फ़ोल्डर चाहिए, और इस कंप्यूटर पर वह नहीं है।
+	Languages	भाषाएँ
+	Lasso selection	लैसो चयन
+	Layout & Properties	लेआउट और गुण
+	Level	स्तर
+	Licence: {licence}. Source: {source}	लाइसेंस: {licence}। स्रोत: {source}
+	Linux display server	Linux डिस्प्ले सर्वर
+	Mark the whole document as:	पूरे दस्तावेज़ को इस रूप में चिह्नित करें:
+	Markdown Source	Markdown सोर्स
+	Markdown Source takes up to 2 MB of text	Markdown सोर्स में अधिकतम 2 MB टेक्स्ट आ सकता है
+	Missing Fonts	गायब फ़ॉन्ट
+	Missing fonts	गायब फ़ॉन्ट
+	More options	और विकल्प
+	Mouse wheel scroll speed:	माउस व्हील स्क्रॉल गति:
+	Navigation views	नेविगेशन व्यू
+	Next sheet	अगली शीट
+	No line	कोई रेखा नहीं
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	इस दस्तावेज़ में गायब कोई भी फ़ॉन्ट उसके प्रकाशक से मुफ़्त में डाउनलोड नहीं किया जा सकता।
+	Not in Dictionary	शब्दकोश में नहीं है
+	Not installed — shown as	इंस्टॉल नहीं है — इस रूप में दिखाया गया
+	Number of columns	कॉलम की संख्या
+	Number of rows	पंक्तियों की संख्या
+	Object frame	ऑब्जेक्ट फ़्रेम
+	Old menu keys	पुरानी मेनू कुंजियाँ
+	On X11, the touchpad follows the mouse wheel speed.	X11 पर टचपैड माउस व्हील की गति का पालन करता है।
+	Only text properties can be changed.	केवल टेक्स्ट गुण बदले जा सकते हैं।
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	डाउनलोड करना केवल आप चालू कर सकते हैं: बटन पर ख़ुद क्लिक करें। इसके चालू होने के बाद एजेंट इंस्टॉल कर सकते हैं।
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart WordCraft.	या इसे हर ऐप के लिए इंस्टॉल करें: फ़ॉन्ट फ़ाइलें अपने होम फ़ोल्डर के .local/share/fonts फ़ोल्डर में कॉपी करें, फिर WordCraft दोबारा शुरू करें।
+	Or install it for every app: double-click each font file and choose Install in Font Book, then restart WordCraft.	या इसे हर ऐप के लिए इंस्टॉल करें: हर फ़ॉन्ट फ़ाइल पर डबल-क्लिक करके Font Book में Install चुनें, फिर WordCraft दोबारा शुरू करें।
+	Or install it for every app: select the font files, right-click and choose Install, then restart WordCraft.	या इसे हर ऐप के लिए इंस्टॉल करें: फ़ॉन्ट फ़ाइलें चुनें, राइट-क्लिक करके Install चुनें, फिर WordCraft दोबारा शुरू करें।
+	Order	क्रम
+	Own name and code	अपना नाम और कोड
+	Pages in the range	सीमा के पृष्ठ
+	Pages per sheet	प्रति शीट पृष्ठ
+	Paragraph\nTools	अनुच्छेद\nटूल
+	Paragraph Tools	अनुच्छेद टूल
+	Paste as Nested Table	नेस्टेड तालिका के रूप में पेस्ट करें
+	Pick a template on the desktop app	डेस्कटॉप ऐप में टेम्पलेट चुनें
+	Pick the font files:	फ़ॉन्ट फ़ाइलें चुनें:
+	Picked objects	चुने गए ऑब्जेक्ट
+	Picture source	चित्र का स्रोत
+	Preferred width	पसंदीदा चौड़ाई
+	Previous sheet	पिछली शीट
+	Printing cancelled. Nothing was sent to the printer.	प्रिंट करना रद्द किया गया। प्रिंटर को कुछ नहीं भेजा गया।
+	Property names are 1–{max} characters.	गुण के नाम 1–{max} वर्णों के होते हैं।
+	Property values are at most {max} bytes.	गुण के मान अधिकतम {max} बाइट के होते हैं।
+	Provider	प्रदाता
+	Put the caret in a table first.	पहले कैरेट को किसी तालिका में रखें।
+	Recipients	प्राप्तकर्ता
+	Record	रिकॉर्ड
+	Records	रिकॉर्ड
+	Remove Extra Spaces	अतिरिक्त स्पेस हटाएँ
+	Remove Language Pack	भाषा पैक हटाएँ
+	Remove Leading Spaces	शुरुआती स्पेस हटाएँ
+	Remove Line Breaks	लाइन ब्रेक हटाएँ
+	Removed {count} documents from the recent list	हाल की सूची से {count} दस्तावेज़ हटाए गए
+	Removed {name} from the recent list	हाल की सूची से {name} हटाया गया
+	Reopen this comment to recover its draft.	इसका ड्राफ़्ट वापस पाने के लिए यह टिप्पणी फिर से खोलें।
+	Repeated word	दोहराया गया शब्द
+	Row height is	पंक्ति की ऊँचाई है
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	सहेजा गया। फ़ॉर्मेट किए गए व्यू में किए गए बदलावों के कारण Markdown फिर से लिखना पड़ा, इसलिए उसका अपना लेआउट नहीं रखा गया।
+	Screen Paper Color	स्क्रीन पर पेपर का रंग
+	Screen Text Smoothing	स्क्रीन पर टेक्स्ट स्मूदिंग
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	केवल स्क्रीन पर। दस्तावेज़ की पृष्ठभूमि, प्रिंट और एक्सपोर्ट अपने रंग रखते हैं। डार्क पेज और रीड मोड में चुने गए रंगों को प्राथमिकता मिलती है।
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	केवल स्क्रीन पर। सबपिक्सेल स्मूदिंग से पृष्ठ के टेक्स्ट के किनारे बगल से ज़्यादा बारीक दिखते हैं, उनमें हल्का रंग आता है, और बनाने में ज़्यादा समय लगता है। प्रिंट और एक्सपोर्ट नहीं बदलते।
+	Screen paper color:	स्क्रीन पर पेपर का रंग:
+	Screen text smoothing:	स्क्रीन पर टेक्स्ट स्मूदिंग:
+	Scrolling	स्क्रॉलिंग
+	Select Canvas Member	कैनवास का सदस्य चुनें
+	Select a property to change.	बदलने के लिए कोई गुण चुनें।
+	Select a shape, text box or drawing canvas to format it.	फ़ॉर्मेट करने के लिए कोई आकृति, टेक्स्ट बॉक्स या ड्रॉइंग कैनवास चुनें।
+	Separate Paragraphs	अनुच्छेद अलग करें
+	Set left- and first-indent with tabs and backspaces	टैब और बैकस्पेस से बायाँ और पहली पंक्ति का इंडेंट सेट करें
+	Set the colors in the Text Pane to use custom colors.	कस्टम रंग इस्तेमाल करने के लिए टेक्स्ट फलक में रंग सेट करें।
+	Shape color	आकृति का रंग
+	Sheet {page} of {pages}	शीट {page} / {pages}
+	Sheets	शीट
+	Show {row}	{row} दिखाएँ
+	Shown as {fonts} · {publisher}	{fonts} के रूप में दिखाया गया · {publisher}
+	Shown in substitute fonts. Click for details.	वैकल्पिक फ़ॉन्ट में दिखाया गया। विवरण के लिए क्लिक करें।
+	Solid line	ठोस रेखा
+	Specify height	ऊँचाई तय करें
+	Status bar	स्टेटस बार
+	Status bar count:	स्टेटस बार में गिनती:
+	Status count	स्टेटस गिनती
+	Stop Recording	रिकॉर्डिंग रोकें
+	Stop color	स्टॉप का रंग
+	Stop recording first	पहले रिकॉर्डिंग रोकें
+	Strict Export Report	सख़्त एक्सपोर्ट रिपोर्ट
+	Style Color	शैली का रंग
+	Style Sets	शैली सेट
+	Suggestions	सुझाव
+	Symbol…	प्रतीक…
+	Table direction	तालिका की दिशा
+	Table gridlines	तालिका ग्रिडलाइन
+	Table styles are edited from Table Design.	तालिका शैलियाँ तालिका डिज़ाइन से एडिट होती हैं।
+	Task Panes	कार्य फलक
+	Tell me when a document's missing fonts can be downloaded	जब किसी दस्तावेज़ के गायब फ़ॉन्ट डाउनलोड किए जा सकें, तो मुझे बताएँ
+	Template	टेम्पलेट
+	Text Size	टेक्स्ट का आकार
+	Text box frame	टेक्स्ट बॉक्स फ़्रेम
+	Text cursor	टेक्स्ट कर्सर
+	Text direction	टेक्स्ट दिशा
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	गायब फ़ॉन्ट वाला टेक्स्ट किसी दूसरे फ़ॉन्ट में दिखाया जाता है, इसलिए हो सकता है वह वैसा न दिखे जैसा लिखा गया था। डाउनलोड मुफ़्त हैं।
+	Text properties only: Word's number, date and yes-no types aren't offered.	केवल टेक्स्ट गुण: Word के संख्या, तारीख़ और हाँ-नहीं प्रकार उपलब्ध नहीं हैं।
+	That place is no longer in the document.	वह जगह अब दस्तावेज़ में नहीं है।
+	The comment was removed. Its draft could not be saved.	टिप्पणी हटा दी गई। उसका ड्राफ़्ट सहेजा नहीं जा सका।
+	The document or selection changed. Check again to continue.	दस्तावेज़ या चयन बदल गया। जारी रखने के लिए फिर से जाँचें।
+	The picture on the clipboard couldn't be read: {error}	क्लिपबोर्ड पर मौजूद चित्र पढ़ा नहीं जा सका: {error}
+	The preview could not be drawn	पूर्वावलोकन नहीं बनाया जा सका
+	The spelling and hyphenation data WordCraft uses, and their licences.	WordCraft जो वर्तनी और हाइफ़नेशन डेटा इस्तेमाल करता है, और उनके लाइसेंस।
+	Then add it to WordCraft	फिर इसे WordCraft में जोड़ें
+	This comment is resolved. Reopen it to save the draft.	यह टिप्पणी हल हो चुकी है। ड्राफ़्ट सहेजने के लिए इसे फिर से खोलें।
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	इस दस्तावेज़ में ऐसी सामग्री है जो Markdown में नहीं आ सकती। यहाँ टेक्स्ट बदलने से वह हट जाती है; बाद में एक बार पूर्ववत करने से वह वापस आ जाती है।
+	This document has no custom properties.	इस दस्तावेज़ में कोई कस्टम गुण नहीं है।
+	Touchpad scroll speed:	टचपैड स्क्रॉल गति:
+	Turning object	घूमता ऑब्जेक्ट
+	Type a size in any unit, such as 3 cm or 300 px.	किसी भी इकाई में आकार टाइप करें, जैसे 3 cm या 300 px।
+	Update check is not supported in the web browser.	वेब ब्राउज़र में अपडेट की जाँच समर्थित नहीं है।
+	Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it.	इस विंडो में अपडेट बंद हैं: WordCraft किसी दूसरे प्रोग्राम की AppImage सेटिंग के साथ शुरू हुआ था। इसे अपडेट करने के लिए WordCraft को उसकी अपनी मेनू एंट्री से शुरू करें।
+	Use a key combination with Ctrl, Alt or a function key.	Ctrl, Alt या किसी फ़ंक्शन कुंजी के साथ कुंजी संयोजन इस्तेमाल करें।
+	Vertical alignment	लंबवत संरेखण
+	Word template	Word टेम्पलेट
+	You can also right-click the count in the status bar to change it.	इसे बदलने के लिए आप स्टेटस बार में गिनती पर राइट-क्लिक भी कर सकते हैं।
+	Zoom to	इतना ज़ूम करें
+	set your name in File › Options	फ़ाइल › विकल्प में अपना नाम सेट करें
+	{chars} characters	{chars} वर्ण
+	{chars} characters (no spaces)	{chars} वर्ण (स्पेस के बिना)
+	{field}, record {n}	{field}, रिकॉर्ड {n}
+	{language} proofing isn't installed.	{language} प्रूफ़िंग इंस्टॉल नहीं है।
+	{selected} of {chars} characters	{chars} में से {selected} वर्ण
+	{selected} of {chars} characters (no spaces)	{chars} में से {selected} वर्ण (स्पेस के बिना)
+	{status} (not compared: {items})	{status} (तुलना नहीं की गई: {items})

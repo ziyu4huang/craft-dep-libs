@@ -1,0 +1,194 @@
+# 한국어 (ko) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	StencilCraft 정보
+	Action	액션
+	Add Anchor Points	앵커 포인트 추가
+	All Artwork Above	위의 모든 아트워크
+	All Text Objects	모든 문자 개체
+	All on Same Layers	같은 레이어의 모두
+	Apply Last Effect	마지막 효과 적용
+	Auto Spell Check	자동 맞춤법 검사
+	Bevel	베벨
+	Blank	빈 문서
+	Blank Document Presets ({count})	빈 문서 사전 설정 ({count})
+	Bleed	도련
+	Brush	브러시
+	Brush size	브러시 크기
+	Character Spacing	문자 간격
+	Clean Up…	정리…
+	Clipping Masks	클리핑 마스크
+	Close Path	패스 닫기
+	Concentric	동심
+	Contiguous	인접
+	Contour	윤곽선
+	Convert Anchor Point	앵커 포인트 변환
+	Copyright Symbol	저작권 기호
+	Count	개수
+	Create Outlines	윤곽선 만들기
+	Create Trim Marks	트림 마크 만들기
+	Crop Image	이미지 자르기
+	Delete Point	포인트 삭제
+	Delete Preset	프리셋 삭제
+	Design File Compatibility	디자인 파일 호환성
+	Despeckle	반점 제거
+	Discard changes	변경 내용 버리기
+	Distribute Horizontally	가로 분포
+	Distribute Vertically	세로 분포
+	Distribute spacing	간격 균등 분할
+	Document Setup…	문서 설정…
+	Documentation	문서
+	Edit Clipping Path	클리핑 패스 편집
+	Edit Custom Dictionary…	사용자 사전 편집…
+	Edit Selection…	선택 영역 편집…
+	Envelope Options…	엔벨로프 옵션…
+	Erase…	지우기…
+	Exclude	제외
+	Expand Appearance	모양새 확장
+	Expand Shape	모양 확장
+	Expand…	확장…
+	Export As PNG…	PNG로 내보내기…
+	Export As SVG…	SVG로 내보내기…
+	Export Selection…	선택 항목 내보내기…
+	Fill & Stroke	칠 및 선
+	Fill Color	칠 색상
+	Filters	필터
+	Find Font…	글꼴 찾기…
+	Find and Replace…	찾기 및 바꾸기…
+	Fisheye	어안
+	Flag	깃발
+	Font Family	글꼴 패밀리
+	Font Family & Style	글꼴 패밀리 및 스타일
+	Font Family, Style & Size	글꼴 패밀리, 스타일 및 크기
+	Free Distort	자유 왜곡
+	Freehand	자유곡선
+	Gap	간격
+	Graphic Style	그래픽 스타일
+	Graphic Styles	그래픽 스타일
+	Greyscale	회색조
+	Grid spacing	그리드 간격
+	Group name	그룹 이름
+	Hand	손 도구
+	History…	작업 내역…
+	Horizontal & Vertical Align Center	가로·세로 가운데 정렬
+	Horizontal Distribute Center	가로 가운데 분포
+	Horizontal Distribute Left	가로 왼쪽 분포
+	Horizontal Distribute Right	가로 오른쪽 분포
+	Horizontal Distribute Space	가로 간격 분포
+	Image Trace	이미지 추적
+	Image Trace…	이미지 추적…
+	Image…	이미지…
+	Increment angle	증분 각도
+	Inner	안쪽
+	Inverse	반전
+	Lasso Select	올가미 선택
+	Library…	라이브러리…
+	Line Spacing	줄 간격
+	Make Compound Path	컴파운드 패스 만들기
+	Make Guides	안내선 만들기
+	Make and Expand	만들기 및 확장
+	Make with Mesh…	메시로 만들기…
+	Make with Top Object	맨 위 개체로 만들기
+	Merge…	병합…
+	Minus Back	뒤 개체 빼기
+	Minus Front	앞면 오려내기
+	Move…	이동…
+	New from Template…	템플릿에서 새로 만들기…
+	Next Object Above	위의 다음 개체
+	Next Object Below	아래의 다음 개체
+	No Fill	채우기 없음
+	No Recent Documents	최근 문서 없음
+	Normal Screen Mode	일반 화면 모드
+	Objects	개체
+	Offset Path…	패스 오프셋…
+	Offset…	오프셋…
+	Open Paths	열린 패스
+	Open folder	폴더 열기
+	Ornaments	장식 문자
+	Other Layers	다른 레이어
+	Outline Stroke	선 윤곽선화
+	Page Setup	페이지 설정
+	Page width	페이지 너비
+	Paste in Back	뒤에 붙여넣기
+	Paste in Front	앞에 붙여넣기
+	Paste in Place	제자리에 붙여넣기
+	Paste without Formatting	서식 없이 붙여넣기
+	Perpendicular	수직
+	Pixel Preview	픽셀 미리 보기
+	Place…	가져오기…
+	Presentation Mode	프레젠테이션 모드
+	Preset Details	사전 설정 세부 정보
+	Print Preview	인쇄 미리 보기
+	Print resolution	인쇄 해상도
+	Quit	종료
+	Rasterize…	래스터화…
+	Recent ({count})	최근 항목 ({count})
+	Recent Fonts	최근 글꼴
+	Recolor	색상 재지정
+	Recolor Artwork	아트웍 색상 재지정
+	Registered Trademark Symbol	등록 상표 기호
+	Registration Marks	맞춤 표시
+	Release	해제
+	Release Compound Path	컴파운드 패스 해제
+	Release Guides	안내선 해제
+	Replicate	복제
+	Reset Bounding Box	경계 상자 재설정
+	Reset Rotate View	회전 보기 재설정
+	Reset Workspace	작업 영역 초기화
+	Reset with Warp…	왜곡으로 재설정…
+	Reverse Path Direction	패스 방향 반전
+	Rotate 180°	180° 회전
+	Rotate 90° Clockwise	시계 방향으로 90° 회전
+	Rotate View	보기 회전
+	Rotate view	보기 회전
+	Rotate…	회전…
+	Row	행
+	Same	동일
+	Save as PDF…	PDF로 저장…
+	Scale…	크기 조절…
+	Selections	선택 영역
+	Sentence case	문장 대소문자
+	Shear	기울이기
+	Shear…	기울이기…
+	Show Hidden Characters	숨겨진 문자 표시
+	Sides	변의 수
+	Smart Punctuation…	스마트 문장 부호…
+	Smooth	매끄럽게
+	Snap to Point	포인트에 스냅
+	Solid fill	단색 채우기
+	Spelling…	맞춤법…
+	Spiral	나선
+	Split Into Grid…	격자로 나누기…
+	Start Recording	기록 시작
+	Start angle	시작 각도
+	Stencil	스텐실
+	Stray Points	낱개 점
+	Stroke Weight	선 두께
+	Text Fill Color	문자 칠 색상
+	Text Stroke Color	문자 선 색상
+	Text size	글자 크기
+	Title Case	제목 대소문자
+	Trace	추적
+	Transform Again	다시 변형
+	Transform Each…	각각 변형…
+	Trim View	트림 보기
+	Tutorials	자습서
+	Type on a Path	패스 위 문자
+	Unite	합치기
+	Unlock All	모두 잠금 해제
+	Update Selection	선택 영역 업데이트
+	Vertical Distribute Bottom	세로 분포 아래쪽
+	Vertical Distribute Center	세로 분포 가운데
+	Vertical Distribute Space	세로 간격 분포
+	Vertical Distribute Top	세로 분포 위쪽
+	Zoom to Selection	선택 항목에 맞춰 확대/축소

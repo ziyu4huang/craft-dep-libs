@@ -1,0 +1,941 @@
+diff --git a/crates/print/Cargo.toml b/crates/print/Cargo.toml
+index bec4e283a..8199053c9 100644
+--- a/crates/print/Cargo.toml
++++ b/crates/print/Cargo.toml
+@@ -18,7 +18,7 @@ pdfcraft-model = { workspace = true }
+ thiserror = { workspace = true }
+ 
+ [target.'cfg(windows)'.dependencies]
+-winprint = { version = "0.2.1", git = "https://github.com/storytold/winprint.rs", rev = "5f80b9baf6b58937c401656634e42d33f00ddf49", default-features = false }
++winprint = { version = "0.2.1", git = "https://github.com/storytold/winprint.rs", rev = "96e4a323c54622a05e907c27cb90feb36fb380c7", default-features = false }
+ 
+ [dev-dependencies]
+ pdfcraft-render = { workspace = true }
+diff --git a/crates/ui-egui/src/app/picks.rs b/crates/ui-egui/src/app/picks.rs
+index d647d7d9a..16519c8ed 100644
+--- a/crates/ui-egui/src/app/picks.rs
++++ b/crates/ui-egui/src/app/picks.rs
+@@ -90,6 +90,6 @@ impl PdfCraftApp {
+ 
+     /// A picker is on screen or waiting: opens and full-screen prompts hold back meanwhile.
+     pub(crate) fn picks_pending(&self) -> bool {
+-        !self.picks.waiting.is_empty() || self.host.files().pick_pending()
++        !self.picks.waiting.is_empty() || self.host.files().pending_pick().is_some()
+     }
+ }
+diff --git a/crates/ui-egui/src/app/settings.rs b/crates/ui-egui/src/app/settings.rs
+index e35c075a1..17f9994f2 100644
+--- a/crates/ui-egui/src/app/settings.rs
++++ b/crates/ui-egui/src/app/settings.rs
+@@ -170,7 +170,7 @@ impl Signature {
+         if self.pad_coordinates != Some(true)
+             && !is_nightly()
+             && [&slots.signature, &slots.initials].into_iter().any(|s| matches!(s, Some(craft::review::SavedSignature::Drawn(_))))
+-            && let Some((previous, _, _)) = craft::settings::migrate::import_legacy(&craft::settings::DiskFiles, &legacy_files())
++            && let Some((previous, _, _)) = craft::settings::migrate::import_legacy(&craft::settings::DiskFiles, &legacy_files(), &mut Vec::new())
+             && let Some(source) = previous.signature.signatures
+         {
+             let mut repaired = slots;
+@@ -405,7 +405,7 @@ pub fn legacy_files_in(folders: &[PathBuf]) -> Vec<LegacyFile<PdfCraftSettings>>
+         .iter()
+         .flat_map(|folder| {
+             let path = folder.join("app.ron");
+-            [LegacyFile { path: path.clone(), parse: parse_app_ron_pdfcraft }, LegacyFile { path, parse: parse_app_ron_printcraft }]
++            [LegacyFile { paths: vec![path.clone()], parse: parse_app_ron_pdfcraft }, LegacyFile { paths: vec![path], parse: parse_app_ron_printcraft }]
+         })
+         .collect()
+ }
+@@ -413,13 +413,19 @@ pub fn legacy_files_in(folders: &[PathBuf]) -> Vec<LegacyFile<PdfCraftSettings>>
+ type Parsed = Result<(PdfCraftSettings, Vec<SectionError>), String>;
+ 
+ /// An `app.ron` written by PdfCraft: the JSON string under `pdfcraft`.
+-fn parse_app_ron_pdfcraft(bytes: &[u8]) -> Parsed {
+-    parse_app_ron(bytes, "pdfcraft")
++// unified-deps: ParseLegacy now takes one slot per path (bytes, absence or read error).
++fn parse_app_ron_pdfcraft(inputs: &[craft::settings::migrate::LegacyInput<'_>]) -> Parsed {
++    first_legacy_bytes(inputs).map_or_else(|| Err("no legacy file".into()), |bytes| parse_app_ron(bytes, "pdfcraft"))
++}
++
++/// The first legacy slot that actually holds bytes.
++fn first_legacy_bytes<'a>(inputs: &'a [craft::settings::migrate::LegacyInput<'a>]) -> Option<&'a [u8]> {
++    inputs.iter().find_map(|input| input.as_ref().ok().and_then(|slot| slot.as_deref()))
+ }
+ 
+ /// An `app.ron` written by PrintCraft, PdfCraft's former name: the JSON string under `printcraft`.
+-fn parse_app_ron_printcraft(bytes: &[u8]) -> Parsed {
+-    parse_app_ron(bytes, "printcraft")
++fn parse_app_ron_printcraft(inputs: &[craft::settings::migrate::LegacyInput<'_>]) -> Parsed {
++    first_legacy_bytes(inputs).map_or_else(|| Err("no legacy file".into()), |bytes| parse_app_ron(bytes, "printcraft"))
+ }
+ 
+ #[cfg(not(target_arch = "wasm32"))]
+diff --git a/crates/ui-egui/src/chrome.rs b/crates/ui-egui/src/chrome.rs
+index babb1ef5d..e8bfa0b13 100644
+--- a/crates/ui-egui/src/chrome.rs
++++ b/crates/ui-egui/src/chrome.rs
+@@ -40,13 +40,14 @@ pub(crate) fn shell(app: &mut PdfCraftApp, ui: &mut egui::Ui) {
+         // macOS with a right-to-left system language puts the traffic lights at the right: the title bar mirrors
+         // with them, Home beside the lights and the tabs reading from the right (production 4448ee940).
+         .title_follows_lights(true)
+-        .title_bar(|ui, _, app: &mut PdfCraftApp| title_bar(app, ui))
+-        .top(Slot::new("modes").visible(modes_visible), |ui, _, app: &mut PdfCraftApp| mode_bar::show(app, ui))
++        .title_bar(|_| None, |ui, _, app: &mut PdfCraftApp| title_bar(app, ui))
++        .top(Slot::new("modes").visible(modes_visible), |_| None, |ui, _, app: &mut PdfCraftApp| mode_bar::show(app, ui))
+         .start(
+             Slot::new("view-rail-start").visible(fallback_rail && app.rail_side == craft::behavior::DockSide::Start),
++            |_| None,
+             |ui, _, app: &mut PdfCraftApp| view_rail::show(app, ui),
+         )
+-        .end(Slot::new("view-rail").visible(fallback_rail && app.rail_side == craft::behavior::DockSide::End), |ui, _, app: &mut PdfCraftApp| {
++        .end(Slot::new("view-rail").visible(fallback_rail && app.rail_side == craft::behavior::DockSide::End), |_| None, |ui, _, app: &mut PdfCraftApp| {
+             view_rail::show(app, ui)
+         })
+         .body(|ui, _, app: &mut PdfCraftApp| window_body(app, ui))
+diff --git a/crates/ui-egui/src/chrome/doc_tabs.rs b/crates/ui-egui/src/chrome/doc_tabs.rs
+index 79c4d6716..0858e72e1 100644
+--- a/crates/ui-egui/src/chrome/doc_tabs.rs
++++ b/crates/ui-egui/src/chrome/doc_tabs.rs
+@@ -65,7 +65,6 @@ pub(crate) fn strip(app: &mut PdfCraftApp, ui: &mut egui::Ui, place: Place) {
+             .takes_drop(DropKind::new(DropPlace::Between, |_: &ListDrag<StripTab>, _| true))
+             .can_close(move |key: &StripTab| entries_ref.iter().any(|entry| &entry.key == key && entry.closable))
+             .reorder(ReorderRule::new())
+-            .drag_badge(false)
+             .can_drag(|key: &StripTab| matches!(key, StripTab::View(_)))
+             .accepts(move |drag: &ListDrag<StripTab>, _, insert| {
+                 if has_combine && insert >= item_count {
+@@ -326,7 +325,7 @@ fn select_strip_tab(app: &mut PdfCraftApp, tab: StripTab) {
+ fn handle_strip_output(app: &mut PdfCraftApp, ui: &egui::Ui, place: Place, entries: &[StripEntry], output: TabStripOutput<StripTab>) {
+     for event in output.response.events {
+         match event {
+-            CollectionEvent::Selection(SelectionChange::Set(keys)) => {
++            CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } => {
+                 for key in keys {
+                     select_strip_tab(app, key);
+                 }
+diff --git a/crates/ui-egui/src/chrome/mode_bar.rs b/crates/ui-egui/src/chrome/mode_bar.rs
+index c22a375ca..575411452 100644
+--- a/crates/ui-egui/src/chrome/mode_bar.rs
++++ b/crates/ui-egui/src/chrome/mode_bar.rs
+@@ -8,6 +8,7 @@ use craft::ui::bars::{Bar, BarKind};
+ use craft::ui::buttons::{CommandSearch, IconButton};
+ use craft::ui::contract::{Bind, CollectionEvent, Pad, Props as _, Show as _, ShowCollection as _, ShowContainer as _};
+ use craft::ui::layout_components::Row;
++use craft::ui::menu::search::{SearchIndex, Synonyms};
+ use craft::ui::menu::HelpEntry;
+ use craft::ui::patterns::panels::CommandPalette;
+ use craft::ui::tabs::{Tab, TabKind, TabStrip};
+@@ -89,7 +90,7 @@ pub(super) fn show(app: &mut PdfCraftApp, ui: &mut egui::Ui) {
+                 let out = strip
+                     .show_items(ui, &ModeTabs, &mut |key, _| Tab::new(tl!(MODES[*key % MODES.len()].1)).text_role(craft::theme::TypeRole::Label));
+                 for event in out.response.events {
+-                    if let CollectionEvent::Selection(SelectionChange::Set(keys)) = event
++                    if let CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } = event
+                         && let Some((mode, _)) = keys.last().and_then(|at| MODES.get(*at))
+                     {
+                         app.switch_mode(ui.ctx(), *mode, true);
+@@ -100,7 +101,11 @@ pub(super) fn show(app: &mut PdfCraftApp, ui: &mut egui::Ui) {
+     if app.palette_open {
+         let ctx = ui.ctx().clone();
+         let entries = palette_entries(app, &ctx);
+-        CommandPalette::new(tl!("Find tools and commands"), &entries, Bind::bound(&mut app.palette_open)).show(ui);
++        // unified-deps: the palette now ranks through a search index built per pass.
++        let env = craft::ui::runtime::env::Env::of(ui);
++        let view = env.view();
++        let index = SearchIndex::new(&view, &entries, &Synonyms::of(&view.words::<craft::ui::menu::search::SearchWords>()));
++        CommandPalette::new(tl!("Find tools and commands"), &entries, &index, Bind::bound(&mut app.palette_open)).show(ui);
+     }
+ }
+ 
+diff --git a/crates/ui-egui/src/commands.rs b/crates/ui-egui/src/commands.rs
+index 76729bd30..792f4df3e 100644
+--- a/crates/ui-egui/src/commands.rs
++++ b/crates/ui-egui/src/commands.rs
+@@ -535,8 +535,8 @@ impl PdfCraftApp {
+                         }
+                         "view.zoom.page_level" => v.view.fit = Fit::Page,
+                         "view.zoom.fit_width" => v.view.fit = Fit::Width,
+-                        "view.zoom.in" => v.view.zoom_step(true),
+-                        "view.zoom.out" => v.view.zoom_step(false),
++                        "view.zoom.in" => v.view.zoom_step(true, &craft::behavior::ZoomScheme::PHOTOSHOP),
++                        "view.zoom.out" => v.view.zoom_step(false, &craft::behavior::ZoomScheme::PHOTOSHOP),
+                         "view.rotate.cw" => v.view.rotation = (v.view.rotation + 90) % 360,
+                         _ => v.view.rotation = (v.view.rotation + 270) % 360,
+                     }
+diff --git a/crates/ui-egui/src/dialogs/comment_props.rs b/crates/ui-egui/src/dialogs/comment_props.rs
+index 769842925..f93cbdb7f 100644
+--- a/crates/ui-egui/src/dialogs/comment_props.rs
++++ b/crates/ui-egui/src/dialogs/comment_props.rs
+@@ -498,7 +498,7 @@ impl PdfCraftApp {
+     /// colour picker, and on OK applies the edits (one undo step) and Make Properties Default.
+     pub fn comment_props_pass(&mut self, ctx: &egui::Context) {
+         let Some(id) = self.comment_props.as_ref().map(|d| d.id) else { return };
+-        let requested = self.dialogs.get_mut_by_id::<HostedParamDialog>(id).and_then(HostedParamDialog::pick_color);
++        let requested = self.dialogs.take_color_request().and_then(|(pick_id, request)| (pick_id == id).then_some(request));
+         if let Some(request) = requested {
+             let key = request.key.clone();
+             self.open_colour_picker(PickerHost::App, request, move |app, _: &egui::Context, color: Srgba| {
+diff --git a/crates/ui-egui/src/dialogs/marks_ui.rs b/crates/ui-egui/src/dialogs/marks_ui.rs
+index 84e8c6f33..c1f2974a9 100644
+--- a/crates/ui-egui/src/dialogs/marks_ui.rs
++++ b/crates/ui-egui/src/dialogs/marks_ui.rs
+@@ -11,6 +11,7 @@ use craft::host::queue::{JobQueue, Priority, QueueOptions, QueueOrder};
+ use craft::pages::PageRange;
+ use craft::pages::ui::{PageRangeChoices, PageRangeOptions};
+ use craft::ui::contract::Show;
++use craft::ui::sections::{DialogRole, FooterButton};
+ use craft::ui::dialog::{DialogResult, dialog_id};
+ use craft::ui::display::Text;
+ use craft::ui::patterns::form_dialogs::{
+@@ -940,7 +941,7 @@ impl PdfCraftApp {
+                 .previews(true)
+                 .ok_enabled(notes.ready)
+                 .extra_buttons(if kind == MarkKind::HeaderFooter {
+-                    vec![("insert.page".to_string(), tl!("Insert Page Number").into()), ("insert.date".to_string(), tl!("Insert Date").into())]
++                    vec![("insert.page".to_string(), FooterButton::new(tl!("Insert Page Number"), DialogRole::Other)), ("insert.date".to_string(), FooterButton::new(tl!("Insert Date"), DialogRole::Other))]
+                 } else {
+                     Vec::new()
+                 })
+@@ -968,7 +969,7 @@ impl PdfCraftApp {
+             dialog
+         });
+         // The pager row is there from the first pass, so the dialog is sized with its row.
+-        dialog.set_preview_pager(Some(PanePager { shown: current + 1, count, shown_label: None, back: false, next: false, unit: PagerUnit::Page }));
++        dialog.set_preview_pager(Some(PanePager { shown: current + 1, count, shown_label: None, back: false, next: false, unit: PagerUnit::Page, keys: None }));
+         self.dialogs.open(dialog);
+         self.marks_preview = Some(MarksPreview::new(kind, self.host.jobs_shared().clone(), self.wake.clone()));
+     }
+@@ -999,17 +1000,19 @@ impl PdfCraftApp {
+             return;
+         };
+ 
+-        let (fields, colour, path, action, step) = {
++        let (fields, path, action, step) = {
+             let Some(dialog) = self.dialogs.get_mut_by_id::<HostedParamDialog>(id) else {
+                 return;
+             };
+-            (dialog.fields().clone(), dialog.pick_color(), dialog.pick_path(), dialog.take_action(), dialog.take_preview_step())
++            (dialog.fields().clone(), dialog.pick_path(), dialog.take_action(), dialog.take_preview_step())
+         };
++        // unified-deps: colour requests now come from the dialog host, keyed by the asking dialog.
++        let colour = self.dialogs.take_color_request().and_then(|(pick_id, request)| (pick_id == id).then_some(request));
+         if let Some(request) = colour {
+             let key = request.key.clone();
+             self.open_colour_picker(crate::colour_picker::PickerHost::App, request, move |app: &mut PdfCraftApp, _: &egui::Context, colour| {
+                 if let Some(dialog) = app.dialogs.get_mut_by_id::<HostedParamDialog>(dialog_id(dialog_key(kind))) {
+-                    dialog.answer_color(key, colour);
++                    dialog.answer_eyedropper(key, colour);
+                 }
+             });
+         }
+@@ -1081,7 +1084,7 @@ impl PdfCraftApp {
+         let tint =
+             (kind == MarkKind::Background && !d.use_file).then(|| DataColor::new(background_tint(d, d.backdrops.found(doc, target).flatten())));
+ 
+-        let pager = PanePager { shown: target + 1, count, shown_label: None, back: back.is_some(), next: next.is_some(), unit: PagerUnit::Page };
++        let pager = PanePager { shown: target + 1, count, shown_label: None, back: back.is_some(), next: next.is_some(), unit: PagerUnit::Page, keys: None };
+         let overlay = size.map(|size| overlay(kind, d, size));
+         if let Some(dialog) = self.dialogs.get_mut_by_id::<HostedParamDialog>(id) {
+             dialog.set_preview(Some(picture));
+diff --git a/crates/ui-egui/src/editing/close.rs b/crates/ui-egui/src/editing/close.rs
+index 828a10d87..708cd5932 100644
+--- a/crates/ui-egui/src/editing/close.rs
++++ b/crates/ui-egui/src/editing/close.rs
+@@ -1,5 +1,5 @@
+ use craft::quit::{CloseAnswer, CloseGuard, CloseScope, GuardStep};
+-use craft::ui::dialog::UnsavedChangesDialog;
++use craft::ui::dialog::{HostedUnsavedChangesDialog, UnsavedChangesDialog};
+ use craft::ui::runtime::windows::{WindowAction, WindowHost};
+ use craft::ui::shell::embed::CloseDecision;
+ use pdfcraft_engine::DocId;
+@@ -198,7 +198,7 @@ impl PdfCraftApp {
+     /// Takes the answer of the unsaved-changes dialog and runs what follows. Called once per
+     /// frame with the dialogs' other results.
+     pub(crate) fn close_guard_pass(&mut self, ctx: &egui::Context) {
+-        let Some(result) = self.dialogs.take::<UnsavedChangesDialog>() else { return };
++        let Some(result) = self.dialogs.take::<HostedUnsavedChangesDialog>() else { return };
+         let (answer, all) = result.ok().map_or((CloseAnswer::Cancel, false), |a| (a.answer, a.apply_to_all));
+         self.answer_close(ctx, answer, all);
+         ctx.request_repaint();
+@@ -273,13 +273,10 @@ impl PdfCraftApp {
+                 _ => tl!("Save changes to “{name}” before closing?"),
+             };
+             dialog
+-                .document_wording(true)
+                 .title(crate::i18n::fmt(template, &[("name", &shown)]))
+                 .message(tl!("Your changes will be lost if you don't save them."))
+-                .icon(craft::behavior::IconId::new("save"))
+-                .dont_save_label(tl!("Don't save"))
+         };
+-        self.close_guard_dialog = Some(self.dialogs.open(dialog));
++        self.close_guard_dialog = Some(self.dialogs.open(HostedUnsavedChangesDialog::new(dialog)));
+     }
+ 
+     /// Saves `doc`, then lets the guard go on. The save may finish on a later frame (the user
+@@ -380,7 +377,7 @@ mod tests {
+     use std::sync::Arc;
+ 
+     use craft::host::{AppInfo, Host, ManualJobs, ScriptedFiles};
+-    use craft::ui::dialog::UnsavedChangesDialog;
++    use craft::ui::dialog::{HostedUnsavedChangesDialog, UnsavedChangesDialog};
+     use craft::ui::shell::embed::CloseDecision;
+ 
+     use crate::PdfCraftApp;
+diff --git a/crates/ui-egui/src/editing/save.rs b/crates/ui-egui/src/editing/save.rs
+index ccf5d4073..35c966b43 100644
+--- a/crates/ui-egui/src/editing/save.rs
++++ b/crates/ui-egui/src/editing/save.rs
+@@ -193,6 +193,8 @@ impl PdfCraftApp {
+             filters: vec![FileFilter::new("PDF", &["pdf"])],
+             purpose: "document".into(),
+             saved: Some(saved),
++            // unified-deps: the save flow now takes the picker's start folder; keep the old default rule.
++            directory: None,
+         };
+         let step = self.save_flow.start(self.host.files(), &self.watch, document, target);
+         if step == SaveStep::Busy {
+@@ -348,7 +350,7 @@ impl PdfCraftApp {
+     #[cfg(not(target_arch = "wasm32"))]
+     fn run_save_step(&mut self, ctx: &egui::Context, step: SaveStep<DocId>) -> bool {
+         match step {
+-            SaveStep::Write { key, path, target } => self.write_step(ctx, key, &path, target),
++            SaveStep::Write { key, path, target, .. } => self.write_step(ctx, key, &path, target),
+             SaveStep::AskChangedOnDisk { key, .. } => {
+                 // The file on disk is another version than the document came from (#2166).
+                 let name = self.session.get(key).map(|d| d.name.clone()).unwrap_or_default();
+diff --git a/crates/ui-egui/src/panels/fields.rs b/crates/ui-egui/src/panels/fields.rs
+index d6f2351ac..8190ef0ee 100644
+--- a/crates/ui-egui/src/panels/fields.rs
++++ b/crates/ui-egui/src/panels/fields.rs
+@@ -195,7 +195,7 @@ pub(crate) fn show(app: &mut PdfCraftApp, ui: &mut egui::Ui) -> PanelResult {
+     };
+     for event in &out.events {
+         match event {
+-            CollectionEvent::Selection(change) => {
++            CollectionEvent::Selection { change: change, .. } => {
+                 if preparing {
+                     let current = rows.rows.iter().filter(|r| is_selected(r)).map(|r| r.key.clone()).collect();
+                     let keys: Vec<(String, usize)> =
+diff --git a/crates/ui-egui/src/panels/layers.rs b/crates/ui-egui/src/panels/layers.rs
+index 11c7023dc..00d64c261 100644
+--- a/crates/ui-egui/src/panels/layers.rs
++++ b/crates/ui-egui/src/panels/layers.rs
+@@ -122,7 +122,7 @@ pub(crate) fn show(app: &mut PdfCraftApp, ui: &mut egui::Ui) -> PanelResult {
+     }
+     if !toggled {
+         for event in &out.events {
+-            if let CollectionEvent::Selection(SelectionChange::Set(keys)) = event
++            if let CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } = event
+                 && let Some(key) = keys.last()
+                 && let Some(layer) = order.layer(*key)
+             {
+diff --git a/crates/ui-egui/src/panels/search_ui.rs b/crates/ui-egui/src/panels/search_ui.rs
+index d79b79b33..6d3995121 100644
+--- a/crates/ui-egui/src/panels/search_ui.rs
++++ b/crates/ui-egui/src/panels/search_ui.rs
+@@ -142,7 +142,7 @@ pub(crate) fn show(app: &mut PdfCraftApp, ui: &mut egui::Ui) -> PanelResult {
+     let mut go = None;
+     for event in &out.events {
+         match event {
+-            CollectionEvent::Selection(SelectionChange::Set(keys)) => {
++            CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } => {
+                 if let Some(Hit::Match(i)) = keys.last() {
+                     go = Some(*i);
+                 }
+diff --git a/crates/ui-egui/src/tools/bulk_fields.rs b/crates/ui-egui/src/tools/bulk_fields.rs
+index 694e1cbf0..276168a42 100644
+--- a/crates/ui-egui/src/tools/bulk_fields.rs
++++ b/crates/ui-egui/src/tools/bulk_fields.rs
+@@ -576,7 +576,7 @@ fn tabs(ui: &mut Ui, d: &mut Draft) {
+         TabItem::new(items.iter().find(|item| item.0 == *key).map_or_else(String::new, |item| item.1.clone()))
+     });
+     for event in out.response.events {
+-        if let CollectionEvent::Selection(SelectionChange::Set(keys)) = event
++        if let CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } = event
+             && let Some(chosen) = keys.last()
+         {
+             d.tab = *chosen;
+diff --git a/crates/ui-egui/src/tools/calc_order_ui.rs b/crates/ui-egui/src/tools/calc_order_ui.rs
+index 994db6cdb..210966dad 100644
+--- a/crates/ui-egui/src/tools/calc_order_ui.rs
++++ b/crates/ui-egui/src/tools/calc_order_ui.rs
+@@ -641,7 +641,7 @@ pub(crate) fn panel(app: &mut PdfCraftApp, ui: &mut egui::Ui) {
+         hovered = shown.hovered;
+         for event in shown.events {
+             let moved = match event {
+-                CollectionEvent::Selection(SelectionChange::Set(keys)) => {
++                CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } => {
+                     let name = keys.last().and_then(|k| order.fields.iter().find(|f| f.obj == *k)).map(|f| f.name.clone());
+                     if let Some(name) = name {
+                         act = Some(Act::Select(name));
+diff --git a/crates/ui-egui/src/tools/content_ui.rs b/crates/ui-egui/src/tools/content_ui.rs
+index a8a75bc87..e02dfa408 100644
+--- a/crates/ui-egui/src/tools/content_ui.rs
++++ b/crates/ui-egui/src/tools/content_ui.rs
+@@ -14,7 +14,7 @@ use craft::behavior::{CancelReason, Cursor, CursorIcon, IconId};
+ use craft::draw::ui::TransformBox;
+ use craft::pages::ui::{PageBody, PlacedPage};
+ use craft::platform::clipboard::{BITMAP, ClipboardImage, TEXT};
+-use craft::text::ui::editor::{CaretLine, EditKind, EditorEnd, HostLine, HostRun, TextEditor, TextEditorHost, TextSelection};
++use craft::text::ui::editor::{CaretAffinity, CaretLine, EditKind, EditorEnd, HostLine, HostRun, TextEditor, TextEditorHost, TextReplacement, TextSelection};
+ use craft::theme::variant::Tone;
+ use craft::ui::buttons::IconButton;
+ use craft::ui::canvas::{CanvasTool, ToolAction, ToolContext, ToolPath, ToolPointer};
+@@ -795,7 +795,6 @@ fn item_controls(
+     let out = TransformBox::text_frame(tl!("Added text frame"), Bind::given(state), doc_rect(&body.view, frame, applied))
+         .rules(rules)
+         .session_arrows(false)
+-        .round_handles(true)
+         .show_at(ui, body.rect);
+     if out.discard {
+         session.content.selected = None;
+@@ -907,7 +906,7 @@ impl TextEditorHost for AddedTextHost<'_> {
+         &self.draft.text
+     }
+ 
+-    fn replace(&mut self, range: Range<usize>, text: &str, kind: EditKind) -> Option<usize> {
++    fn replace(&mut self, range: Range<usize>, text: &str, kind: EditKind) -> Option<TextReplacement> {
+         let before = self.draft.text.clone();
+         let start = byte_at(&before, range.start);
+         let end = byte_at(&before, range.end).max(start);
+@@ -919,7 +918,8 @@ impl TextEditorHost for AddedTextHost<'_> {
+         self.draft.selection = Some(TextSelection::caret_at(range.start + text.chars().count()));
+         let now = self.draft.typed();
+         self.draft.history.record(kind, now);
+-        Some(text.chars().count())
++        let caret = range.start + text.chars().count();
++        Some(TextReplacement::new(range.start..caret, TextSelection::caret_at(caret)))
+     }
+ 
+     fn hit(&mut self, at: Point) -> (usize, usize) {
+@@ -928,12 +928,9 @@ impl TextEditorHost for AddedTextHost<'_> {
+         (cursor.index.0, galley.layout_from_cursor(cursor).row)
+     }
+ 
+-    fn caret(&mut self, offset: usize, line: Option<usize>) -> Option<CaretLine> {
++    fn caret(&mut self, offset: usize, _affinity: CaretAffinity) -> Option<CaretLine> {
+         let galley = self.galley();
+-        let mut cursor = egui::text::CCursor::new(offset);
+-        if line.is_some_and(|line| galley.layout_from_cursor(cursor).row != line) {
+-            cursor.prefer_next_row = !cursor.prefer_next_row;
+-        }
++        let cursor = egui::text::CCursor::new(offset);
+         let r = galley.pos_from_cursor(cursor);
+         Some(CaretLine::new(self.doc(egui::vec2(r.min.x, r.min.y)), self.doc(egui::vec2(r.min.x, r.max.y))))
+     }
+@@ -998,7 +995,7 @@ impl TextEditorHost for AddedTextHost<'_> {
+         rows_of(&galley).into_iter().nth(line).map_or(0..0, |(range, _)| range)
+     }
+ 
+-    fn line_step(&mut self, offset: usize, lines: i32) -> usize {
++    fn line_step(&mut self, offset: usize, _affinity: CaretAffinity, lines: i32) -> (usize, CaretAffinity) {
+         let galley = self.galley();
+         let rows = rows_of(&galley);
+         let current = Self::row_of(&rows, offset);
+@@ -1006,17 +1003,18 @@ impl TextEditorHost for AddedTextHost<'_> {
+         let target = (current as i64 + i64::from(lines)).clamp(0, last as i64) as usize;
+         if target == current {
+             // Up from the first row goes to the text's start, down from the last to its end.
+-            return if lines < 0 { 0 } else { self.draft.text.chars().count() };
++            return (if lines < 0 { 0 } else { self.draft.text.chars().count() }, CaretAffinity::Downstream);
+         }
+         let x = galley.pos_from_cursor(egui::text::CCursor::new(offset)).min.x;
+         let y = rows.get(target).map_or(0.0, |(_, rect)| rect.center().y);
+-        galley.cursor_from_pos(egui::vec2(x, y)).index.0
++        (galley.cursor_from_pos(egui::vec2(x, y)).index.0, CaretAffinity::Downstream)
+     }
+ 
+-    fn line_edge(&mut self, offset: usize, end: bool) -> usize {
++    fn line_edge(&mut self, offset: usize, _affinity: CaretAffinity, end: bool) -> (usize, CaretAffinity) {
+         let galley = self.galley();
+         let rows = rows_of(&galley);
+-        rows.get(Self::row_of(&rows, offset)).map_or(0, |(range, _)| if end { range.end } else { range.start })
++        let offset = rows.get(Self::row_of(&rows, offset)).map_or(0, |(range, _)| if end { range.end } else { range.start });
++        (offset, CaretAffinity::Downstream)
+     }
+ }
+ 
+diff --git a/crates/ui-egui/src/tools/edit_text_ui.rs b/crates/ui-egui/src/tools/edit_text_ui.rs
+index faec4b8f9..147fcde72 100644
+--- a/crates/ui-egui/src/tools/edit_text_ui.rs
++++ b/crates/ui-egui/src/tools/edit_text_ui.rs
+@@ -16,7 +16,7 @@ use craft::behavior::value::{EditEvent, GestureId, Mixed};
+ use craft::behavior::{CanvasView, CursorIcon, PressPhase};
+ use craft::draw::ui::transform::TransformBox;
+ use craft::pages::ui::{PageBody, PlacedPage};
+-use craft::text::ui::editor::{CaretLine, EditKind, EditorEnd, HostLine, HostRun, TextEditor, TextEditorHost, TextSelection};
++use craft::text::ui::editor::{CaretAffinity, CaretLine, EditKind, EditorEnd, HostLine, HostRun, TextEditor, TextEditorHost, TextReplacement, TextSelection};
+ use craft::ui::canvas_controls::SelectionOutline;
+ use craft::ui::contract::{Bind, Props as _, Show as _};
+ use craft::ui::fonts::FontRef;
+@@ -1034,7 +1034,6 @@ fn width_frame(
+     let output = TransformBox::text_frame(tl!("Width").to_string(), Bind::given(state), start)
+         .id(width_frame_id(ui, page, block))
+         .rules(rules)
+-        .round_handles(true)
+         .show_at(ui, body.rect);
+     if output.clicked.is_some_and(|(_, point)| b.contains(body.view.to_screen(point))) {
+         *clicked = Some(block);
+@@ -1156,7 +1155,7 @@ impl TextEditorHost for ParagraphHost<'_> {
+         &self.ed.text
+     }
+ 
+-    fn replace(&mut self, range: Range<usize>, text: &str, kind: EditKind) -> Option<usize> {
++    fn replace(&mut self, range: Range<usize>, text: &str, kind: EditKind) -> Option<TextReplacement> {
+         let before = self.ed.text.clone();
+         let bytes = byte_of(&before, range.start)..byte_of(&before, range.end);
+         self.ed.text.replace_range(bytes, text);
+@@ -1171,7 +1170,7 @@ impl TextEditorHost for ParagraphHost<'_> {
+         let now = self.ed.typed();
+         self.ed.history.record(kind, now);
+         self.galley = None;
+-        Some(text.chars().count())
++        Some(TextReplacement::new(range.start..caret, TextSelection::caret_at(caret)))
+     }
+ 
+     fn hit(&mut self, at: Point) -> (usize, usize) {
+@@ -1180,8 +1179,8 @@ impl TextEditorHost for ParagraphHost<'_> {
+         (cursor.index.0, galley.layout_from_cursor(cursor).row)
+     }
+ 
+-    fn caret(&mut self, offset: usize, line: Option<usize>) -> Option<CaretLine> {
+-        let cursor = self.cursor(offset, line);
++    fn caret(&mut self, offset: usize, _affinity: CaretAffinity) -> Option<CaretLine> {
++        let cursor = self.cursor(offset, None);
+         let rect = self.galley().pos_from_cursor(cursor);
+         Some(CaretLine::new(self.to_doc(rect.left_top().to_vec2()), self.to_doc(rect.left_bottom().to_vec2())))
+     }
+@@ -1220,21 +1219,22 @@ impl TextEditorHost for ParagraphHost<'_> {
+         row_ranges(&galley).get(line).cloned().unwrap_or(0..0)
+     }
+ 
+-    fn line_step(&mut self, offset: usize, lines: i32) -> usize {
++    fn line_step(&mut self, offset: usize, _affinity: CaretAffinity, lines: i32) -> (usize, CaretAffinity) {
+         let galley = self.galley();
+         let ranges = row_ranges(&galley);
+         let row = galley.layout_from_cursor(cursor_at(offset)).row;
+         let target = (row as i64 + i64::from(lines)).clamp(0, ranges.len().saturating_sub(1) as i64) as usize;
+-        let (Some(placed), Some(range)) = (galley.rows.get(target), ranges.get(target)) else { return offset };
++        let (Some(placed), Some(range)) = (galley.rows.get(target), ranges.get(target)) else { return (offset, CaretAffinity::Downstream) };
+         let x = galley.pos_from_cursor(cursor_at(offset)).min.x;
+         let at = galley.cursor_from_pos(vec2(x, placed.pos.y + placed.row.size.y / 2.0)).index.0;
+-        at.clamp(range.start, range.end)
++        (at.clamp(range.start, range.end), CaretAffinity::Downstream)
+     }
+ 
+-    fn line_edge(&mut self, offset: usize, end: bool) -> usize {
++    fn line_edge(&mut self, offset: usize, _affinity: CaretAffinity, end: bool) -> (usize, CaretAffinity) {
+         let galley = self.galley();
+         let row = galley.layout_from_cursor(cursor_at(offset)).row;
+-        row_ranges(&galley).get(row).map_or(offset, |range| if end { range.end } else { range.start })
++        let offset = row_ranges(&galley).get(row).map_or(offset, |range| if end { range.end } else { range.start });
++        (offset, CaretAffinity::Downstream)
+     }
+ }
+ 
+diff --git a/crates/ui-egui/src/tools/edit_text_ui/image.rs b/crates/ui-egui/src/tools/edit_text_ui/image.rs
+index 8928e6bee..5343940d5 100644
+--- a/crates/ui-egui/src/tools/edit_text_ui/image.rs
++++ b/crates/ui-egui/src/tools/edit_text_ui/image.rs
+@@ -298,7 +298,6 @@ fn box_controls(
+         .rules(rules)
+         .reference_point(false)
+         .rotate_zone(RotateZone::Knob)
+-        .round_handles(true)
+         // The arrow keys nudge through the tool (`EditTextTool::key`).
+         .session_arrows(false)
+         .show_at(ui, body.rect);
+diff --git a/crates/ui-egui/src/tools/fill_sign/scan.rs b/crates/ui-egui/src/tools/fill_sign/scan.rs
+index 82dfee165..95d5543f2 100644
+--- a/crates/ui-egui/src/tools/fill_sign/scan.rs
++++ b/crates/ui-egui/src/tools/fill_sign/scan.rs
+@@ -238,6 +238,7 @@ impl ScanTabState {
+                 }
+             }
+             // Save answers (a failed write, a download) never come to an open pick.
++            Picked::Saved { .. } => {}
+             Picked::Cancelled | Picked::Unavailable(_) | Picked::Failed(_) | Picked::Downloaded(_) => {}
+         }
+     }
+diff --git a/crates/ui-egui/src/tools/fill_sign/type_box.rs b/crates/ui-egui/src/tools/fill_sign/type_box.rs
+index 54d184ca4..21280d82e 100644
+--- a/crates/ui-egui/src/tools/fill_sign/type_box.rs
++++ b/crates/ui-egui/src/tools/fill_sign/type_box.rs
+@@ -4,7 +4,7 @@ use std::ops::Range;
+ 
+ use craft::behavior::kurbo::Point;
+ use craft::pages::ui::PageBody;
+-use craft::text::ui::editor::{CaretLine, EditKind, EditorEnd, HostLine, HostRun, TextEditor, TextEditorHost};
++use craft::text::ui::editor::{CaretAffinity, CaretLine, EditKind, EditorEnd, HostLine, HostRun, TextEditor, TextEditorHost, TextReplacement, TextSelection};
+ use craft::ui::contract::{Bind, Props as _, Show as _};
+ use craft::ui::runtime::focus::FocusRequest;
+ use egui::{Color32, FontId, Pos2, Rect, Stroke, vec2};
+@@ -115,12 +115,13 @@ impl TextEditorHost for TypeBoxHost<'_> {
+         self.text
+     }
+ 
+-    fn replace(&mut self, range: Range<usize>, text: &str, _kind: EditKind) -> Option<usize> {
++    fn replace(&mut self, range: Range<usize>, text: &str, _kind: EditKind) -> Option<TextReplacement> {
+         let count = self.text.chars().count();
+         let (start, end) = (range.start.min(count), range.end.clamp(range.start.min(count), count));
+         let (a, b) = (self.byte_of(start), self.byte_of(end));
+         self.text.replace_range(a..b, text);
+-        Some(text.chars().count())
++        let caret = range.start + text.chars().count();
++        Some(TextReplacement::new(range.start..caret, TextSelection::caret_at(caret)))
+     }
+ 
+     fn hit(&mut self, at: Point) -> (usize, usize) {
+@@ -130,8 +131,8 @@ impl TextEditorHost for TypeBoxHost<'_> {
+         (self.nearest(line, at.x as f32 - self.origin.x), line)
+     }
+ 
+-    fn caret(&mut self, offset: usize, line: Option<usize>) -> Option<CaretLine> {
+-        let line = line.unwrap_or_else(|| self.line_of(offset));
++    fn caret(&mut self, offset: usize, _affinity: CaretAffinity) -> Option<CaretLine> {
++        let line = self.line_of(offset);
+         let x = self.x_of(offset, line);
+         let top = self.point(x, line);
+         Some(CaretLine::new(top, Point::new(top.x, top.y + f64::from(self.line_height()))))
+@@ -182,17 +183,18 @@ impl TextEditorHost for TypeBoxHost<'_> {
+         self.line_ranges().get(line).cloned().unwrap_or(0..0)
+     }
+ 
+-    fn line_step(&mut self, offset: usize, lines: i32) -> usize {
++    fn line_step(&mut self, offset: usize, _affinity: CaretAffinity, lines: i32) -> (usize, CaretAffinity) {
+         let from = self.line_of(offset);
+         let last = self.line_ranges().len().saturating_sub(1) as i64;
+         let to = (from as i64 + i64::from(lines)).clamp(0, last) as usize;
+         let x = self.x_of(offset, from);
+-        self.nearest(to, x)
++        (self.nearest(to, x), CaretAffinity::Downstream)
+     }
+ 
+-    fn line_edge(&mut self, offset: usize, end: bool) -> usize {
++    fn line_edge(&mut self, offset: usize, _affinity: CaretAffinity, end: bool) -> (usize, CaretAffinity) {
+         let range = self.line_range(self.line_of(offset));
+-        if end { range.end } else { range.start }
++        let offset = if end { range.end } else { range.start };
++        (offset, CaretAffinity::Downstream)
+     }
+ }
+ 
+diff --git a/crates/ui-egui/src/tools/forms_ui/editor.rs b/crates/ui-egui/src/tools/forms_ui/editor.rs
+index 36dd3c01c..913eb8b20 100644
+--- a/crates/ui-egui/src/tools/forms_ui/editor.rs
++++ b/crates/ui-egui/src/tools/forms_ui/editor.rs
+@@ -12,7 +12,7 @@ use std::sync::Arc;
+ use craft::behavior::CanvasView;
+ use craft::behavior::kurbo::Point;
+ use craft::pages::ui::view::PageBody;
+-use craft::text::ui::editor::{CaretLine, EditKind, EditorEnd, EditorMode, HostLine, HostRun, TextEditor, TextEditorHost};
++use craft::text::ui::editor::{CaretAffinity, CaretLine, EditKind, EditorEnd, EditorMode, HostLine, HostRun, TextEditor, TextEditorHost, TextReplacement, TextSelection};
+ use craft::ui::contract::{Bind, Props as _, Show as _};
+ use egui::text::{CCursor, CharIndex, LayoutJob};
+ use egui::{Align, Color32, CornerRadius, FontId, Pos2, Rect, pos2, vec2};
+@@ -221,7 +221,7 @@ impl TextEditorHost for FieldHost<'_> {
+         self.text
+     }
+ 
+-    fn replace(&mut self, range: Range<usize>, text: &str, _kind: EditKind) -> Option<usize> {
++    fn replace(&mut self, range: Range<usize>, text: &str, _kind: EditKind) -> Option<TextReplacement> {
+         let len = self.text.chars().count();
+         if range.start > range.end || range.end > len {
+             return None;
+@@ -245,16 +245,17 @@ impl TextEditorHost for FieldHost<'_> {
+         let kept = after.chars().count().saturating_sub(len - range.len()).min(text.chars().count());
+         *self.text = after;
+         self.laid = None;
+-        Some(kept)
++        let caret = range.start + kept;
++        Some(TextReplacement::new(range.start..caret, TextSelection::caret_at(caret)))
+     }
+ 
+     fn hit(&mut self, at: Point) -> (usize, usize) {
+         self.with(|laid, view| laid.hit_box(laid.frame.in_box(view.to_screen(at))))
+     }
+ 
+-    fn caret(&mut self, offset: usize, line: Option<usize>) -> Option<CaretLine> {
++    fn caret(&mut self, offset: usize, _affinity: CaretAffinity) -> Option<CaretLine> {
+         self.with(|laid, view| {
+-            let [top, bottom] = laid.caret_box(offset, line.unwrap_or_else(|| laid.row_of(offset)));
++            let [top, bottom] = laid.caret_box(offset, laid.row_of(offset));
+             Some(CaretLine::new(Self::doc(laid, view, top), Self::doc(laid, view, bottom)))
+         })
+     }
+@@ -296,17 +297,20 @@ impl TextEditorHost for FieldHost<'_> {
+         self.with(|laid, _| laid.rows.get(line.min(laid.last_row())).map_or(0..0, |row| row.chars.clone()))
+     }
+ 
+-    fn line_step(&mut self, offset: usize, lines: i32) -> usize {
++    fn line_step(&mut self, offset: usize, _affinity: CaretAffinity, lines: i32) -> (usize, CaretAffinity) {
+         self.with(|laid, _| {
+             let row = laid.row_of(offset);
+             let target = (row as i64 + i64::from(lines)).clamp(0, laid.last_row() as i64) as usize;
+-            let Some(line) = laid.rows.get(target) else { return offset };
+-            laid.hit_box(pos2(laid.x_of(offset, row), laid.origin.y + line.top + laid.row_height / 2.0)).0
++            let Some(line) = laid.rows.get(target) else { return (offset, CaretAffinity::Downstream) };
++            (laid.hit_box(pos2(laid.x_of(offset, row), laid.origin.y + line.top + laid.row_height / 2.0)).0, CaretAffinity::Downstream)
+         })
+     }
+ 
+-    fn line_edge(&mut self, offset: usize, end: bool) -> usize {
+-        self.with(|laid, _| laid.rows.get(laid.row_of(offset)).map_or(offset, |row| if end { row.chars.end } else { row.chars.start }))
++    fn line_edge(&mut self, offset: usize, _affinity: CaretAffinity, end: bool) -> (usize, CaretAffinity) {
++        self.with(|laid, _| {
++            let offset = laid.rows.get(laid.row_of(offset)).map_or(offset, |row| if end { row.chars.end } else { row.chars.start });
++            (offset, CaretAffinity::Downstream)
++        })
+     }
+ }
+ 
+diff --git a/crates/ui-egui/src/tools/prepare/properties.rs b/crates/ui-egui/src/tools/prepare/properties.rs
+index 7609abbdf..2f11af314 100644
+--- a/crates/ui-egui/src/tools/prepare/properties.rs
++++ b/crates/ui-egui/src/tools/prepare/properties.rs
+@@ -143,7 +143,7 @@ pub(super) fn body(ui: &mut egui::Ui, d: &mut FieldDraft, shared: Shared<'_>) ->
+         .shown(d.tab)
+         .show_items(ui, &source, &mut |key, _| Tab::new(tabs.iter().find(|(tab, _)| tab == key).map_or("", |(_, label)| tl!(label))));
+     for event in strip.response.events {
+-        if let CollectionEvent::Selection(SelectionChange::Set(picked)) = event
++        if let CollectionEvent::Selection { change: SelectionChange::Set(picked), .. } = event
+             && let Some(tab) = picked.last()
+         {
+             d.tab = *tab;
+diff --git a/crates/ui-egui/src/tools/prepare/tool.rs b/crates/ui-egui/src/tools/prepare/tool.rs
+index f1cc9b0eb..0ccb765ec 100644
+--- a/crates/ui-egui/src/tools/prepare/tool.rs
++++ b/crates/ui-egui/src/tools/prepare/tool.rs
+@@ -358,7 +358,6 @@ pub(crate) fn selection_box(
+         .rules(rules)
+         .reference_point(false)
+         .inside_moves(false)
+-        .round_handles(true)
+         .show_at(ui, body);
+     let mut edit = None;
+     for event in &shown.edit.events {
+diff --git a/crates/ui-egui/src/tools/sign_ui/cert_viewer.rs b/crates/ui-egui/src/tools/sign_ui/cert_viewer.rs
+index dce6d1dcd..5a3e898e6 100644
+--- a/crates/ui-egui/src/tools/sign_ui/cert_viewer.rs
++++ b/crates/ui-egui/src/tools/sign_ui/cert_viewer.rs
+@@ -126,7 +126,7 @@ fn body(ui: &mut egui::Ui, v: &mut CertViewer, trusted: &[Certificate], trust: &
+                 if *key > 0 { row.group(true) } else { row }
+             });
+         for event in &out.events {
+-            if let CollectionEvent::Selection(SelectionChange::Set(keys)) = event
++            if let CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } = event
+                 && let Some(key) = keys.last()
+             {
+                 v.selected = *key;
+@@ -139,7 +139,7 @@ fn body(ui: &mut egui::Ui, v: &mut CertViewer, trusted: &[Certificate], trust: &
+                 .shown(v.tab)
+                 .show_items(ui, &Tabs, &mut |tab, _| Tab::new(tab_label(*tab)));
+             for event in out.response.events {
+-                if let CollectionEvent::Selection(SelectionChange::Set(keys)) = event
++                if let CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } = event
+                     && let Some(tab) = keys.into_iter().last()
+                 {
+                     v.tab = tab;
+diff --git a/crates/ui-egui/src/tools/sign_ui/dialog.rs b/crates/ui-egui/src/tools/sign_ui/dialog.rs
+index d0caa2884..9b49387a7 100644
+--- a/crates/ui-egui/src/tools/sign_ui/dialog.rs
++++ b/crates/ui-egui/src/tools/sign_ui/dialog.rs
+@@ -273,15 +273,15 @@ fn choose(ui: &mut egui::Ui, d: &mut SignDraft, ids: &[DigitalIdEntry], asked: &
+             });
+         for event in out.events {
+             match event {
+-                CollectionEvent::Selection(SelectionChange::Set(keys)) => {
++                CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } => {
+                     d.selected = keys.last().copied().filter(|&i| ids.get(i).is_some_and(|e| e.unusable.is_none()));
+                     d.confirm_remove = None;
+                 }
+-                CollectionEvent::Selection(SelectionChange::Toggle(key)) => {
++                CollectionEvent::Selection { change: SelectionChange::Toggle(key), .. } => {
+                     d.selected = (d.selected != Some(key)).then_some(key);
+                     d.confirm_remove = None;
+                 }
+-                CollectionEvent::Selection(SelectionChange::Clear) => d.selected = None,
++                CollectionEvent::Selection { change: SelectionChange::Clear, .. } => d.selected = None,
+                 CollectionEvent::Activate(key) if ids.get(key).is_some_and(|e| e.unusable.is_none()) => {
+                     d.selected = Some(key);
+                     d.step = SignStep::SignAs;
+diff --git a/crates/ui-egui/src/tools/stamps_ui.rs b/crates/ui-egui/src/tools/stamps_ui.rs
+index 1991bcd49..091148dc7 100644
+--- a/crates/ui-egui/src/tools/stamps_ui.rs
++++ b/crates/ui-egui/src/tools/stamps_ui.rs
+@@ -306,12 +306,12 @@ pub(crate) fn palette_section(app: &mut PdfCraftApp, ui: &mut egui::Ui) {
+         );
+         for event in out.events {
+             match event {
+-                CollectionEvent::Selection(SelectionChange::Set(keys)) => {
++                CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } => {
+                     if let Some(PaletteKey::Stamp(i)) = keys.last() {
+                         choose = Some(*i);
+                     }
+                 }
+-                CollectionEvent::Selection(SelectionChange::Toggle(PaletteKey::Stamp(i))) => choose = Some(i),
++                CollectionEvent::Selection { change: SelectionChange::Toggle(PaletteKey::Stamp(i)), .. } => choose = Some(i),
+                 _ => {}
+             }
+         }
+diff --git a/crates/ui-egui/src/tools/tags_ui.rs b/crates/ui-egui/src/tools/tags_ui.rs
+index 4d0d5e1cc..3b855eea2 100644
+--- a/crates/ui-egui/src/tools/tags_ui.rs
++++ b/crates/ui-egui/src/tools/tags_ui.rs
+@@ -252,7 +252,7 @@ pub(crate) fn panel(
+                     state.collapsed.insert(change.key);
+                 }
+             }
+-            CollectionEvent::Selection(SelectionChange::Set(keys)) => {
++            CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } => {
+                 if let Some(tag) = keys.last().and_then(|key| tags.iter().find(|tag| tag.object == *key)) {
+                     state.selected = Some(tag.object);
+                     state.draft = Draft::from_tag(tag);
+@@ -307,7 +307,7 @@ pub(crate) fn panel(
+         .selection(Bind::bound(&mut chosen))
+         .show_items(ui, &Positions(content.len()), &mut |key, _| ListRow::new(content.get(*key).map(content_label).unwrap_or_default()));
+     for event in &marked.events {
+-        if let CollectionEvent::Selection(SelectionChange::Set(keys)) = event
++        if let CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } = event
+             && let Some(item) = keys.last().and_then(|key| content.get(*key))
+         {
+             page = item.page.or(page);
+diff --git a/crates/ui-egui/src/workflows/a11y_ui.rs b/crates/ui-egui/src/workflows/a11y_ui.rs
+index 9b2965a31..37a9ca827 100644
+--- a/crates/ui-egui/src/workflows/a11y_ui.rs
++++ b/crates/ui-egui/src/workflows/a11y_ui.rs
+@@ -442,7 +442,7 @@ pub(crate) fn panel(ui: &mut Ui, state: &mut A11yState, doc: DocId) -> Option<Pa
+                 }
+                 _ => {}
+             },
+-            CollectionEvent::Selection(SelectionChange::Set(keys)) => {
++            CollectionEvent::Selection { change: SelectionChange::Set(keys), .. } => {
+                 if let Some(LineKind::Finding { rule, index }) = keys.last().and_then(|k| lines.0.iter().find(|l| l.key == *k)).map(|l| &l.kind) {
+                     action = finding_action(report, *rule, *index).or(action);
+                 }
+diff --git a/crates/ui-egui/src/workflows/combine_grid.rs b/crates/ui-egui/src/workflows/combine_grid.rs
+index 5f08ddd4c..9223dd6e1 100644
+--- a/crates/ui-egui/src/workflows/combine_grid.rs
++++ b/crates/ui-egui/src/workflows/combine_grid.rs
+@@ -258,7 +258,7 @@ pub(crate) fn grid(app: &mut PdfCraftApp, ui: &mut egui::Ui, checks: &[Result<us
+     let mut selection_changed = false;
+     for event in shown.response.events {
+         match event {
+-            CollectionEvent::Selection(_) => selection_changed = true,
++            CollectionEvent::Selection { change: _, .. } => selection_changed = true,
+             CollectionEvent::Reorder(EditEvent::Commit { after: mv, .. } | EditEvent::Set { after: mv, .. }) => {
+                 let revision = app.combine_tab.revision;
+                 let ids: Vec<u64> = app.combine_draft.iter().map(|f| f.id).collect();
+diff --git a/crates/ui-egui/src/workflows/combine_ui/table.rs b/crates/ui-egui/src/workflows/combine_ui/table.rs
+index 9a6b294d7..77ff0bc54 100644
+--- a/crates/ui-egui/src/workflows/combine_ui/table.rs
++++ b/crates/ui-egui/src/workflows/combine_ui/table.rs
+@@ -263,7 +263,7 @@ pub(super) fn table(app: &mut PdfCraftApp, ui: &mut egui::Ui) -> Option<RowActio
+     }
+     for event in out.events {
+         match event {
+-            CollectionEvent::Selection(_) => app.combine_keep_one_kind(),
++            CollectionEvent::Selection { change: _, .. } => app.combine_keep_one_kind(),
+             CollectionEvent::Column(ColumnEvent::Sort { key, .. }) => {
+                 if let Some(key) = sort_key_of(&key) {
+                     action = Some(RowAction::Sort(key));
+diff --git a/crates/ui-egui/src/workflows/create_ui.rs b/crates/ui-egui/src/workflows/create_ui.rs
+index 84a685fb0..e4f30c404 100644
+--- a/crates/ui-egui/src/workflows/create_ui.rs
++++ b/crates/ui-egui/src/workflows/create_ui.rs
+@@ -178,6 +178,8 @@ impl PdfCraftApp {
+             .filter(tl!("Images"), &["png", "jpg", "jpeg", "tif", "tiff", "gif", "bmp", "jp2", "j2k", "jpx"]);
+         self.pick_file(request, None, move |app, ctx, picked| {
+             let images = match picked {
++                // unified-deps: a save-style answer never comes to an open pick.
++                Picked::Saved { .. } => Vec::new(),
+                 // The browser hands over the bytes with the names.
+                 Picked::Contents(files) => files,
+                 Picked::Paths(paths) => {
+diff --git a/crates/ui-egui/src/workflows/ocr_verify/panes.rs b/crates/ui-egui/src/workflows/ocr_verify/panes.rs
+index 9834364f5..8e0c63bef 100644
+--- a/crates/ui-egui/src/workflows/ocr_verify/panes.rs
++++ b/crates/ui-egui/src/workflows/ocr_verify/panes.rs
+@@ -15,6 +15,17 @@ use craft::ui::patterns::panels::Inspector;
+ use craft::ui::primitives::textures::TextureState;
+ use craft::ui::runtime::focus::FocusRequest;
+ use craft::ui::text::{RunWord, TextField, WordRun, WordState};
++
++/// unified-deps: `WordRun`'s key must be `Display`; a newtype over the workflow's
++/// (page, word) pair, translated at the widget boundary.
++#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
++pub(crate) struct OcrWordKey(pub usize, pub usize);
++
++impl std::fmt::Display for OcrWordKey {
++    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
++        write!(f, "{}:{}", self.0, self.1)
++    }
++}
+ use egui::Rect;
+ use pdfcraft_engine::ocr::{OcrPage, is_suspect};
+ 
+@@ -74,7 +85,7 @@ pub(super) fn pages(app: &PdfCraftApp, ui: &mut egui::Ui, n: &mut Intents) {
+             if suspects > 0 { row.detail(crate::i18n::fmt(tl!("{n} word(s) to review"), &[("n", &suspects.to_string())])) } else { row }
+         });
+     for event in out.events {
+-        if let CollectionEvent::Selection(change) = event {
++        if let CollectionEvent::Selection { change: change, .. } = event {
+             match change {
+                 SelectionChange::Set(keys) => n.select_page = keys.last().copied().or(n.select_page),
+                 SelectionChange::Toggle(key) => n.select_page = Some(key),
+@@ -98,15 +109,15 @@ pub(super) fn text(app: &PdfCraftApp, ui: &mut egui::Ui, n: &mut Intents) {
+         Text::new(tl!("OCR complete — no text recognized on this page.")).shade(Shade::Muted).role(TypeRole::Caption).show(ui);
+         return;
+     }
+-    let words: Vec<RunWord<(usize, usize)>> = pg
++    let words: Vec<RunWord<OcrWordKey>> = pg
+         .words
+         .iter()
+         .enumerate()
+         .map(|(wi, w)| {
+-            let key = (pg.page, wi);
+-            let state = if v.is_removed(key) {
++            let key = OcrWordKey(pg.page, wi);
++            let state = if v.is_removed((key.0, key.1)) {
+                 WordState::Struck
+-            } else if v.is_corrected(key) {
++            } else if v.is_corrected((key.0, key.1)) {
+                 WordState::Underlined
+             } else {
+                 WordState::Normal
+@@ -116,8 +127,8 @@ pub(super) fn text(app: &PdfCraftApp, ui: &mut egui::Ui, n: &mut Intents) {
+         .collect();
+     // A long page scrolls inside the pane, as production capped it, so the inspector under it stays in view.
+     Stack::new().scroll(craft::ui::contract::Scroll::vertical()).room_height(TEXT_ROOM).show(ui, |ui, _| {
+-        if let Some(key) = WordRun::new(tl!("Recognized text"), &words, Bind::given(v.selected)).show(ui).picked {
+-            n.select_word = Some(key);
++        if let Some(key) = WordRun::new(tl!("Recognized text"), &words, Bind::given(v.selected.map(|k| OcrWordKey(k.0, k.1)).map(craft::ui::text::WordRange::one))).show(ui).picked {
++            n.select_word = Some((key.0, key.1));
+         }
+     });
+ }
+diff --git a/crates/ui-egui/src/workflows/optimize_ui.rs b/crates/ui-egui/src/workflows/optimize_ui.rs
+index b069d153c..325ed633c 100644
+--- a/crates/ui-egui/src/workflows/optimize_ui.rs
++++ b/crates/ui-egui/src/workflows/optimize_ui.rs
+@@ -426,7 +426,7 @@ fn build_optimizer(fields: &mut DialogFields) -> ParamDialog<'_> {
+     ParamDialog::new(OPTIMIZE_KEY, tl!("PDF Optimizer"), shared)
+         .tabs(tabs)
+         .shared_rows(SharedRows::Above)
+-        .extra_buttons(vec![(AUDIT_ACTION.to_string(), tl!("Audit space usage…").into())])
++        .extra_buttons(vec![(AUDIT_ACTION.to_string(), craft::ui::sections::FooterButton::new(tl!("Audit space usage…"), craft::ui::sections::DialogRole::Other))])
+         .footer_note(tl!("Each image is measured where pages draw it; an image is replaced only if the result is smaller."))
+         .values(Bind::bound(fields))
+ }
+diff --git a/crates/ui-egui/src/workflows/print_ui/sheet.rs b/crates/ui-egui/src/workflows/print_ui/sheet.rs
+index e56740a1f..b38c87106 100644
+--- a/crates/ui-egui/src/workflows/print_ui/sheet.rs
++++ b/crates/ui-egui/src/workflows/print_ui/sheet.rs
+@@ -49,7 +49,7 @@ pub(super) fn build(
+ ) -> (PrintSheet, Option<PanePager>) {
+     let SheetInput { d, sizes: _, labels: _, settings, sheets, too_much_creep, paper_px: _ } = input;
+     let count = sheets.len();
+-    let pager = PanePager { shown: d.sheet + 1, count, shown_label: None, back: d.sheet > 0, next: d.sheet + 1 < count, unit: PagerUnit::Sheet };
++    let pager = PanePager { shown: d.sheet + 1, count, shown_label: None, back: d.sheet > 0, next: d.sheet + 1 < count, unit: PagerUnit::Sheet, keys: None };
+     let paper = vec2(d.paper_size().0 as f32, d.paper_size().1 as f32);
+     let sheet = match (settings, sheets.get(d.sheet)) {
+         (Err(e), _) => PrintSheet::message(paper, lbl(tl!(e.as_str())), Label::default()),

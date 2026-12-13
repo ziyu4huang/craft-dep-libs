@@ -1,0 +1,1783 @@
+# हिन्दी (hi) interface catalog for EffectCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+
+
+
+	    Clear Recently Used	    हाल ही में उपयोग किए गए साफ़ करें
+	    Refresh List	    सूची ताज़ा करें
+	   OK   	   ठीक है   
+	  Delete  	  हटाएँ  
+	 Open Auto-Save 	 स्वतः-सहेजें खोलें 
+	(missing)	(लापता)
+	(no composition)	(कोई कम्पोज़िशन नहीं)
+	({}) Selected Objects	({}) चयनित ऑब्जेक्ट
+	* Animation Presets	* एनिमेशन प्रीसेट
+	1 View	1 दृश्य
+	16 bits per channel	16 बिट प्रति चैनल
+	2 Views	2 दृश्य
+	32 bits per channel (float)	32 बिट प्रति चैनल (फ़्लोट)
+	360 View Orientation	360 दृश्य अभिविन्यास
+	3:2 Pulldown: {}	3:2 पुलडाउन: {}
+	3D Camera Tracker	3D कैमरा ट्रैकर
+	3D Channel	3D चैनल
+	3D Channel Extract	3D चैनल एक्सट्रैक्ट
+	3D Glasses	3D चश्मा
+	3D Layer	3D लेयर
+	3D Layer Instance	3D लेयर इंस्टेंस
+	3D Point Control	3D बिंदु नियंत्रण
+	3D Primitive...	3D प्रिमिटिव...
+	3D Reference Axes	3D संदर्भ अक्ष
+	3D Renderer	3D रेंडरर
+	3D View	3D दृश्य
+	3D...	3D...
+	4 Views	4 दृश्य
+	4-Color Gradient	4-रंग ग्रेडिएंट
+	8 bits per channel	8 बिट प्रति चैनल
+	A built-in preset has this name	एक अंतर्निहित प्रीसेट का यही नाम है
+	A clean-room, open-source compositor for motion graphics and visual effects: native on macOS, Windows and Linux, and in the browser. Part of the ArtCraft family of creative apps.	मोशन ग्राफ़िक्स और विज़ुअल इफ़ेक्ट्स के लिए एक क्लीन-रूम, ओपन-सोर्स कम्पोज़िटर: macOS, Windows और Linux पर नेटिव, और ब्राउज़र में भी। ArtCraft क्रिएटिव ऐप्स परिवार का हिस्सा।
+	A script wants to open a file	एक स्क्रिप्ट फ़ाइल खोलना चाहती है
+	A/V Features	A/V सुविधाएँ
+	About EffectCraft	EffectCraft के बारे में
+	About EffectCraft...	EffectCraft के बारे में...
+	About...	के बारे में...
+	Action	क्रिया
+	Action-safe	क्रिया-सुरक्षित
+	Active Camera	सक्रिय कैमरा
+	Adapt Feature	सुविधा अनुकूलित करें
+	Adapt Feature On Every Frame	हर फ़्रेम पर सुविधा अनुकूलित करें
+	Adaptive Resolution	अनुकूली रिज़ॉल्यूशन
+	Adaptive Resolution Limit	अनुकूली रिज़ॉल्यूशन सीमा
+	Adaptive Sample Limit	अनुकूली नमूना सीमा
+	Adaptive Sample Limit:	अनुकूली नमूना सीमा:
+	Add a shape, fill, stroke or path operation	आकृति, भरण, स्ट्रोक या पथ संक्रिया जोड़ें
+	Add Animator	एनिमेटर जोड़ें
+	Add Comment	टिप्पणी जोड़ें
+	Add Expression	एक्सप्रेशन जोड़ें
+	Add Footage to Comp	कम्प में फ़ुटेज जोड़ें
+	Add Formatting	स्वरूपण जोड़ें
+	Add Grain	ग्रेन जोड़ें
+	Add Group	समूह जोड़ें
+	Add Guide	गाइड जोड़ें
+	Add Guide...	गाइड जोड़ें...
+	Add Keyframe	कीफ़्रेम जोड़ें
+	Add Marker	मार्कर जोड़ें
+	Add Mirror	मिरर जोड़ें
+	Add Output Module	आउटपुट मॉड्यूल जोड़ें
+	Add Percentage Guide	प्रतिशत गाइड जोड़ें
+	Add Percentage Guide...	प्रतिशत गाइड जोड़ें...
+	Add Point	बिंदु जोड़ें
+	Add Property to Essential Graphics	एसेंशियल ग्राफ़िक्स में गुण जोड़ें
+	Add Selected As	चयनित को इस रूप में जोड़ें
+	Add Text Selector	टेक्स्ट चयनकर्ता जोड़ें
+	Add to Composition	कम्पोज़िशन में जोड़ें
+	Add to Favorites	पसंदीदा में जोड़ें
+	Add to favorites	पसंदीदा में जोड़ें
+	Add to Render Queue	रेंडर कतार में जोड़ें
+	Add Vertex Tool	शीर्ष जोड़ें टूल
+	Add:	जोड़ें:
+	Adjust composition duration to the time span of the selected layers	चयनित लेयर की समयावधि के अनुसार कम्पोज़िशन अवधि समायोजित करें
+	Adjust Exposure	एक्सपोज़र समायोजित करें
+	Adjust Exposure (stops)	एक्सपोज़र समायोजित करें (स्टॉप)
+	Adjustment Layer	समायोजन लेयर
+	Adobe After Effects Project...	Adobe After Effects प्रोजेक्ट...
+	Adobe Premiere Pro Project...	Adobe Premiere Pro प्रोजेक्ट...
+	Adobe-style built-in	Adobe-शैली अंतर्निहित
+	Advanced 3D	उन्नत 3D
+	Advanced Lightning	उन्नत बिजली
+	Advanced Spill Suppressor	उन्नत स्पिल दमनकारी
+	Affect all layers that use this solid	इस सॉलिड का उपयोग करने वाली सभी लेयर को प्रभावित करें
+	After Effects project	After Effects प्रोजेक्ट
+	Align Layers to:	लेयर को इसके अनुसार संरेखित करें:
+	Align Video to Data	डेटा से वीडियो संरेखित करें
+	All 3D Cache...	सभी 3D कैश...
+	All Cache...	सभी कैश...
+	All Disk Cache...	सभी डिस्क कैश...
+	All Footage	सभी फ़ुटेज
+	All Independently	सभी स्वतंत्र रूप से
+	All Keyframes	सभी कीफ़्रेम
+	All layers	सभी लेयर
+	All Memory	सभी मेमोरी
+	All Memory & Disk Cache...	सभी मेमोरी और डिस्क कैश...
+	All Panels	सभी पैनल
+	All six face cameras turn together; the scene is not changed.	सभी छह फ़ेस कैमरे एक साथ घूमते हैं; दृश्य नहीं बदलता।
+	All Small Caps	सभी छोटे कैपिटल
+	All the Same	सभी एक समान
+	All Transform Properties	सभी रूपांतरण गुण
+	Allow Scripts to Write Files and Access Network	स्क्रिप्ट को फ़ाइलें लिखने और नेटवर्क एक्सेस की अनुमति दें
+	Alpha	अल्फ़ा
+	Alpha Add	अल्फ़ा जोड़ें
+	Alpha Expansion:	अल्फ़ा विस्तार:
+	Alpha Inverted Matte	अल्फ़ा उलटा मैट
+	Alpha Matte	अल्फ़ा मैट
+	Amount (%)	मात्रा (%)
+	Analyze	विश्लेषण करें
+	Analyze backward	पीछे विश्लेषण करें
+	Analyze forward	आगे विश्लेषण करें
+	Anchor Point	एंकर पॉइंट
+	Anchor Point...	एंकर बिंदु...
+	Anchor:	एंकर:
+	Angle Control	कोण नियंत्रण
+	Animate Text	टेक्स्ट एनिमेट करें
+	Animation	एनिमेशन
+	Animation Presets...	एनिमेशन प्रीसेट...
+	Aperture	अपर्चर
+	Appearance Mode	रूप-रंग मोड
+	Appearance Mode: {}	रूप-रंग मोड: {}
+	Appearance Settings…	रूप-रंग सेटिंग्स…
+	Appearance...	रूप-रंग...
+	Append Bit Depth to File Name	फ़ाइल नाम में बिट गहराई जोड़ें
+	Application Scripting	एप्लिकेशन स्क्रिप्टिंग
+	Apply Animation Preset...	एनिमेशन प्रीसेट लागू करें...
+	Apply Color LUT	रंग LUT लागू करें
+	Apply Dimensions:	आयाम लागू करें:
+	Apply Interpretation	व्याख्या लागू करें
+	Apply Motion To:	मोशन इस पर लागू करें:
+	Apply To New Layer	नई लेयर पर लागू करें
+	Apply To:	इस पर लागू करें:
+	Aqua	एक्वा
+	Arithmetic	अंकगणित
+	ArtCraft Website	ArtCraft वेबसाइट
+	Ask User	उपयोगकर्ता से पूछें
+	Assign	असाइन करें
+	Assign Profile	प्रोफ़ाइल असाइन करें
+	Assign Shortcut to 3D View	3D दृश्य को शॉर्टकट असाइन करें
+	Assign Shortcut to Workspace	कार्यक्षेत्र को शॉर्टकट असाइन करें
+	Assume this frame rate	यह फ़्रेम दर मानें
+	Attach Point	संलग्न बिंदु
+	Audio	ऑडियो
+	Audio Hardware	ऑडियो हार्डवेयर
+	Audio Output Mapping	ऑडियो आउटपुट मैपिंग
+	Audio Spectrum	ऑडियो स्पेक्ट्रम
+	Audio Waveform	ऑडियो वेवफ़ॉर्म
+	Audio...	ऑडियो...
+	Auto	स्वतः
+	Auto Bezier	स्वतः बेज़ियर
+	Auto Color	स्वतः रंग
+	Auto Contrast	स्वतः कंट्रास्ट
+	Auto Levels	स्वतः स्तर
+	Auto-complete	स्वतः-पूर्ण
+	Auto-Orient...	स्वतः-दिशा...
+	Auto-Orientation	स्वतः-अभिविन्यास
+	Auto-Save	स्वतः-सहेजें
+	Auto-Save Location	स्वतः-सहेजने का स्थान
+	Auto-saves	स्वतः-सहेजे गए
+	Auto-Select Graph Type (speed graph for spatial properties, else value graph)	स्वतः-ग्राफ़ प्रकार चुनें (स्थानिक गुणों के लिए गति ग्राफ़, अन्यथा मान ग्राफ़)
+	Auto-trace	स्वतः-ट्रेस
+	Auto-trace...	स्वतः-ट्रेस...
+	Auto-zoom graph height	ग्राफ़ ऊँचाई स्वतः-ज़ूम करें
+	Automatic	स्वचालित
+	Automatically Reload Footage	फ़ुटेज स्वतः पुनः लोड करें
+	Automatically Save Projects	प्रोजेक्ट स्वतः सहेजें
+	Back	पीछे
+	Back: Color	पीछे: रंग
+	Background Color	पृष्ठभूमि रंग
+	Background Color:	पृष्ठभूमि रंग:
+	Backwards	पीछे की ओर
+	Ball Grid	बॉल ग्रिड
+	Basic	मूल
+	Basic 3D	मूल 3D
+	Basic Text	मूल टेक्स्ट
+	Bass & Treble	बास और ट्रेबल
+	Beam	बीम
+	Best	सर्वश्रेष्ठ
+	Bevel	बेवेल
+	Bevel Alpha	बेवेल अल्फ़ा
+	Bevel and Emboss	बेवेल और एम्बॉस
+	Bevel Edges	बेवेल किनारे
+	Bevel: Color	बेवेल: रंग
+	Bezier Warp	बेज़ियर वार्प
+	Bicubic	बाइक्यूबिक
+	Bilateral Blur	द्विपक्षीय ब्लर
+	Bilinear	बाइलीनियर
+	Bitrate (kbps)	बिटरेट (kbps)
+	Black & White	ब्लैक एंड व्हाइट
+	Blend	ब्लेंड
+	Blend colors using 1.0 gamma	1.0 गामा का उपयोग करके रंग मिलाएँ
+	Blend Mode	ब्लेंड मोड
+	Blend Mode:	ब्लेंड मोड:
+	Blending Mode	ब्लेंडिंग मोड
+	Block Dissolve	ब्लॉक डिज़ॉल्व
+	Block Reveal	ब्लॉक प्रकट करें
+	Blur	ब्लर
+	Blur & Sharpen	ब्लर और शार्पन
+	Blur (pixels before auto-trace)	ब्लर (स्वतः-ट्रेस से पहले पिक्सेल)
+	Blur In	ब्लर इन
+	Blur Level	ब्लर स्तर
+	Bounce In Words	शब्द बाउंस इन
+	Boundary	सीमा
+	Bracket Matching	कोष्ठक मिलान
+	Brightness	ब्राइटनेस
+	Brightness & Contrast	चमक और कंट्रास्ट
+	Bring Layer Forward	लेयर आगे लाएँ
+	Bring Layer to Front	लेयर सबसे आगे लाएँ
+	Broadcast Colors	प्रसारण रंग
+	Brown	भूरा
+	Browse Presets...	प्रीसेट ब्राउज़ करें...
+	Browser Storage	ब्राउज़र संग्रहण
+	Brush Dynamics	ब्रश गतिकी
+	Brush Strokes	ब्रश स्ट्रोक
+	Brush Tool	ब्रश टूल
+	Bubbles	बुलबुले
+	Building waveform…	वेवफ़ॉर्म बन रहा है…
+	built-in	अंतर्निहित
+	Bulge	उभार
+	Cache Before Playback	प्लेबैक से पहले कैश करें
+	Cache Frames When Idle	निष्क्रिय होने पर फ़्रेम कैश करें
+	Caching frames	फ़्रेम कैश हो रहे हैं
+	Calculations	गणनाएँ
+	Camera	कैमरा
+	Camera Lens Blur	कैमरा लेंस ब्लर
+	Camera Settings...	कैमरा सेटिंग्स...
+	Camera-Shake Deblur	कैमरा-हिलाव डीब्लर
+	Camera...	कैमरा...
+	Camera…	कैमरा…
+	Cancel Capture	कैप्चर रद्द करें
+	Cannot import dropped files: {}	छोड़ी गई फ़ाइलें आयात नहीं की जा सकीं: {}
+	Cannot open dropped project {}: {}	छोड़ा गया प्रोजेक्ट {} नहीं खोला जा सका: {}
+	Capture speed at:	कैप्चर गति:
+	Card Dance	कार्ड डांस
+	Card Wipe	कार्ड वाइप
+	Cartoon	कार्टून
+	Cascade (farther pins trail longer)	कैस्केड (दूर के पिन अधिक देर तक चलते हैं)
+	Casts Shadows	छाया डालता है
+	Caustics	कॉस्टिक्स
+	Cell Pattern	कोशिका पैटर्न
+	Center Anchor Point in Layer Content	लेयर सामग्री में एंकर बिंदु केंद्रित करें
+	Center In View	दृश्य में केंद्रित करें
+	Change Color	रंग बदलें
+	Change Renderer…	रेंडरर बदलें…
+	Change the frame rate, alpha and start frame later with File ▸ Interpret Footage.	बाद में फ़ाइल ▸ फ़ुटेज की व्याख्या करें से फ़्रेम दर, अल्फ़ा और प्रारंभ फ़्रेम बदलें।
+	Change to Color	रंग में बदलें
+	Changing a shortcut creates a custom preset; the default stays as it is.	शॉर्टकट बदलने से एक कस्टम प्रीसेट बनता है; डिफ़ॉल्ट वैसा ही रहता है।
+	Channel	चैनल
+	channel	चैनल
+	Channel Blur	चैनल ब्लर
+	Channel Combiner	चैनल संयोजक
+	Channel Mixer	चैनल मिक्सर
+	Channel Offset	चैनल ऑफ़सेट
+	Channel Threshold	चैनल सीमा
+	Channel:	चैनल:
+	Chapter:	अध्याय:
+	Character	वर्ण
+	Character Offset	अक्षर ऑफ़सेट
+	Character Value	अक्षर मान
+	Checkbox Control	चेकबॉक्स नियंत्रण
+	Checkerboard	चेकरबोर्ड
+	Choose grid and guide options	ग्रिड और गाइड विकल्प चुनें
+	Choose...	चुनें...
+	Cineon Converter	Cineon कनवर्टर
+	Classic 3D	क्लासिक 3D
+	Classic Color Burn	क्लासिक रंग बर्न
+	Classic Color Dodge	क्लासिक रंग डॉज
+	Classic Difference	क्लासिक अंतर
+	Clear list	सूची साफ़ करें
+	Clear Recent Footage	हाल के फ़ुटेज साफ़ करें
+	Clear Recent Presets	हाल के प्रीसेट साफ़ करें
+	Clear Recent Projects	हाल के प्रोजेक्ट साफ़ करें
+	Click a key to see its commands.	इसके कमांड देखने के लिए किसी कुंजी पर क्लिक करें।
+	Click above the bar to add an opacity stop, below it to add a color stop.	अपारदर्शिता स्टॉप जोड़ने के लिए बार के ऊपर, रंग स्टॉप जोड़ने के लिए नीचे क्लिक करें।
+	Click adds a point (½ height = no change)	क्लिक बिंदु जोड़ता है (½ ऊँचाई = कोई बदलाव नहीं)
+	Click adds a point; drag one off to remove	क्लिक बिंदु जोड़ता है; हटाने के लिए बाहर खींचें
+	Click in the Composition panel to sample text {}	टेक्स्ट {} का नमूना लेने के लिए कम्पोज़िशन पैनल में क्लिक करें
+	Click the ring to add a colour; Alt-click a stop (or drag it off) to remove it	रंग जोड़ने के लिए रिंग पर क्लिक करें; हटाने के लिए स्टॉप पर Alt-क्लिक करें (या बाहर खींचें)
+	Click to make this viewer active	इस दर्शक को सक्रिय करने के लिए क्लिक करें
+	Click to reveal the expression in the timeline	टाइमलाइन में एक्सप्रेशन दिखाने के लिए क्लिक करें
+	Click to sample color	रंग का नमूना लेने के लिए क्लिक करें
+	Click to sample text {}	टेक्स्ट {} का नमूना लेने के लिए क्लिक करें
+	Click to show the active composition here	यहाँ सक्रिय कम्पोज़िशन दिखाने के लिए क्लिक करें
+	Click, then click in the Composition panel	क्लिक करें, फिर कम्पोज़िशन पैनल में क्लिक करें
+	Clip	क्लिप करें
+	Clone Options	क्लोन विकल्प
+	Clone Source Overlay:	क्लोन स्रोत ओवरले:
+	Clone Stamp Tool	क्लोन स्टैम्प टूल
+	Close font search	फ़ॉन्ट खोज बंद करें
+	Close Panel	पैनल बंद करें
+	Close Project	प्रोजेक्ट बंद करें
+	Close tutorial	ट्यूटोरियल बंद करें
+	Closed	बंद
+	CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl, केवल V1)
+	Collect Files...	फ़ाइलें एकत्र करें...
+	Color (#rrggbb)	रंग (#rrggbb)
+	Color Balance	रंग संतुलन
+	Color Balance (HLS)	रंग संतुलन (HLS)
+	Color Burn	रंग बर्न
+	Color Control	रंग नियंत्रण
+	Color Correction	रंग सुधार
+	Color Depth: {}	रंग गहराई: {}
+	Color Difference Key	रंग अंतर कुंजी
+	Color Dodge	रंग डॉज
+	Color Emboss	रंग उभार
+	Color engine	रंग इंजन
+	Color Grading	कलर ग्रेडिंग
+	Color Key	रंग कुंजी
+	Color Link	रंग लिंक
+	Color Neutralizer	रंग न्यूट्रलाइज़र
+	Color Overlay	रंग ओवरले
+	Color Profile Converter	रंग प्रोफ़ाइल कनवर्टर
+	Color Range	रंग श्रेणी
+	Color Stabilizer	रंग स्टेबलाइज़र
+	Colorama	Colorama
+	Colorize	रंगीन करें
+	Colour map	रंग मानचित्र
+	Comment of {}: {}	{} की टिप्पणी: {}
+	Comment:	टिप्पणी:
+	Community	समुदाय
+	Compand	कॉम्पैंड
+	Composition	कम्पोज़िशन
+	Composition - Retain Layer Sizes	कम्पोज़िशन - लेयर आकार बनाए रखें
+	Composition Flowchart	कम्पोज़िशन फ़्लोचार्ट
+	Composition marker bin: drag a marker to the time ruler	कम्पोज़िशन मार्कर बिन: मार्कर को टाइम रूलर पर खींचें
+	Composition Mini-Flowchart	कम्पोज़िशन मिनी-फ़्लोचार्ट
+	Composition Name:	कम्पोज़िशन नाम:
+	Composition Settings	कम्पोज़िशन सेटिंग्स
+	Composition Settings ▸ 3D Renderer	कम्पोज़िशन सेटिंग्स ▸ 3D रेंडरर
+	Composition Settings...	कम्पोज़िशन सेटिंग्स...
+	Composition Settings…	कम्पोज़िशन सेटिंग्स…
+	Composition...	कम्पोज़िशन...
+	Compositions that use this item	इस आइटम का उपयोग करने वाले कम्पोज़िशन
+	Compound Arithmetic	यौगिक अंकगणित
+	Compound Blur	यौगिक ब्लर
+	Compressor	कंप्रेसर
+	Cone	शंकु
+	Cone Angle	शंकु कोण
+	Cone Feather	शंकु फ़ेदर
+	Conformed Audio Folder	अनुरूपित ऑडियो फ़ोल्डर
+	Consolidate All Footage	सभी फ़ुटेज समेकित करें
+	Constrain Proportions	अनुपात सीमित रखें
+	Content-Aware Fill	सामग्री-जागरूक भरण
+	Content-Aware Fill Layer...	सामग्री-जागरूक भरण लेयर...
+	Contextual Alternates	संदर्भ विकल्प
+	Continue Tracking	ट्रैकिंग जारी रखें
+	Continuous (Lock Outgoing to Incoming)	निरंतर (निर्गमन को आगमन से लॉक करें)
+	Continuous Bezier	निरंतर बेज़ियर
+	Control Light with Camera	कैमरे से प्रकाश नियंत्रित करें
+	Convert Audio to Keyframes	ऑडियो को कीफ़्रेम में बदलें
+	Convert Expression to Keyframes	एक्सप्रेशन को कीफ़्रेम में बदलें
+	Convert Guides to Percentage	गाइड को प्रतिशत में बदलें
+	Convert Guides to Pixels	गाइड को पिक्सेल में बदलें
+	Convert selected keyframes to Auto Bezier	चयनित कीफ़्रेम को स्वतः बेज़ियर में बदलें
+	Convert selected keyframes to Hold	चयनित कीफ़्रेम को होल्ड में बदलें
+	Convert selected keyframes to Linear	चयनित कीफ़्रेम को रैखिक में बदलें
+	Convert To Bezier Path	बेज़ियर पथ में बदलें
+	Convert to Editable Styles	संपादन योग्य शैलियों में बदलें
+	Convert to Editable Text	संपादन योग्य टेक्स्ट में बदलें
+	Convert Vertex Tool	शीर्ष बदलें टूल
+	Convolution Kernel	कन्वोल्यूशन कर्नेल
+	Copy Expression Only	केवल एक्सप्रेशन कॉपी करें
+	Copy Frame to Clipboard	फ़्रेम क्लिपबोर्ड पर कॉपी करें
+	Copy Presets Folder Path	प्रीसेट फ़ोल्डर पथ कॉपी करें
+	Copy Source Path	स्रोत पथ कॉपी करें
+	Copy with Property Links	गुण लिंक के साथ कॉपी करें
+	Copy with Relative Property Links	सापेक्ष गुण लिंक के साथ कॉपी करें
+	Copying {}	{} की प्रतिलिपि बनाई जा रही है
+	Corner Pin	कोना पिन
+	Corner Roundness (%)	कोने की गोलाई (%)
+	Create 3D Layer Instance	3D लेयर इंस्टेंस बनाएँ
+	Create a new Composition	नया कम्पोज़िशन बनाएँ
+	Create a new Folder	नया फ़ोल्डर बनाएँ
+	Create a new project, or open the demo project to look around.	नया प्रोजेक्ट बनाएँ, या देखने के लिए डेमो प्रोजेक्ट खोलें।
+	Create Camera	कैमरा बनाएँ
+	Create Camera from 3D View	3D दृश्य से कैमरा बनाएँ
+	Create Cameras from 3D Model	3D मॉडल से कैमरे बनाएँ
+	Create Environment Light Background Layer	पर्यावरण प्रकाश पृष्ठभूमि लेयर बनाएँ
+	Create Intro	इंट्रो बनाएँ
+	Create Keyframes from Data	डेटा से कीफ़्रेम बनाएँ
+	Create Layers at Composition Start Time	कम्पोज़िशन प्रारंभ समय पर लेयर बनाएँ
+	Create Lights from 3D Model	3D मॉडल से लाइट बनाएँ
+	Create Markers	मार्कर बनाएँ
+	Create Masks from Text	टेक्स्ट से मास्क बनाएँ
+	Create Null and Camera	नल और कैमरा बनाएँ
+	Create Nulls From Paths	पथ से नल बनाएँ
+	Create Orbit Null	ऑर्बिट नल बनाएँ
+	Create Outro	आउट्रो बनाएँ
+	Create Protected Region from Work Area	कार्य क्षेत्र से सुरक्षित क्षेत्र बनाएँ
+	Create Proxy	प्रॉक्सी बनाएँ
+	Create Shadow Catcher, Camera and Light	शैडो कैचर, कैमरा और लाइट बनाएँ
+	Create Shapes from Text	टेक्स्ट से आकृतियाँ बनाएँ
+	Create Shapes from Vector Layer	वेक्टर लेयर से आकृतियाँ बनाएँ
+	Create Solid and Camera	सॉलिड और कैमरा बनाएँ
+	Create Split Layers Above Original Layer	मूल लेयर के ऊपर विभाजित लेयर बनाएँ
+	Create Stereo 3D Rig	स्टीरियो 3D रिग बनाएँ
+	Create Text and Camera	टेक्स्ट और कैमरा बनाएँ
+	Create VR Environment...	VR पर्यावरण बनाएँ...
+	Crop Comp to Region of Interest	कम्प को रुचि क्षेत्र तक काटें
+	Crop Comp to Selected Layer(s) Bounds	कम्प को चयनित लेयर की सीमा तक काटें
+	Cross Blur	क्रॉस ब्लर
+	Cross Dissolve Front and Back Layers	आगे और पीछे की लेयर को क्रॉस डिज़ॉल्व करें
+	Cryptomatte	Cryptomatte
+	Cube	घन
+	Cue Point	क्यू बिंदु
+	Curl Noise	कर्ल शोर
+	Current Frame	वर्तमान फ़्रेम
+	Current Render	वर्तमान रेंडर
+	Current Settings	वर्तमान सेटिंग्स
+	Current time	वर्तमान समय
+	Current Track:	वर्तमान ट्रैक:
+	Curves	वक्र
+	Custom Location	कस्टम स्थान
+	Custom Resolution	कस्टम रिज़ॉल्यूशन
+	Custom View 1	कस्टम दृश्य 1
+	Custom View 2	कस्टम दृश्य 2
+	Custom View 3	कस्टम दृश्य 3
+	Custom...	कस्टम...
+	Cyan	सियान
+	Cycle Mask Colors	मास्क रंग चक्रित करें
+	Cylinder	बेलन
+	Cylinder Wrap	बेलन रैप
+	Dancing Dissolve	डांसिंग डिज़ॉल्व
+	Dark Gray	गहरा स्लेटी
+	Dark Green	गहरा हरा
+	Dark Theme	गहरी थीम
+	Darken	गहरा करें
+	Darker	अधिक गहरा
+	Darker Color	गहरा रंग
+	Dashed Lines	डैश रेखाएँ
+	Data	डेटा
+	Database and Cache Folder	डेटाबेस और कैश फ़ोल्डर
+	Default 3D Renderer	डिफ़ॉल्ट 3D रेंडरर
+	Default Drag Import As	डिफ़ॉल्ट ड्रैग आयात रूप
+	Default Figure Style	डिफ़ॉल्ट अंक शैली
+	Default Output Folder	डिफ़ॉल्ट आउटपुट फ़ोल्डर
+	Default Output:	डिफ़ॉल्ट आउटपुट:
+	Default Spatial Interpolation to Linear	डिफ़ॉल्ट स्थानिक प्रक्षेप को रैखिक पर सेट करें
+	Default: {}	डिफ़ॉल्ट: {}
+	Defaults	डिफ़ॉल्ट
+	Delay	विलंब
+	Delay (s)	विलंब (से.)
+	Delete All Markers	सभी मार्कर हटाएँ
+	Delete Preset	प्रीसेट हटाएँ
+	Delete Selected Points	चयनित बिंदु हटाएँ
+	Delete selected project items	चयनित प्रोजेक्ट आइटम हटाएँ
+	Delete this template	यह टेम्पलेट हटाएँ
+	Delete Vertex Tool	शीर्ष हटाएँ टूल
+	Dependencies	निर्भरताएँ
+	Depth	गहराई
+	Depth Matte	गहराई मैट
+	Depth of Field	फ़ील्ड की गहराई
+	Deselect All	सभी का चयन हटाएँ
+	Detail-preserving Upscale	विवरण-संरक्षी अपस्केल
+	Diameter:	व्यास:
+	Difference	अंतर
+	Difference Matte	अंतर मैट
+	Directional Blur	दिशात्मक ब्लर
+	Directional Smear	दिशात्मक स्मीयर
+	Disable Expressions	एक्सप्रेशन अक्षम करें
+	Disable Per-character 3D	प्रति-अक्षर 3D अक्षम करें
+	Disable Video Output When in Background	पृष्ठभूमि में होने पर वीडियो आउटपुट अक्षम करें
+	Discord	Discord
+	Discretionary Ligatures	ऐच्छिक संयुक्ताक्षर
+	Disk	डिस्क
+	Disk Cache	डिस्क कैश
+	Disk Cache Folder	डिस्क कैश फ़ोल्डर
+	Disk...	डिस्क...
+	Displacement Map	विस्थापन मानचित्र
+	Display Color Space	प्रदर्शन रंग स्थान
+	Display P3	Display P3
+	Dissolve	डिज़ॉल्व
+	Dissolve Front Layer	आगे की लेयर डिज़ॉल्व करें
+	Distortion	विकृति
+	Distribute Layers:	लेयर वितरित करें:
+	Divide	विभाजित करें
+	Dolly to Camera POI Tool	कैमरा POI पर डॉली टूल
+	Dolly to Cursor Tool	कर्सर पर डॉली टूल
+	Dolly Towards Cursor Tool	कर्सर की ओर डॉली टूल
+	Don't Recover	पुनर्प्राप्त न करें
+	Dots	बिंदु
+	Double-click a layer to open it in the Layer panel	लेयर पैनल में खोलने के लिए लेयर पर डबल-क्लिक करें
+	Double-click footage in the Project panel to open it here	यहाँ खोलने के लिए प्रोजेक्ट पैनल में फ़ुटेज पर डबल-क्लिक करें
+	Double-click to edit the comment	टिप्पणी संपादित करने के लिए डबल-क्लिक करें
+	Drag properties here from the timeline,\nor use Animation > Add Property to Essential Graphics.	टाइमलाइन से गुण यहाँ खींचें,\nया एनिमेशन > एसेंशियल ग्राफ़िक्स में गुण जोड़ें का उपयोग करें।
+	Drag to change	बदलने के लिए खींचें
+	Drag to create a guide	गाइड बनाने के लिए खींचें
+	Drag to slip the source	स्रोत खिसकाने के लिए खींचें
+	Drop file to import	आयात करने के लिए फ़ाइल छोड़ें
+	Drop Frame	ड्रॉप फ़्रेम
+	Drop In Lines	पंक्तियाँ ड्रॉप इन
+	Drop Shadow	ड्रॉप शैडो
+	Drop {} files to import	आयात करने के लिए {} फ़ाइलें छोड़ें
+	Dropdown Menu Control	ड्रॉपडाउन मेनू नियंत्रण
+	Dual Lens Warp	दोहरा लेंस वार्प
+	Dual Split Warp	दोहरा विभाजन वार्प
+	Duplicate and Assign Material	डुप्लिकेट करें और सामग्री असाइन करें
+	Duration	अवधि
+	Duration (s)	अवधि (से.)
+	Duration (Seconds)	अवधि (सेकंड)
+	Duration (seconds)	अवधि (सेकंड)
+	Duration:	अवधि:
+	Dust & Scratches	धूल और खरोंच
+	Easy Ease	ईज़ी ईज़
+	Easy Ease (F9)	ईज़ी ईज़ (F9)
+	Easy Ease In	ईज़ी ईज़ इन
+	Easy Ease In (Shift+F9)	ईज़ी ईज़ इन (Shift+F9)
+	Easy Ease Out	ईज़ी ईज़ आउट
+	Easy Ease Out (Ctrl+Shift+F9)	ईज़ी ईज़ आउट (Ctrl+Shift+F9)
+	Echo	प्रतिध्वनि
+	Edge Blend	किनारा ब्लेंड
+	Edge Tile Repeat	किनारा टाइल दोहराव
+	Edit	संपादित करें
+	Edit Gradient…	ग्रेडिएंट संपादित करें…
+	Edit Label Colors...	लेबल रंग संपादित करें...
+	Edit Original...	मूल संपादित करें...
+	Edit Speed Graph	गति ग्राफ़ संपादित करें
+	Edit Target: {}	लक्ष्य संपादित करें: {}
+	Edit Value Graph	मान ग्राफ़ संपादित करें
+	Edit Value…	मान संपादित करें…
+	Edit Workspaces	कार्यक्षेत्र संपादित करें
+	Edit Workspaces...	कार्यक्षेत्र संपादित करें...
+	Effect	प्रभाव
+	Effect Controls	प्रभाव नियंत्रण
+	Effect Reference...	प्रभाव संदर्भ...
+	EffectCraft	EffectCraft
+	EffectCraft always uses its own colour picker (the same on every platform and the web).	EffectCraft हमेशा अपना रंग चयनकर्ता उपयोग करता है (हर प्लेटफ़ॉर्म और वेब पर एक जैसा)।
+	EffectCraft didn't quit normally last time.	EffectCraft पिछली बार सामान्य रूप से बंद नहीं हुआ था।
+	EffectCraft Help...	EffectCraft सहायता...
+	EffectCraft Home Page	EffectCraft मुखपृष्ठ
+	EffectCraft home page	EffectCraft मुखपृष्ठ
+	EffectCraft may use: {} (installed RAM unknown)	EffectCraft उपयोग कर सकता है: {} (स्थापित RAM अज्ञात)
+	EffectCraft may use: {} of {}	EffectCraft उपयोग कर सकता है: {} / {}
+	EffectCraft on getartcraft.com	getartcraft.com पर EffectCraft
+	EffectCraft on GitHub	GitHub पर EffectCraft
+	EffectCraft project	EffectCraft प्रोजेक्ट
+	EffectCraft Project...	EffectCraft प्रोजेक्ट...
+	Effects & Presets	प्रभाव और प्रीसेट
+	Effects & Presets options	प्रभाव और प्रीसेट विकल्प
+	Effects: {}	प्रभाव: {}
+	Ellipse	दीर्घवृत्त
+	Embed footage files	फ़ुटेज फ़ाइलें एम्बेड करें
+	Embed up to (MB)	इतने MB तक एम्बेड करें
+	Embedded / sRGB	एम्बेडेड / sRGB
+	Emboss	उभार
+	Empty Disk Cache	डिस्क कैश खाली करें
+	Empty folder	खाली फ़ोल्डर
+	Enable Depth of Field	फ़ील्ड की गहराई सक्षम करें
+	Enable Disk Cache	डिस्क कैश सक्षम करें
+	Enable Expression	एक्सप्रेशन सक्षम करें
+	Enable Expressions	एक्सप्रेशन सक्षम करें
+	Enable JavaScript Debugger	JavaScript डीबगर सक्षम करें
+	Enable Logging	लॉगिंग सक्षम करें
+	Enable Per-character 3D	प्रति-अक्षर 3D सक्षम करें
+	Enable Time Remapping	समय रीमैपिंग सक्षम करें
+	Enable Video Preview Output	वीडियो पूर्वावलोकन आउटपुट सक्षम करें
+	Enhance	बेहतर बनाएँ
+	Enter Full Screen	फ़ुल स्क्रीन में जाएँ
+	Entire Duration	पूरी अवधि
+	Environment Layer	पर्यावरण लेयर
+	Environment Map	पर्यावरण मानचित्र
+	Equalize	समतुल्य करें
+	Essential Graphics	एसेंशियल ग्राफ़िक्स
+	Essential Graphics Template...	एसेंशियल ग्राफ़िक्स टेम्पलेट...
+	Essential Properties — {}	आवश्यक गुण — {}
+	Event	ईवेंट
+	Every-line Composer	हर-पंक्ति कंपोज़र
+	Exclusion	अपवर्जन
+	Exponential Scale	चरघातांकी स्केल
+	Export	निर्यात करें
+	Export Adobe Premiere Pro Project	Adobe Premiere Pro प्रोजेक्ट निर्यात करें
+	Export Guides...	गाइड निर्यात करें...
+	Export Scene to Blender...	दृश्य को Blender में निर्यात करें...
+	Export Template…	टेम्पलेट निर्यात करें…
+	Export...	निर्यात करें...
+	Expression	एक्सप्रेशन
+	Expression Controls	एक्सप्रेशन नियंत्रण
+	Expression Language Menu	एक्सप्रेशन भाषा मेनू
+	Expression Pick Whip Writes Compact English	एक्सप्रेशन पिक व्हिप संक्षिप्त अंग्रेज़ी लिखता है
+	Expression pick whip: drag onto a property	एक्सप्रेशन पिक व्हिप: किसी गुण पर खींचें
+	Expression Reference...	एक्सप्रेशन संदर्भ...
+	Expression:	एक्सप्रेशन:
+	Expressions Editor	एक्सप्रेशन संपादक
+	Expressions use the JavaScript engine. Script errors report their file and line in the Script Console; there is no step debugger.	एक्सप्रेशन JavaScript इंजन का उपयोग करते हैं। स्क्रिप्ट त्रुटियाँ स्क्रिप्ट कंसोल में अपनी फ़ाइल और पंक्ति दिखाती हैं; कोई स्टेप डीबगर नहीं है।
+	EXR Bit Depth: {}	EXR बिट गहराई: {}
+	EXR Compression: {}	EXR संपीड़न: {}
+	EXR Compression: {} (lossy)	EXR संपीड़न: {} (हानिपूर्ण)
+	EXR Compression: {} (uncompressed at float)	EXR संपीड़न: {} (फ़्लोट पर असंपीड़ित)
+	Extended Viewer	विस्तारित दर्शक
+	Extract Cubemap...	क्यूबमैप निकालें...
+	Extract Work Area	कार्य क्षेत्र निकालें
+	EXtractoR	EXtractoR
+	Extrapolate Motion	मोशन एक्सट्रपोलेट करें
+	Eyedropper Fill	आईड्रॉपर भरण
+	Eyedropper: click, then click in the Composition panel	आईड्रॉपर: क्लिक करें, फिर कम्पोज़िशन पैनल में क्लिक करें
+	Face Measurements	चेहरे के माप
+	Face Model	चेहरा मॉडल
+	Face Track Points	चेहरा ट्रैक बिंदु
+	Face Tracking	चेहरा ट्रैकिंग
+	Face tracking in the Tracker panel (Outline Only and Detailed Features) uses the model chosen here. Models are open source, downloaded only when you ask, and checked against their published SHA-256.	ट्रैकर पैनल में चेहरा ट्रैकिंग (केवल रूपरेखा और विस्तृत विशेषताएँ) यहाँ चुने गए मॉडल का उपयोग करती है। मॉडल ओपन सोर्स हैं, केवल आपके कहने पर डाउनलोड होते हैं, और उनके प्रकाशित SHA-256 से जाँचे जाते हैं।
+	Fade Up Characters	अक्षर फ़ेड अप
+	Falloff	फ़ॉलऑफ़
+	Falloff Distance	फ़ॉलऑफ़ दूरी
+	Fast Box Blur	तेज़ बॉक्स ब्लर
+	Fast Draft	तेज़ ड्राफ़्ट
+	Fast Previews	तेज़ पूर्वावलोकन
+	Fast Previews (Draft 3D, Faster Effects)	तेज़ पूर्वावलोकन (ड्राफ़्ट 3D, तेज़ प्रभाव)
+	Fast Radial Blur	तेज़ रेडियल ब्लर
+	Faster	तेज़
+	Favorites	पसंदीदा
+	Feather Falloff	फ़ेदर फ़ॉलऑफ़
+	Feet + Frames (16mm)	फ़ीट + फ़्रेम (16mm)
+	Feet + Frames (35mm)	फ़ीट + फ़्रेम (35mm)
+	Field Render: {}	फ़ील्ड रेंडर: {}
+	Figures	अंक
+	File Path	फ़ाइल पथ
+	File...	फ़ाइल...
+	files	फ़ाइलें
+	Files per Segment	प्रति खंड फ़ाइलें
+	Fill Color	फ़िल रंग
+	Fill Color: Brightness	भरण रंग: चमक
+	Fill Color: Hue	भरण रंग: रंगत
+	Fill Color: Opacity	भरण रंग: अपारदर्शिता
+	Fill Color: RGB	भरण रंग: RGB
+	Fill Color: Saturation	भरण रंग: संतृप्ति
+	Fill Method:	भरण विधि:
+	Fill Over Stroke	स्ट्रोक के ऊपर भरण
+	Fill Target	भरण लक्ष्य
+	Film Burn	फ़िल्म बर्न
+	Filter recent files	हाल की फ़ाइलें फ़िल्टर करें
+	Find	खोजें
+	Find Edges	किनारे खोजें
+	Find Missing Effects	लापता प्रभाव खोजें
+	Find Missing Fonts	लापता फ़ॉन्ट खोजें
+	Find Missing Footage	लापता फ़ुटेज खोजें
+	Finished	पूरा हुआ
+	First Frame	पहला फ़्रेम
+	First sample at (comp seconds)	पहला नमूना (कम्प सेकंड)
+	Fit all graphs to view	सभी ग्राफ़ दृश्य में फ़िट करें
+	Fit selection to view	चयन दृश्य में फ़िट करें
+	Fit to Comp	कम्प में फ़िट करें
+	Fit to Comp Height	कम्प ऊँचाई में फ़िट करें
+	Fit to Comp Width	कम्प चौड़ाई में फ़िट करें
+	Fit up to 100%	100% तक फ़िट करें
+	Flange & Chorus	फ़्लैंज और कोरस
+	Flexible Bend	लचीला मोड़
+	Floating Window	फ़्लोटिंग विंडो
+	Flowchart	फ़्लोचार्ट
+	Flowchart: {}	फ़्लोचार्ट: {}
+	Foam	झाग
+	Focus Distance	फ़ोकस दूरी
+	Fog 3D	कोहरा 3D
+	Folders or drives, separated by ;	फ़ोल्डर या ड्राइव, ; से अलग किए गए
+	Follow Feature Rotation and Scale	सुविधा घूर्णन और स्केल का अनुसरण करें
+	Font Size	फ़ॉन्ट आकार
+	Footage	फ़ुटेज
+	Footage: {}	फ़ुटेज: {}
+	Force alphabetical order	वर्णानुक्रम बाध्य करें
+	Format: {}	प्रारूप: {}
+	Fractal	फ़्रैक्टल
+	Fractal Noise	फ़्रैक्टल शोर
+	Frame Aspect Ratio: {}	फ़्रेम पहलू अनुपात: {}
+	Frame Blending	फ़्रेम ब्लेंडिंग
+	Frame Blending: {}	फ़्रेम ब्लेंडिंग: {}
+	Frame Mix	फ़्रेम मिक्स
+	Frame Rate	फ़्रेम दर
+	Frame rate	फ़्रेम दर
+	Frame rate (fps)	फ़्रेम दर (fps)
+	Frame Rate presets	फ़्रेम दर प्रीसेट
+	Frame Rate:	फ़्रेम दर:
+	Frame Render Time  {}ms	फ़्रेम रेंडर समय  {}ms
+	Frame Target:	फ़्रेम लक्ष्य:
+	Frames	फ़्रेम
+	Frames between key frames (0 = every 2 s)	की-फ़्रेम के बीच फ़्रेम (0 = हर 2 से.)
+	Frames per second	फ़्रेम प्रति सेकंड
+	frames per second	फ़्रेम प्रति सेकंड
+	Free Transform Points	मुक्त रूपांतरण बिंदु
+	Freeze	फ़्रीज़ करें
+	Freeze Frame	फ़्रेम फ़्रीज़ करें
+	Freeze On Last Frame	अंतिम फ़्रेम पर फ़्रीज़ करें
+	Front	सामने
+	Front: Color	आगे: रंग
+	Fuchsia	फुचिया
+	Full	पूर्ण
+	Gamma/Pedestal/Gain	गामा/पेडेस्टल/गेन
+	Gate	गेट
+	Gaussian Blur	गॉसियन ब्लर
+	Gaussian Blur (Legacy)	गॉसियन ब्लर (विरासत)
+	General...	सामान्य...
+	Generate	जनरेट करें
+	Generate Fill Layer	भरण लेयर जनरेट करें
+	Glass Relief	काँच उभार
+	Glass Wipe	काँच वाइप
+	Glow	चमक
+	Go to Time	समय पर जाएँ
+	Go to Time...	समय पर जाएँ...
+	GPU Acceleration (no GPU: software)	GPU त्वरण (कोई GPU नहीं: सॉफ़्टवेयर)
+	GPU Acceleration ({})	GPU त्वरण ({})
+	GPU Information...	GPU जानकारी...
+	Grab bag	विविध
+	Gradient Editor	ग्रेडिएंट संपादक
+	Gradient Overlay	ग्रेडिएंट ओवरले
+	Gradient Ramp	ग्रेडिएंट रैंप
+	Gradient Wipe	ग्रेडिएंट वाइप
+	Grid	ग्रिड
+	Grid Wipe	ग्रिड वाइप
+	Gridline Every	ग्रिडलाइन प्रत्येक
+	Grids & Guides	ग्रिड और गाइड
+	Grids & Guides...	ग्रिड और गाइड...
+	Group Shapes	आकृतियाँ समूहित करें
+	Grow Bounds	सीमाएँ बढ़ाएँ
+	Guess	अनुमान लगाएँ
+	Guide Layer	गाइड लेयर
+	Guide Layers: {}	गाइड लेयर: {}
+	Half	आधा
+	Hands-on tutorials that run inside EffectCraft. Do each step yourself, or press Show me.	EffectCraft के अंदर चलने वाले व्यावहारिक ट्यूटोरियल। प्रत्येक चरण स्वयं करें, या मुझे दिखाएँ दबाएँ।
+	Hard Light	हार्ड लाइट
+	Hard Mix	हार्ड मिक्स
+	Hardware Accelerate Composition, Layer and Footage Panels	कम्पोज़िशन, लेयर और फ़ुटेज पैनल को हार्डवेयर त्वरित करें
+	HDR Compander	HDR कॉम्पैंडर
+	HDR Highlight Compression	HDR हाइलाइट संपीड़न
+	HDR on SDR displays and outputs	SDR डिस्प्ले और आउटपुट पर HDR
+	HDTV (Rec. 709)	HDTV (Rec. 709)
+	Hexagonal Tiles	षट्कोणीय टाइलें
+	Hide EffectCraft	EffectCraft छिपाएँ
+	Hide Locked Masks	लॉक किए गए मास्क छिपाएँ
+	Hide Other Video	अन्य वीडियो छिपाएँ
+	Hide This	इसे छिपाएँ
+	High-Low Pass	हाई-लो पास
+	Histogram	हिस्टोग्राम
+	Hold In Place	जगह पर रोकें
+	Horizontal ruler	क्षैतिज रूलर
+	Horizontal Type Tool	हॉरिजोंटल टाइप टूल
+	Hue/Saturation	रंगत/संतृप्ति
+	ICC profile (replaces the numbers)	ICC प्रोफ़ाइल (संख्याओं को बदलता है)
+	ID Matte	ID मैट
+	IDentifier	IDentifier
+	If caching, play cached frames	यदि कैशिंग हो रही हो, तो कैश किए गए फ़्रेम चलाएँ
+	If Confidence is Below	यदि विश्वास इससे कम हो
+	Ignore	अनदेखा करें
+	Image Cache Memory	छवि कैश मेमोरी
+	Immersive Video	इमर्सिव वीडियो
+	Import	आयात करें
+	Import Adobe After Effects Project	Adobe After Effects प्रोजेक्ट आयात करें
+	Import and Add to Composition	आयात करें और कम्पोज़िशन में जोड़ें
+	Import Anyway	फिर भी आयात करें
+	Import Footage…	फ़ुटेज आयात करें…
+	Import Guides...	गाइड आयात करें...
+	Import Image Sequence	छवि अनुक्रम आयात करें
+	Import Kind	आयात प्रकार
+	Import PDF / Illustrator File	PDF / Illustrator फ़ाइल आयात करें
+	Import Photoshop File	Photoshop फ़ाइल आयात करें
+	Import Recent Footage	हाल का फ़ुटेज आयात करें
+	Import...	आयात करें...
+	Imported footage has an unlabeled alpha channel: choose how to interpret it in File ▸ Interpret Footage ▸ Main…	आयातित फ़ुटेज में बिना लेबल वाला अल्फ़ा चैनल है: फ़ाइल ▸ फ़ुटेज की व्याख्या करें ▸ मुख्य… में चुनें कि इसकी व्याख्या कैसे करें…
+	Imported media	आयातित मीडिया
+	In	इन
+	In-App Tutorials...	इन-ऐप ट्यूटोरियल...
+	Increment and Save	बढ़ाएँ और सहेजें
+	Influence:	प्रभाव:
+	Inner Glow	आंतरिक चमक
+	Inner Shadow	आंतरिक छाया
+	Inner/Outer Key	आंतरिक/बाहरी कुंजी
+	Install from File…	फ़ाइल से इंस्टॉल करें…
+	Install Script File...	स्क्रिप्ट फ़ाइल इंस्टॉल करें...
+	Install ScriptUI Panel...	ScriptUI पैनल इंस्टॉल करें...
+	Intensity	तीव्रता
+	Internet Standard RGB (sRGB)	इंटरनेट मानक RGB (sRGB)
+	Interpret As Linear Light	रैखिक प्रकाश के रूप में व्याख्या करें
+	Interpret Footage	फ़ुटेज की व्याख्या करें
+	Interpret Premultiplied - Matted With Color	प्रीमल्टीप्लाइड - रंग के साथ मैट के रूप में व्याख्या करें
+	Interpret Straight - Unmatted	सीधा - बिना मैट के रूप में व्याख्या करें
+	Interpret Unlabeled Alpha As	बिना लेबल वाले अल्फ़ा की इस रूप में व्याख्या करें
+	Intersect	प्रतिच्छेदन
+	Invert	उलटा
+	Invert Alpha	अल्फ़ा उलटें
+	Inverted	उलटा
+	Iris Wipe	आइरिस वाइप
+	JavaScript with the After Effects scripting object model — try app.project.numItems	After Effects स्क्रिप्टिंग ऑब्जेक्ट मॉडल के साथ JavaScript — app.project.numItems आज़माएँ
+	Jitter	जिटर
+	Join the ArtCraft community on Discord	Discord पर ArtCraft कम्युनिटी से जुड़ें
+	Join the ArtCraft Discord...	ArtCraft Discord से जुड़ें...
+	Just now	अभी-अभी
+	Kaleidoscope	कैलाइडोस्कोप
+	Key Cleaner	की क्लीनर
+	Key: {}	कुंजी: {}
+	Keyboard Shortcuts	कीबोर्ड शॉर्टकट
+	Keyboard Shortcuts...	कीबोर्ड शॉर्टकट...
+	Keyframe Assistant	कीफ़्रेम सहायक
+	Keyframe Interpolation...	कीफ़्रेम प्रक्षेप...
+	Keyframe Rate:	कीफ़्रेम दर:
+	Keyframe Velocity...	कीफ़्रेम वेग...
+	Keyframes	कीफ़्रेम
+	Keying	कीइंग
+	Keys	कुंजियाँ
+	KIND	प्रकार
+	Label Colors and Names:	लेबल रंग और नाम:
+	Label of {}: {}	{} का लेबल: {}
+	Label {} color	लेबल {} रंग
+	Label {} name	लेबल {} नाम
+	Label:	लेबल:
+	Labels and Colors	लेबल और रंग
+	Labels...	लेबल...
+	Last Effect	अंतिम प्रभाव
+	Last Frame	अंतिम फ़्रेम
+	Latest auto-save: {}	नवीनतम स्वतः-सहेजें: {}
+	Latin	लैटिन
+	Lavender	लैवेंडर
+	Layer Control	लेयर नियंत्रण
+	Layer Controls	लेयर नियंत्रण
+	Layer controls	लेयर नियंत्रण
+	Layer Name	लेयर नाम
+	Layer Settings...	लेयर सेटिंग्स...
+	Layer Settings…	लेयर सेटिंग्स…
+	Layer Style Options...	लेयर शैली विकल्प...
+	Layer Styles	लेयर शैलियाँ
+	Layer Transform	लेयर रूपांतरण
+	Layer:	लेयर:
+	Layer: {}	लेयर: {}
+	Layers Premiere can't show (text, shapes, effects…)	लेयर जो Premiere नहीं दिखा सकता (टेक्स्ट, आकृतियाँ, प्रभाव…)
+	LEARN	सीखें
+	Learn	सीखें
+	Leave all attributes in "{}"	"{}" में सभी विशेषताएँ छोड़ें
+	Leave Color	रंग छोड़ें
+	Legacy Macintosh RGB (Gamma 1.8)	पुराना Macintosh RGB (गामा 1.8)
+	Length of Composition	कम्पोज़िशन की लंबाई
+	Lens Distortion	लेंस विकृति
+	Lens Flare	लेंस फ़्लेयर
+	Levels	स्तर
+	Levels (Individual Controls)	स्तर (व्यक्तिगत नियंत्रण)
+	Levels of Undo	पूर्ववत स्तर
+	Licence: {}	लाइसेंस: {}
+	Lift Work Area	कार्य क्षेत्र उठाएँ
+	Ligatures	संयुक्ताक्षर
+	Light	हल्का
+	Light Gray	हल्का स्लेटी
+	Light Rays	प्रकाश किरणें
+	Light Sweep	प्रकाश स्वीप
+	Light Theme	हल्की थीम
+	Light Type	लाइट प्रकार
+	Light Wipe	प्रकाश वाइप
+	Light...	लाइट...
+	Lighten	हल्का करें
+	Lighter	हल्का
+	Lighter Color	हल्का रंग
+	Lighting Correction:	प्रकाश सुधार:
+	Lightning	बिजली
+	Light…	लाइट…
+	Limited by free disk space	मुफ़्त डिस्क स्थान द्वारा सीमित
+	Line Anchor	पंक्ति एंकर
+	Line Numbers	पंक्ति संख्याएँ
+	Line Removal	रेखा निष्कासन
+	Line Spacing	पंक्ति-अंतर
+	Line Sweep	रेखा स्वीप
+	Linear	रैखिक
+	Linear (1.0 Gamma)	रैखिक (1.0 गामा)
+	Linear Burn	रैखिक बर्न
+	Linear Color Key	रैखिक रंग कुंजी
+	Linear Dodge	रैखिक डॉज
+	Linear Light	रैखिक प्रकाश
+	Linear Wipe	रैखिक वाइप
+	Linearize working space	कार्य स्थान को रैखिक बनाएँ
+	Link Focus Distance to Layer	फ़ोकस दूरी को लेयर से लिंक करें
+	Link Focus Distance to Point of Interest	फ़ोकस दूरी को रुचि बिंदु से लिंक करें
+	Link Selected Property	चयनित गुण लिंक करें
+	Liquid Particles	तरल कण
+	Liquify	लिक्विफ़ाई
+	Load Effect Plug-in...	प्रभाव प्लग-इन लोड करें...
+	Load Plug-ins Through Helper...	हेल्पर के माध्यम से प्लग-इन लोड करें...
+	Local Copies Folder	स्थानीय प्रतियाँ फ़ोल्डर
+	Local copies: {} files, {} of {} GB; {} queued, {} skipped	स्थानीय प्रतियाँ: {} फ़ाइलें, {} / {} GB; {} कतारबद्ध, {} छोड़ी गईं
+	Localize Network Footage	नेटवर्क फ़ुटेज स्थानीय बनाएँ
+	Lock Aspect Ratio	पहलू अनुपात लॉक करें
+	Lock Aspect Ratio to {}	पहलू अनुपात {} पर लॉक करें
+	Lock Markers	मार्कर लॉक करें
+	Lock Other Masks	अन्य मास्क लॉक करें
+	Lock To Time	समय पर लॉक करें
+	Lock to Zoom	ज़ूम पर लॉक करें
+	Locked: {} — {}	लॉक: {} — {}
+	Log:	लॉग:
+	Look at All Layers	सभी लेयर देखें
+	Look at Selected Layers	चयनित लेयर देखें
+	Loop	लूप
+	Loop (times)	लूप (बार)
+	Loop (Trace Path)	लूप (पथ ट्रेस करें)
+	Lottie animation	Lottie एनिमेशन
+	Lottie JSON...	Lottie JSON...
+	Lottie...	Lottie...
+	Lower Field First	निचला फ़ील्ड पहले
+	Luma Inverted Matte	ल्यूमा उलटा मैट
+	Luma Key	ल्यूमा कुंजी
+	Luma Matte	ल्यूमा मैट
+	Luminance Image Wipe	चमक छवि वाइप
+	Luminescent Premul	ल्यूमिनिसेंट प्रीमल
+	Luminosity	चमक
+	Magnification ratio popup	आवर्धन अनुपात पॉपअप
+	Magnify	आवर्धित करें
+	Main...	मुख्य...
+	Make Comp Size	कम्प आकार का बनाएँ
+	Manage Effects...	प्रभाव प्रबंधित करें...
+	Markers	मार्कर
+	Mask and Shape Path	मास्क और आकृति पथ
+	Mask Expansion...	मास्क विस्तार...
+	Mask Feather Tool	मास्क फ़ेदर टूल
+	Mask Feather...	मास्क फ़ेदर...
+	Mask Interpolation	मास्क प्रक्षेप
+	Mask Opacity...	मास्क अपारदर्शिता...
+	Mask Shape	मास्क आकृति
+	Mask Shape...	मास्क आकृति...
+	Masks	मास्क
+	Match Grain	ग्रेन मिलाएँ
+	Match System	सिस्टम से मिलान करें
+	Material	सामग्री
+	Matte Choker	मैट चोकर
+	Matte color (premultiplied)	मैट रंग (प्रीमल्टीप्लाइड)
+	Matte with Layer Above	ऊपर की लेयर के साथ मैट
+	Matte with Layer Below	नीचे की लेयर के साथ मैट
+	Maximize Panel	पैनल बड़ा करें
+	Maximum Disk Cache Size	अधिकतम डिस्क कैश आकार
+	Maximum Local Copies Size	अधिकतम स्थानीय प्रतियों का आकार
+	Maximum Project Versions	अधिकतम प्रोजेक्ट संस्करण
+	Media Browser	मीडिया ब्राउज़र
+	Media Cache	मीडिया कैश
+	Media Duration	मीडिया अवधि
+	Media Replacement	मीडिया प्रतिस्थापन
+	Median	माध्यिका
+	Median (Legacy)	माध्यिका (विरासत)
+	Medium Gray (Default)	मध्यम स्लेटी (डिफ़ॉल्ट)
+	Memory & CPU	मेमोरी और CPU
+	Memory & CPU...	मेमोरी और CPU...
+	Menu Bar	मेनू बार
+	Mesh Warp	मेश वार्प
+	Mesh:	मेश:
+	Method Used: {}    Average Error: {} pixels	उपयोग की गई विधि: {}    औसत त्रुटि: {} पिक्सेल
+	Minimal	न्यूनतम
+	Minimax	Minimax
+	Minimum Area (pixels)	न्यूनतम क्षेत्र (पिक्सेल)
+	Minutes	मिनट
+	Mirror on Computer Monitor	कंप्यूटर मॉनिटर पर मिरर करें
+	MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • फ़ॉन्ट: Inter, JetBrains Mono (OFL)
+	Models folder: {}	मॉडल फ़ोल्डर: {}
+	Modes	मोड
+	Modifiers:	संशोधक:
+	Modulator	मॉड्यूलेटर
+	More Accurate	अधिक सटीक
+	More ArtCraft apps	और ArtCraft ऐप्स
+	More tutorials	और ट्यूटोरियल
+	Motion Blur	मोशन ब्लर
+	Motion Blur: {}	मोशन ब्लर: {}
+	Motion graphics and visual effects · version {}	मोशन ग्राफ़िक्स और विज़ुअल इफ़ेक्ट्स · संस्करण {}
+	Motion Path	मोशन पथ
+	Motion Sketch	मोशन स्केच
+	Motion Sketch: drag to record	मोशन स्केच: रिकॉर्ड करने के लिए खींचें
+	Motion Source:	मोशन स्रोत:
+	Motion Target:	मोशन लक्ष्य:
+	Motion Tile	मोशन टाइल
+	Motion Tracker Apply Options	मोशन ट्रैकर लागू करने के विकल्प
+	Motion Tracker Options	मोशन ट्रैकर विकल्प
+	Motion Tracking	मोशन ट्रैकिंग
+	Move Panel to Main Window	पैनल मुख्य विंडो में ले जाएँ
+	Move Panel to New Window	पैनल नई विंडो में ले जाएँ
+	Move to Project Root	प्रोजेक्ट रूट में ले जाएँ
+	Move X	X ले जाएँ
+	Move Y	Y ले जाएँ
+	Movie...	मूवी...
+	Multi-Tone Tint	मल्टी-टोन टिंट
+	Multiple Compositions	एकाधिक कम्पोज़िशन
+	Multiple Files...	एकाधिक फ़ाइलें...
+	Multiply	गुणा करें
+	Mute Keyframes	कीफ़्रेम म्यूट करें
+	My Custom RGB	मेरा कस्टम RGB
+	My Custom RGB...	मेरा कस्टम RGB...
+	NAME	नाम
+	Nested sequences	नेस्टेड अनुक्रम
+	Network Footage	नेटवर्क फ़ुटेज
+	Network Footage Locations	नेटवर्क फ़ुटेज स्थान
+	Network footage: {}	नेटवर्क फ़ुटेज: {}
+	New Comp from Selection	चयन से नया कम्प
+	New Comp from Selection...	चयन से नया कम्प...
+	New Composition	नया कम्पोज़िशन
+	New Composition From Footage	फ़ुटेज से नया कम्पोज़िशन
+	New Composition from Selection	चयन से नया कम्पोज़िशन
+	New composition name:	नए कम्पोज़िशन का नाम:
+	New Composition...	नया कम्पोज़िशन...
+	New Duration:	नई अवधि:
+	New Folder	नया फ़ोल्डर
+	New from Render Queue item:	रेंडर कतार आइटम से नया:
+	New Mask	नया मास्क
+	New Placeholder	नया प्लेसहोल्डर
+	New Project	नया प्रोजेक्ट
+	New Project from Template...	टेम्पलेट से नया प्रोजेक्ट...
+	New Project Loads Template	नया प्रोजेक्ट टेम्पलेट लोड करता है
+	New Viewer	नया दर्शक
+	New Workspace	नया कार्यक्षेत्र
+	Next Blending Mode	अगला ब्लेंडिंग मोड
+	Next Frame	अगला फ़्रेम
+	Next to Project	प्रोजेक्ट के बगल में
+	Nice work. Pick another tutorial on the Home screen's Learn tab.	बढ़िया काम। होम स्क्रीन के सीखें टैब पर कोई अन्य ट्यूटोरियल चुनें।
+	No audio layer selected	कोई ऑडियो लेयर चयनित नहीं
+	No background jobs running	कोई पृष्ठभूमि कार्य नहीं चल रहा
+	No composition markers	कोई कम्पोज़िशन मार्कर नहीं
+	No contributor data was built into this copy.	इस प्रति में योगदानकर्ताओं का डेटा शामिल नहीं किया गया है।
+	No device list from this host; the system default output is used.	इस होस्ट से कोई डिवाइस सूची नहीं; सिस्टम डिफ़ॉल्ट आउटपुट उपयोग किया जाता है।
+	No effects. Drag one from Effects & Presets.	कोई प्रभाव नहीं। प्रभाव और प्रीसेट से एक खींचें।
+	No layer selected	कोई लेयर चयनित नहीं
+	No matching effects or presets	कोई मिलता-जुलता प्रभाव या प्रीसेट नहीं
+	No matching fonts	कोई मेल खाता फ़ॉन्ट नहीं
+	No model credits were built into this copy.	इस प्रति में मॉडल क्रेडिट शामिल नहीं किए गए हैं।
+	No More Than (Keyframes)	इससे अधिक नहीं (कीफ़्रेम)
+	No More Than (Seconds)	इससे अधिक नहीं (सेकंड)
+	No Motion Path	कोई मोशन पथ नहीं
+	No nested compositions	कोई नेस्टेड कम्पोज़िशन नहीं
+	No Output Simulation	कोई आउटपुट सिमुलेशन नहीं
+	No recent files match the filter	कोई हाल की फ़ाइल फ़िल्टर से मेल नहीं खाती
+	No shortcut	कोई शॉर्टकट नहीं
+	No Track Matte	कोई ट्रैक मैट नहीं
+	No unlocked layer selected	कोई अनलॉक लेयर चयनित नहीं
+	No video	कोई वीडियो नहीं
+	No VR environments yet. Create one with Composition ▸ VR ▸ Create VR Environment…	अभी तक कोई VR पर्यावरण नहीं। कम्पोज़िशन ▸ VR ▸ VR पर्यावरण बनाएँ… से बनाएँ…
+	Noise	शोर
+	Noise & Grain	शोर और ग्रेन
+	Noise Alpha	शोर अल्फ़ा
+	Noise HLS	शोर HLS
+	Noise HLS Auto	शोर HLS स्वतः
+	Noise Type:	शोर प्रकार:
+	Non-Sequence Footage	गैर-अनुक्रम फ़ुटेज
+	None (leave them out)	कोई नहीं (उन्हें छोड़ दें)
+	Not applied: tick it in the list to add it.	लागू नहीं: इसे जोड़ने के लिए सूची में टिक करें।
+	Not assigned	असाइन नहीं किया गया
+	Note: Shadows are only cast from layers with Cast Shadows enabled.	नोट: छाया केवल उन्हीं लेयर से डाली जाती है जिनमें छाया डालें सक्षम हो।
+	Notify	सूचित करें
+	Null Controllers for Path Points	पथ बिंदुओं के लिए नल नियंत्रक
+	Null Controllers for Positional Points	स्थिति बिंदुओं के लिए नल नियंत्रक
+	Null Object	नल ऑब्जेक्ट
+	Null Settings	नल सेटिंग्स
+	Null Tracing Along Path	पथ के साथ नल ट्रेसिंग
+	Nulls Following Path Points	पथ बिंदुओं का अनुसरण करते नल
+	Number of Recent Fonts to Display	दिखाने के लिए हाल के फ़ॉन्ट की संख्या
+	Numbers	संख्याएँ
+	Object Matte	ऑब्जेक्ट मैट
+	Object Matte Tool	ऑब्जेक्ट मैट टूल
+	Object {}	ऑब्जेक्ट {}
+	Object {} ({})	ऑब्जेक्ट {} ({})
+	Obsolete	अप्रचलित
+	OCIO (built-in ACES config)	OCIO (अंतर्निहित ACES कॉन्फ़िग)
+	OCIO CDL Transform	OCIO CDL रूपांतरण
+	OCIO Color Space Transform	OCIO रंग स्थान रूपांतरण
+	OCIO Display Transform	OCIO प्रदर्शन रूपांतरण
+	OCIO File Transform	OCIO फ़ाइल रूपांतरण
+	OCIO Look Transform	OCIO लुक रूपांतरण
+	Off (Final Quality)	बंद (अंतिम गुणवत्ता)
+	Offer to Open the Latest Auto-Save After a Crash	क्रैश के बाद नवीनतम स्वतः-सहेजें खोलने की पेशकश करें
+	OMF (.omf, audio)	OMF (.omf, ऑडियो)
+	On ({}) stop:	({}) स्टॉप पर:
+	On All Layers	सभी लेयर पर
+	On Selected Layers	चयनित लेयर पर
+	One-Node Camera	एक-नोड कैमरा
+	Online Tutorials...	ऑनलाइन ट्यूटोरियल...
+	Only one project can be opened per drop; skipped {} more	प्रति ड्रॉप केवल एक प्रोजेक्ट खोला जा सकता है; {} और छोड़े गए
+	Only this layer uses this solid.	केवल यह लेयर इस सॉलिड का उपयोग करती है।
+	Opacity	अपारदर्शिता
+	Opacity...	अपारदर्शिता...
+	Opacity:	अपारदर्शिता:
+	Open a composition to build Essential Graphics	एसेंशियल ग्राफ़िक्स बनाने के लिए कम्पोज़िशन खोलें
+	Open a composition to see its scopes	इसके स्कोप देखने के लिए कम्पोज़िशन खोलें
+	Open a composition to track motion.	मोशन ट्रैक करने के लिए कम्पोज़िशन खोलें।
+	Open Composition	कम्पोज़िशन खोलें
+	Open Demo Project	डेमो प्रोजेक्ट खोलें
+	Open in Essential Graphics	एसेंशियल ग्राफ़िक्स में खोलें
+	Open Last Saved Project	अंतिम सहेजा गया प्रोजेक्ट खोलें
+	Open Layer	लेयर खोलें
+	Open Layer Source	लेयर स्रोत खोलें
+	Open New Composition	नया कम्पोज़िशन खोलें
+	Open Output	आउटपुट खोलें
+	Open Project...	प्रोजेक्ट खोलें...
+	Open Project…	प्रोजेक्ट खोलें…
+	OPENED	खोला गया
+	OpenGL (compatibility)	OpenGL (संगतता)
+	Optics Compensation	ऑप्टिक्स क्षतिपूर्ति
+	Opus Bitrate: {} kbps	Opus बिटरेट: {} kbps
+	Opus Tuning: {}	Opus ट्यूनिंग: {}
+	Orbit Around Camera POI Tool	कैमरा POI के चारों ओर ऑर्बिट टूल
+	Orbit Around Cursor Tool	कर्सर के चारों ओर ऑर्बिट टूल
+	Orbit Around Scene Tool	दृश्य के चारों ओर ऑर्बिट टूल
+	Organic Displacement	जैविक विस्थापन
+	Orient Along Path	पथ के अनुदिश अभिविन्यस्त करें
+	Orient Towards Camera	कैमरे की ओर अभिविन्यस्त करें
+	Orient Towards Point of Interest	रुचि बिंदु की ओर अभिविन्यस्त करें
+	Orientation...	अभिविन्यास...
+	Original color: click to go back to it	मूल रंग: उस पर वापस जाने के लिए क्लिक करें
+	Original Duration:	मूल अवधि:
+	Out	आउट
+	Out-of-Range Display	सीमा से बाहर प्रदर्शन
+	Outer Glow	बाहरी चमक
+	Output color space	आउटपुट रंग स्थान
+	Output Cycle: {}	आउटपुट चक्र: {}
+	Output file name template	आउटपुट फ़ाइल नाम टेम्पलेट
+	Output file: {}	आउटपुट फ़ाइल: {}
+	Output Module...	आउटपुट मॉड्यूल...
+	Output To:	आउटपुट स्थान:
+	Overlap	ओवरलैप
+	Overlays	ओवरले
+	Override Start	प्रारंभ ओवरराइड करें
+	Page Curl	पृष्ठ मोड़
+	Paint	पेंट
+	Paint Beads	पेंट मोती
+	Paint Bucket	पेंट बकेट
+	Palette Map	पैलेट मानचित्र
+	Pan Behind (Anchor Point) Tool	पैन बिहाइंड (एंकर बिंदु) टूल
+	Pan Camera POI Tool	कैमरा POI पैन टूल
+	Pan Under Cursor Tool	कर्सर के नीचे पैन टूल
+	Panel Background Color	पैनल पृष्ठभूमि रंग
+	Panels are always drawn by the GPU (wgpu).	पैनल हमेशा GPU (wgpu) द्वारा बनाए जाते हैं।
+	Paragraph	अनुच्छेद
+	Parameter Name:	पैरामीटर नाम:
+	Parametric EQ	पैरामेट्रिक EQ
+	Parent & Link	पैरेंट और लिंक
+	Parent pick whip: drag onto a layer	पैरेंट पिक व्हिप: किसी लेयर पर खींचें
+	Particle Emitter 2D	कण उत्सर्जक 2D
+	Particle Emitter 3D	कण उत्सर्जक 3D
+	Particle Playground	कण खेल का मैदान
+	Paste	चिपकाएँ
+	Paste Reversed Keyframes	उलटे कीफ़्रेम पेस्ट करें
+	Paste Text and Match Formatting	टेक्स्ट पेस्ट करें और स्वरूपण मिलाएँ
+	Paste Text Formatting Only	केवल टेक्स्ट स्वरूपण पेस्ट करें
+	Path Point and Handle Size	पथ बिंदु और हैंडल आकार
+	Path Text	पथ टेक्स्ट
+	Peach	आड़ू
+	Per Layer	प्रति लेयर
+	per second	प्रति सेकंड
+	Perspective Pin	परिप्रेक्ष्य पिन
+	Photo Filter	फ़ोटो फ़िल्टर
+	Photoshop Layers...	Photoshop लेयर...
+	Pixel Aspect Ratio	पिक्सेल पहलू अनुपात
+	Pixel Aspect Ratio:	पिक्सेल पहलू अनुपात:
+	Pixel Motion	पिक्सेल मोशन
+	Pixel Motion Blur	पिक्सेल मोशन ब्लर
+	Pixel Scatter	पिक्सेल बिखराव
+	Pixel Shatter	पिक्सेल विखंडन
+	Placeholder...	प्लेसहोल्डर...
+	Plane	समतल
+	Plastic Shading	प्लास्टिक छायांकन
+	Play Current Preview	वर्तमान पूर्वावलोकन चलाएँ
+	Play From	यहाँ से चलाएँ
+	Play/Stop	चलाएँ/रोकें
+	Playing on Video Preview	वीडियो पूर्वावलोकन पर चल रहा है
+	Point Control	बिंदु नियंत्रण
+	Polar Coordinates	ध्रुवीय निर्देशांक
+	Position (percent of the composition)	स्थिति (कम्पोज़िशन का प्रतिशत)
+	Position (pixels)	स्थिति (पिक्सेल)
+	Position...	स्थिति...
+	Post-Render Action: {}	रेंडर-पश्चात क्रिया: {}
+	Post-roll	पोस्ट-रोल
+	Posterize Time	समय पोस्टराइज़
+	Pre-compose...	प्री-कम्पोज़...
+	Pre-compose…	प्री-कम्पोज़…
+	Pre-render	प्री-रेंडर
+	Pre-render (ProRes 4444)	प्री-रेंडर (ProRes 4444)
+	Pre-render...	प्री-रेंडर...
+	Pre-roll	प्री-रोल
+	Precomps	प्रीकम्प
+	Premultiplied	प्रीमल्टीप्लाइड
+	Preserve Constant Vertex and Feather Point Count when Editing Masks	मास्क संपादित करते समय स्थिर शीर्ष और फ़ेदर बिंदु संख्या बनाए रखें
+	Preserve frame rate when nested or in render queue	नेस्टेड होने या रेंडर कतार में होने पर फ़्रेम दर बनाए रखें
+	Preserve resolution when nested	नेस्टेड होने पर रिज़ॉल्यूशन बनाए रखें
+	Preserve RGB	RGB बनाए रखें
+	Preserve Transparency	पारदर्शिता बनाए रखें
+	Preset Name	प्रीसेट का नाम
+	Preview Sample Rate	पूर्वावलोकन नमूना दर
+	Previews	पूर्वावलोकन
+	Previews...	पूर्वावलोकन...
+	Previous Blending Mode	पिछला ब्लेंडिंग मोड
+	Previous Frame	पिछला फ़्रेम
+	Primary:	प्राथमिक:
+	Process Before Match	मिलान से पहले संसाधित करें
+	ProEXR...	ProEXR...
+	Profile: {}	प्रोफ़ाइल: {}
+	Progress	प्रगति
+	Project	प्रोजेक्ट
+	Project color depth: click to cycle 8/16/32 bpc, Alt-click for Project Settings	प्रोजेक्ट रंग गहराई: 8/16/32 bpc बदलने के लिए क्लिक करें, प्रोजेक्ट सेटिंग्स के लिए Alt-क्लिक करें
+	Project color depth: {}	प्रोजेक्ट रंग गहराई: {}
+	Project Settings	प्रोजेक्ट सेटिंग्स
+	Project Settings...	प्रोजेक्ट सेटिंग्स...
+	Project...	प्रोजेक्ट...
+	Project: {}	प्रोजेक्ट: {}
+	Projects	प्रोजेक्ट
+	Property pick whip: drag onto a property	गुण पिक व्हिप: किसी गुण पर खींचें
+	Proportional Grid	आनुपातिक ग्रिड
+	Proportional Lining	आनुपातिक लाइनिंग
+	Proportional Oldstyle	आनुपातिक पुराने शैली के अंक
+	Protected Region	सुरक्षित क्षेत्र
+	Provide Feedback...	प्रतिक्रिया दें...
+	Proxy Use: {}	प्रॉक्सी उपयोग: {}
+	Proxy...	प्रॉक्सी...
+	PS Arbitrary Map	PS मनमाना मानचित्र
+	Pulsed Ripple	स्पंदित तरंग
+	Puppet	पपेट
+	Puppet Advanced Pin Tool	पपेट उन्नत पिन टूल
+	Puppet Bend Pin Tool	पपेट मोड़ पिन टूल
+	Puppet Follow-Through	पपेट फ़ॉलो-थ्रू
+	Puppet Overlap Pin Tool	पपेट ओवरलैप पिन टूल
+	Puppet Position Pin Tool	पपेट स्थिति पिन टूल
+	Puppet Record Options	पपेट रिकॉर्ड विकल्प
+	Puppet Starch Pin Tool	पपेट स्टार्च पिन टूल
+	Purge	साफ़ करें
+	Push All to Comp	सभी को कम्प में पुश करें
+	Quarter	चौथाई
+	Quick Apply...	त्वरित लागू करें...
+	Quit EffectCraft	EffectCraft बंद करें
+	Radial Light Burst	रेडियल प्रकाश विस्फोट
+	Radial Scale Wipe	रेडियल स्केल वाइप
+	Radial Shadow	रेडियल छाया
+	Radial Wipe	रेडियल वाइप
+	Radio Waves	रेडियो तरंगें
+	Rainfall	वर्षा
+	RAM Reserved for Other Applications	अन्य अनुप्रयोगों के लिए आरक्षित RAM
+	Range	श्रेणी
+	Rate Control: {}	दर नियंत्रण: {}
+	Realtime Shadows in Draft	ड्राफ़्ट में रीयलटाइम छाया
+	Rec. 2020	Rec. 2020
+	Recent Animation Presets	हाल के एनिमेशन प्रीसेट
+	Recent Projects Shown	दिखाए गए हाल के प्रोजेक्ट
+	Recent Script Files	हाल की स्क्रिप्ट फ़ाइलें
+	Recently Used	हाल ही में उपयोग किए गए
+	Record Options...	रिकॉर्ड विकल्प...
+	Recording	रिकॉर्डिंग
+	Redo	पुनः करें
+	Reduce Cache Size When System Is Low on Memory	सिस्टम में मेमोरी कम होने पर कैश आकार कम करें
+	Reduce Interlace Flicker	इंटरलेस झिलमिलाहट कम करें
+	Reduce Project	प्रोजेक्ट छोटा करें
+	Reference Frame:	संदर्भ फ़्रेम:
+	Refine Edge Tool	किनारा परिष्कृत टूल
+	Refine Hard Matte	कठोर मैट परिष्कृत करें
+	Refine Soft Matte	मुलायम मैट परिष्कृत करें
+	Region of Interest	रुचि का क्षेत्र
+	Relink Missing Footage...	लापता फ़ुटेज पुनः लिंक करें...
+	Reload Footage	फ़ुटेज पुनः लोड करें
+	Remember Interpretation	व्याख्या याद रखें
+	Remove All	सभी हटाएँ
+	Remove All Masks	सभी मास्क हटाएँ
+	Remove All Text Animators	सभी टेक्स्ट एनिमेटर हटाएँ
+	Remove Color Matting	रंग मैटिंग हटाएँ
+	Remove Expression	एक्सप्रेशन हटाएँ
+	Remove from Favorites	पसंदीदा से हटाएँ
+	Remove Grain	ग्रेन हटाएँ
+	Remove Mask	मास्क हटाएँ
+	Remove Point	बिंदु हटाएँ
+	Remove this object's strokes	इस ऑब्जेक्ट के स्ट्रोक हटाएँ
+	Remove Unused Footage	अप्रयुक्त फ़ुटेज हटाएँ
+	Rename to	इस नाम पर बदलें
+	Render	रेंडर करें
+	Render every n-th pixel	हर n-वाँ पिक्सेल रेंडर करें
+	Render Queue	रेंडर कतार
+	Render Settings...	रेंडर सेटिंग्स...
+	Render: {} ms  •  UI {} fps{}	रेंडर: {} ms  •  UI {} fps{}
+	Renderer:	रेंडरर:
+	Repair	मरम्मत
+	Replace Footage	फ़ुटेज बदलें
+	Replace with Precomposition	प्रीकम्पोज़िशन से बदलें
+	Replaces your preset with this name	इस नाम वाले आपके प्रीसेट को बदलता है
+	Report Missing Frames	लापता फ़्रेम रिपोर्ट करें
+	Request Persistent Storage	स्थायी संग्रहण का अनुरोध करें
+	Rescan Fonts	फ़ॉन्ट पुनः स्कैन करें
+	Reset 3D View	3D दृश्य रीसेट करें
+	Reset Exposure	एक्सपोज़र रीसेट करें
+	Reset Keyboard Shortcuts	कीबोर्ड शॉर्टकट रीसेट करें
+	Reset Labels	लेबल रीसेट करें
+	Reset Mask	मास्क रीसेट करें
+	Reset Material	सामग्री रीसेट करें
+	Reset Preset	प्रीसेट रीसेट करें
+	Reset Settings	सेटिंग्स रीसेट करें
+	Reset to Default	डिफ़ॉल्ट पर रीसेट करें
+	Reset to Saved Layout	सहेजे गए लेआउट पर रीसेट करें
+	Reset Transform	रूपांतरण रीसेट करें
+	Reshape	नया आकार दें
+	Resize floating panel	फ़्लोटिंग पैनल का आकार बदलें
+	Resolution/Down Sample Factor	रिज़ॉल्यूशन/डाउन सैंपल फ़ैक्टर
+	Resolution/Down Sample Factor Popup	रिज़ॉल्यूशन/डाउन सैंपल फ़ैक्टर पॉपअप
+	Resolution:	रेज़ोल्यूशन:
+	Responsive Design — Time	रिस्पॉन्सिव डिज़ाइन — समय
+	Restore Panel Size	पैनल आकार पुनर्स्थापित करें
+	Reveal	दिखाएँ
+	Reveal All Modified Properties	सभी संशोधित गुण दिखाएँ
+	Reveal Composition in Project	प्रोजेक्ट में कम्पोज़िशन दिखाएँ
+	Reveal Expression Errors	एक्सप्रेशन त्रुटियाँ दिखाएँ
+	Reveal Layer in Project Flowchart	प्रोजेक्ट फ़्लोचार्ट में लेयर दिखाएँ
+	Reveal Layer Source in Project	प्रोजेक्ट में लेयर स्रोत दिखाएँ
+	Reveal Logging File	लॉगिंग फ़ाइल दिखाएँ
+	Reveal Material Source in Project	प्रोजेक्ट में सामग्री स्रोत दिखाएँ
+	Reveal Properties with Animation	एनिमेशन वाले गुण दिखाएँ
+	Reveal Properties with Keyframes	कीफ़्रेम वाले गुण दिखाएँ
+	Reverb	गूँज
+	Revert	सहेजे गए संस्करण पर लौटें
+	Revert All	सभी वापस लाएँ
+	RGB	RGB
+	RGB Straight	RGB सीधा
+	RGB Threshold	RGB सीमा
+	Ripple	तरंग
+	Rolling Shutter Repair	रोलिंग शटर मरम्मत
+	Roman Hanging Punctuation	रोमन हैंगिंग विराम चिह्न
+	Rotation (degrees)	घूर्णन (डिग्री)
+	Rotation Tool	घूर्णन टूल
+	Rotation...	घूर्णन...
+	Roto Brush	रोटो ब्रश
+	Roto Brush & Refine Edge	रोटो ब्रश और किनारा परिष्कृत
+	Roto Brush 2.0 and 3.0 use the model chosen here (Version 1.0 always uses the classic engine). Models are open source, downloaded only when you ask, and checked against their published SHA-256.	रोटो ब्रश 2.0 और 3.0 यहाँ चुने गए मॉडल का उपयोग करते हैं (संस्करण 1.0 हमेशा क्लासिक इंजन उपयोग करता है)। मॉडल ओपन सोर्स हैं, केवल आपके कहने पर डाउनलोड होते हैं, और उनके प्रकाशित SHA-256 से जाँचे जाते हैं।
+	Roto Brush Tool	रोटो ब्रश टूल
+	RotoBezier	रोटोबेज़ियर
+	Roughen Edges	किनारे खुरदुरे करें
+	Rounded Rectangle Tool	राउंडेड रेक्टेंगल टूल
+	Rove Across Time	समय के पार घुमाएँ
+	Roving:	रोविंग:
+	RPF Camera Import	RPF कैमरा आयात
+	Ruler zero point	रूलर शून्य बिंदु
+	Ruler zero point (drag to move, double-click to reset)	रूलर शून्य बिंदु (हिलाने के लिए खींचें, रीसेट करने के लिए डबल-क्लिक करें)
+	Rulers	रूलर
+	Run	चलाएँ
+	Run Script File...	स्क्रिप्ट फ़ाइल चलाएँ...
+	Safe Margins	सुरक्षित हाशिये
+	Same As Layer	लेयर के समान
+	Sample Format: {}	नमूना प्रारूप: {}
+	Samples Per Frame	प्रति फ़्रेम नमूने
+	Samples Per Frame:	प्रति फ़्रेम नमूने:
+	Sandstone	बलुआ पत्थर
+	Satin	साटिन
+	Save a Copy As XML...	XML के रूप में प्रति सहेजें...
+	Save a Copy...	एक प्रति सहेजें...
+	Save Animation Preset...	एनिमेशन प्रीसेट सहेजें...
+	Save as New Workspace...	नए कार्यक्षेत्र के रूप में सहेजें...
+	Save as Template...	टेम्पलेट के रूप में सहेजें...
+	Save As...	इस रूप में सहेजें...
+	Save Changes to this Workspace	इस कार्यक्षेत्र में परिवर्तन सहेजें
+	Save Current as Template…	वर्तमान को टेम्पलेट के रूप में सहेजें…
+	Save Current Preview...	वर्तमान पूर्वावलोकन सहेजें...
+	Save Every	प्रत्येक पर सहेजें
+	Save Frame As	फ़्रेम इस रूप में सहेजें
+	Save from #{}	#{} से सहेजें
+	Save Now	अभी सहेजें
+	Save When Starting Render Queue	रेंडर कतार शुरू करते समय सहेजें
+	Saved {}	{} सहेजा गया
+	Scale	पैमाना
+	Scale Wipe	स्केल वाइप
+	Scale X (%)	स्केल X (%)
+	Scale Y (%)	स्केल Y (%)
+	Scale...	स्केल...
+	Scaled Tiles	स्केल की गई टाइलें
+	Scan for Effect Helpers	प्रभाव हेल्पर स्कैन करें
+	Scatter	स्कैटर
+	Scene Edit Detection	दृश्य संपादन पहचान
+	Scene Edit Detection...	दृश्य संपादन पहचान...
+	Scramble	स्क्रेम्बल
+	Screen Color Key	स्क्रीन रंग कुंजी
+	Screen Key	स्क्रीन कुंजी
+	Scribble	स्क्रिबल
+	Script Console	स्क्रिप्ट कंसोल
+	Scripting & Expressions	स्क्रिप्टिंग और एक्सप्रेशन
+	Scripting & Expressions...	स्क्रिप्टिंग और एक्सप्रेशन...
+	Scripting Help...	स्क्रिप्टिंग सहायता...
+	ScriptUI Panel	ScriptUI पैनल
+	Script… (⌘/Ctrl+Enter runs)	स्क्रिप्ट… (⌘/Ctrl+Enter से चलता है)
+	SDTV NTSC	SDTV NTSC
+	SDTV PAL	SDTV PAL
+	Sea Foam	समुद्री झाग
+	Search commands or shortcuts	कमांड या शॉर्टकट खोजें
+	Search effects and presets	प्रभाव और प्रीसेट खोजें
+	Search project	प्रोजेक्ट खोजें
+	Seconds	सेकंड
+	Segment Movie Files	मूवी फ़ाइलें खंडित करें
+	Segment Sequences	अनुक्रम खंडित करें
+	Segment Size	खंड आकार
+	Segmentation Model	विभाजन मॉडल
+	Select	चयन करें
+	Select a command to change its shortcut.	इसका शॉर्टकट बदलने के लिए कोई कमांड चुनें।
+	Select a layer to apply to	लागू करने के लिए कोई लेयर चुनें
+	Select a layer to see its effects	इसके प्रभाव देखने के लिए कोई लेयर चुनें
+	Select a layer to see its properties	इसके गुण देखने के लिए कोई लेयर चुनें
+	Select a layer with a mask or shape path (or the path property), or Puppet pins.	मास्क या आकृति पथ (या पथ गुण), या पपेट पिन वाली लेयर चुनें।
+	Select a text layer	एक टेक्स्ट लेयर चुनें
+	Select an item in the Project panel	प्रोजेक्ट पैनल में कोई आइटम चुनें
+	Select an item to see its details	इसका विवरण देखने के लिए कोई आइटम चुनें
+	Select animated properties to show them in the Graph Editor	ग्राफ़ संपादक में दिखाने के लिए एनिमेटेड गुण चुनें
+	Select Custom Background Color...	कस्टम पृष्ठभूमि रंग चुनें...
+	Select Keyframe Label Group	कीफ़्रेम लेबल समूह चुनें
+	Select Label Group	लेबल समूह चुनें
+	Select the leader pin, then Shift-click the pins that should trail it (hair, cloth, tails)	लीडर पिन चुनें, फिर उन पिनों पर Shift-क्लिक करें जिन्हें इसके पीछे चलना चाहिए (बाल, कपड़ा, पूँछ)
+	Selective Color	चयनात्मक रंग
+	Send Layer Backward	लेयर पीछे भेजें
+	Send Layer to Back	लेयर सबसे पीछे भेजें
+	Sensitivity threshold (0–1, lower finds more)	संवेदनशीलता सीमा (0–1, कम मान अधिक खोजता है)
+	Separate Dimensions	आयाम अलग करें
+	Separate Dimensions (Position)	आयाम अलग करें (स्थिति)
+	Separate Fields	फ़ील्ड अलग करें
+	Sequence Footage	फ़ुटेज अनुक्रमित करें
+	Sequence Layers	लेयर अनुक्रमित करें
+	Sequence Layers...	लेयर अनुक्रमित करें...
+	Serrated Wipe	दाँतेदार वाइप
+	Set Channels	चैनल सेट करें
+	Set First Vertex	पहला शीर्ष सेट करें
+	Set Focus Distance to Layer	फ़ोकस दूरी लेयर पर सेट करें
+	Set Ground Plane and Origin	ग्राउंड समतल और मूल बिंदु सेट करें
+	Set Matte	मैट सेट करें
+	Set Paint Colors to Black and White (D)	पेंट रंग काले और सफ़ेद पर सेट करें (D)
+	Set Poster Time	पोस्टर समय सेट करें
+	Set Proxy	प्रॉक्सी सेट करें
+	Settings Name:	सेटिंग्स नाम:
+	Settings...	सेटिंग्स...
+	Shadow Darkness	छाया का अंधेरा
+	Shadow Diffusion	छाया प्रसार
+	Shadow/Highlight	छाया/हाइलाइट
+	Shape Layer	आकृति लेयर
+	Shape…	आकृति…
+	Share View Options	दृश्य विकल्प साझा करें
+	Shatter	बिखरना
+	Shift Channels	चैनल शिफ़्ट करें
+	Show 32 bpc Effects Only	केवल 32 bpc प्रभाव दिखाएँ
+	Show 3D Reference Axes	3D संदर्भ अक्ष दिखाएँ
+	Show All Video	सभी वीडियो दिखाएँ
+	Show Animation Presets	एनिमेशन प्रीसेट दिखाएँ
+	Show Channel and Color Management Settings	चैनल और रंग प्रबंधन सेटिंग्स दिखाएँ
+	Show Effects for All Color Depths	सभी रंग गहराइयों के लिए प्रभाव दिखाएँ
+	Show Expression Error Banner	एक्सप्रेशन त्रुटि बैनर दिखाएँ
+	Show Font Names in English	फ़ॉन्ट के नाम अंग्रेज़ी में दिखाएँ
+	Show Font Preview	फ़ॉन्ट पूर्वावलोकन दिखाएँ
+	Show GPU Accelerated Effects Only	केवल GPU त्वरित प्रभाव दिखाएँ
+	Show Guides	गाइड दिखाएँ
+	Show Home Screen When Launching	लॉन्च करते समय होम स्क्रीन दिखाएँ
+	Show Home Screen When Opening a Project	प्रोजेक्ट खोलते समय होम स्क्रीन दिखाएँ
+	Show Internal Wireframes	आंतरिक वायरफ़्रेम दिखाएँ
+	Show Layer Controls	लेयर नियंत्रण दिखाएँ
+	Show Layer Name	लेयर नाम दिखाएँ
+	Show me	मुझे दिखाएँ
+	Show mesh	मेश दिखाएँ
+	Show Reference Graph	संदर्भ ग्राफ़ दिखाएँ
+	Show Rendering Progress in Info Panel and Flowchart	जानकारी पैनल और फ़्लोचार्ट में रेंडरिंग प्रगति दिखाएँ
+	Show Rulers	रूलर दिखाएँ
+	Show Snapshot (hold)	स्नैपशॉट दिखाएँ (दबाए रखें)
+	Show Source Name	स्रोत नाम दिखाएँ
+	Show Transform Box when multiple keys are selected	एकाधिक कुंजियाँ चयनित होने पर रूपांतरण बॉक्स दिखाएँ
+	Shutter Angle	शटर कोण
+	Shutter Angle:	शटर कोण:
+	Shutter Phase	शटर चरण
+	Shutter Phase:	शटर चरण:
+	Shy	शर्मीला (Shy)
+	Side	बगल
+	Side: Color	बगल: रंग
+	Silhouette Alpha	सिल्हूट अल्फ़ा
+	Silhouette Luma	सिल्हूट ल्यूमा
+	Simple Choker	सरल चोकर
+	Simulate Output	आउटपुट सिमुलेट करें
+	Simulation	सिमुलेशन
+	Single Composition	एकल कम्पोज़िशन
+	Single-line Composer	एकल-पंक्ति कंपोज़र
+	SIZE	आकार
+	Skip	छोड़ें
+	Skipped {} dropped file(s) without a local path. Use File ▸ Import ▸ File…	स्थानीय पथ के बिना {} छोड़ी गई फ़ाइलें छोड़ दी गईं। फ़ाइल ▸ आयात करें ▸ फ़ाइल… का उपयोग करें…
+	Skipped {} more file(s) while a dialog is open; import them again after it	संवाद खुला होने के कारण {} और फ़ाइलें छोड़ी गईं; इसके बाद उन्हें पुनः आयात करें
+	Slant	तिरछा
+	Slider Control	स्लाइडर नियंत्रण
+	Small Caps	छोटे बड़े अक्षर
+	Small Screen	छोटी स्क्रीन
+	Smear	स्मीयर
+	Smooth	स्मूद
+	Smoother	स्मूदर
+	Smoothing	स्मूथिंग
+	Snap (key drags snap to the current time and other keys)	स्नैप (कुंजी खींचना वर्तमान समय और अन्य कुंजियों से स्नैप होता है)
+	Snap to Grid	ग्रिड से स्नैप करें
+	Snap to Guides	गाइड से स्नैप करें
+	Snapping	स्नैपिंग
+	Snapping options	स्नैपिंग विकल्प
+	Snapshot	स्नैपशॉट
+	Snapshot taken	स्नैपशॉट लिया गया
+	Snowfall	हिमपात
+	Software Rendering	सॉफ़्टवेयर रेंडरिंग
+	Solid Composite	सॉलिड कम्पोज़िट
+	Solid Settings	सॉलिड सेटिंग्स
+	Solid...	ठोस...
+	Solid…	सॉलिड…
+	Solo	सोलो
+	Solo Supported Properties	सोलो समर्थित गुण
+	Solo Switches: {}	सोलो स्विच: {}
+	Some parts of this project cannot be imported exactly (left out or changed):	इस प्रोजेक्ट के कुछ हिस्से ठीक से आयात नहीं किए जा सकते (छोड़ दिए गए या बदले गए):
+	Sort by {}	{} के अनुसार क्रमबद्ध करें
+	Sort by {}, {}	{}, {} के अनुसार क्रमबद्ध करें
+	Source code on GitHub	GitHub पर स्रोत कोड
+	Source Composite	स्रोत कम्पोज़िट
+	Source Name	स्रोत नाम
+	South Asian and Middle Eastern	दक्षिण एशियाई और मध्य पूर्वी
+	Spatial Interpolation:	स्थानिक प्रक्षेप:
+	Spatial Path	स्थानिक पथ
+	Speed (%)	गति (%)
+	Speed:	गति:
+	Sphere	गोला
+	Sphere Wrap	गोला रैप
+	Spherize	गोलाकार बनाएँ
+	Spill Suppressor	स्पिल दमनकारी
+	Split and Precompose	विभाजित करें और प्रीकम्पोज़ करें
+	Split Layer	लेयर विभाजित करें
+	Split Layers	लेयर विभाजित करें
+	Split Warp	विभाजन वार्प
+	Split with New Locked Viewer	नए लॉक दर्शक के साथ विभाजित करें
+	Square Pixels	वर्गाकार पिक्सेल
+	sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (डिफ़ॉल्ट)
+	Stabilize Motion	मोशन स्थिर करें
+	Standard Ligatures	मानक संयुक्ताक्षर
+	Star Tool	तारा टूल
+	Starfield	तारामंडल
+	Start (s)	प्रारंभ (से.)
+	Start Capture	कैप्चर शुरू करें
+	Start from a ready-made project. Opening a template makes an untitled copy.	बने-बनाए प्रोजेक्ट से शुरू करें। टेम्पलेट खोलने पर एक अनाम प्रति बनती है।
+	Start Timecode	प्रारंभ टाइमकोड
+	Start Timecode:	प्रारंभ टाइमकोड:
+	Start: {}   Duration: {}	प्रारंभ: {}   अवधि: {}
+	Startup & Repair	स्टार्टअप और मरम्मत
+	Startup & Repair...	स्टार्टअप और मरम्मत...
+	Stencil Alpha	स्टेंसिल अल्फ़ा
+	Stencil Luma	स्टेंसिल ल्यूमा
+	Step {} of {}: {}	चरण {} / {}: {}
+	steps	चरण
+	Stereo 3D Controls	स्टीरियो 3D नियंत्रण
+	Stereo Mixer	स्टीरियो मिक्सर
+	Still Duration	स्थिर अवधि
+	Still Duration (seconds)	स्थिर अवधि (सेकंड)
+	Still Footage	स्थिर फ़ुटेज
+	Still...	स्थिर...
+	Stop Tracking	ट्रैकिंग रोकें
+	Stop {} at {}°	{}° पर स्टॉप {}
+	Stored in: {}	यहाँ संग्रहीत: {}
+	Stored, but not used by EffectCraft yet	संग्रहीत, पर अभी EffectCraft द्वारा उपयोग नहीं किया गया
+	Straight	सीधा
+	Stretch Factor:	खिंचाव कारक:
+	Strobe Light	स्ट्रोब लाइट
+	Stroke Color: Brightness	स्ट्रोक रंग: चमक
+	Stroke Color: Hue	स्ट्रोक रंग: रंगत
+	Stroke Color: Opacity	स्ट्रोक रंग: अपारदर्शिता
+	Stroke Color: RGB	स्ट्रोक रंग: RGB
+	Stroke Color: Saturation	स्ट्रोक रंग: संतृप्ति
+	Stroke order	स्ट्रोक क्रम
+	Stroke Over Fill	भरण के ऊपर स्ट्रोक
+	Stroke Width	स्ट्रोक चौड़ाई
+	Stroke width presets	स्ट्रोक चौड़ाई प्रीसेट
+	Stylistic Alternates	शैलीगत विकल्प
+	Stylistic Sets	शैलीगत सेट
+	Subdivisions	उपविभाग
+	Subpixel Positioning	सबपिक्सेल स्थिति
+	Subscript / Inferior	सबस्क्रिप्ट / निम्न
+	Superscript / Superior	सुपरस्क्रिप्ट / उच्च
+	Surface Fibers	सतह के रेशे
+	Surface Spotlight	सतह स्पॉटलाइट
+	Swap Colors	रंग बदलें
+	Swap Paint Colors (X)	पेंट रंग बदलें (X)
+	Switch 3D View	3D दृश्य बदलें
+	Switch to Last 3D View	अंतिम 3D दृश्य पर जाएँ
+	Switch View Layout	दृश्य लेआउट बदलें
+	Switches	स्विच
+	Switches Affect Nested Comps	स्विच नेस्टेड कम्प को प्रभावित करते हैं
+	Sync with System	सिस्टम के साथ सिंक करें
+	Synchronize Time of All Related Items	सभी संबंधित आइटम का समय सिंक्रनाइज़ करें
+	Syntax Highlighting	सिंटैक्स हाइलाइटिंग
+	System Compatibility Report...	सिस्टम संगतता रिपोर्ट...
+	System Default	सिस्टम डिफ़ॉल्ट
+	Tabular Lining	सारणीबद्ध लाइनिंग अंक
+	Tabular Oldstyle	सारणीबद्ध पुराने शैली के अंक
+	Take Snapshot	स्नैपशॉट लें
+	Template name	टेम्पलेट नाम
+	template name	टेम्पलेट नाम
+	Template Project	टेम्पलेट प्रोजेक्ट
+	Template: {}\n{}	टेम्पलेट: {}\n{}
+	Templates	टेम्पलेट
+	Temporal Blend	कालिक ब्लेंड
+	Temporal Graph	कालिक ग्राफ़
+	Temporal Interpolation:	कालिक प्रक्षेप:
+	Temporal Motion Blur	कालिक मोशन ब्लर
+	Temporal Path	कालिक पथ
+	Text Animation	टेक्स्ट एनिमेशन
+	Text Animation Presets	टेक्स्ट एनिमेशन प्रीसेट
+	Text direction	टेक्स्ट दिशा
+	Text Engine	टेक्स्ट इंजन
+	Texturize	बनावट दें
+	The Media Browser is not available here (use File ▸ Import)	मीडिया ब्राउज़र यहाँ उपलब्ध नहीं है (फ़ाइल ▸ आयात करें का उपयोग करें)
+	The OpenEXR layer shown in red, green, blue and alpha	लाल, हरे, नीले और अल्फ़ा में दिखाई गई OpenEXR लेयर
+	The render queue is empty.	रेंडर कतार खाली है।
+	These adjacent keyframes cannot interpolate because their stop counts differ.	ये आसन्न कीफ़्रेम प्रक्षेप नहीं कर सकते क्योंकि उनकी स्टॉप संख्या अलग है।
+	Third	तीसरा
+	This change will create a new solid for this layer.	यह परिवर्तन इस लेयर के लिए एक नया सॉलिड बनाएगा।
+	This ScriptUI panel has closed	यह ScriptUI पैनल बंद हो गया है
+	Threshold	सीमा
+	Threshold (%)	सीमा (%)
+	Tile Grid	टाइल ग्रिड
+	Time Difference	समय अंतर
+	Time Displacement	समय विस्थापन
+	Time display style	समय प्रदर्शन शैली
+	Time field (empty: automatic)	समय फ़ील्ड (खाली: स्वतः)
+	Time Span	समयावधि
+	Time Stretch...	समय विस्तार...
+	Time Stretch…	समय विस्तार…
+	Time-Reverse Keyframes	कीफ़्रेम समय-उलटें
+	Time-Reverse Layer	लेयर समय-उलटें
+	Time:	समय:
+	Time: {}	समय: {}
+	Timewarp	टाइमवार्प
+	Title-safe	शीर्षक-सुरक्षित
+	Title/Action Safe	शीर्षक/क्रिया सुरक्षित
+	Title/action safe	शीर्षक/क्रिया सुरक्षित
+	Titling Alternates	शीर्षक विकल्प
+	Toggle Hold Keyframe	होल्ड कीफ़्रेम टॉगल करें
+	Toggle Mask and Shape Path Visibility	मास्क और आकृति पथ दृश्यता टॉगल करें
+	Toggle Switches / Modes	स्विच / मोड टॉगल करें
+	Toggle Transparency Grid	पारदर्शिता ग्रिड टॉगल करें
+	Tolerance (pixels)	सहनशीलता (पिक्सेल)
+	Tone	टोन
+	Tone map	टोन मानचित्र
+	Tool Creates Mask	टूल मास्क बनाता है
+	Tool Creates Shape	टूल आकृति बनाता है
+	Tools	उपकरण
+	Torus	टोरस
+	Total Offset	कुल ऑफ़सेट
+	Track	ट्रैक
+	Track Camera	कैमरा ट्रैक करें
+	Track Mask	मास्क ट्रैक करें
+	Track Mask:	मास्क ट्रैक करें:
+	Track Matte	ट्रैक मैट
+	Track Matte pick whip: drag onto a layer	ट्रैक मैट पिक व्हिप: किसी लेयर पर खींचें
+	Track Motion	मोशन ट्रैक करें
+	Track Name	ट्रैक नाम
+	Track Name:	ट्रैक नाम:
+	track point	ट्रैक बिंदु
+	Track this Property	इस गुण को ट्रैक करें
+	Track Type:	ट्रैक प्रकार:
+	Tracked Shape Matte	ट्रैक की गई आकृति मैट
+	Tracker	ट्रैकर
+	Tracking In	ट्रैकिंग इन
+	Trained models are available in the desktop app; the browser uses the classic engine.	प्रशिक्षित मॉडल डेस्कटॉप ऐप में उपलब्ध हैं; ब्राउज़र क्लासिक इंजन का उपयोग करता है।
+	Transition	ट्रांज़िशन
+	Transparency grid	पारदर्शिता ग्रिड
+	Trim Comp to Work Area	कम्प को कार्य क्षेत्र तक ट्रिम करें
+	Tritone	Tritone
+	Try another name or folder.	कोई अन्य नाम या फ़ोल्डर आज़माएँ।
+	Turbulent Displace	अशांत विस्थापन
+	Turbulent Noise	अशांत शोर
+	Tutorial complete	ट्यूटोरियल पूर्ण
+	Twirl	घुमाव
+	Twirl (Legacy)	घुमाव (विरासत)
+	Twist Wipe	ट्विस्ट वाइप
+	Two-Node Camera	दो-नोड कैमरा
+	Two-Point Bend	दो-बिंदु मोड़
+	Type	टाइप करें
+	Type a command or effect…	कमांड या प्रभाव टाइप करें…
+	Type...	टाइप...
+	UHDTV (Rec. 2020)	UHDTV (Rec. 2020)
+	UI Scale	UI स्केल
+	Unable to solve camera	कैमरा हल करने में असमर्थ
+	UNC paths (\\\\server\\share)	UNC पथ (\\\\server\\share)
+	Undock Panel	पैनल अनडॉक करें
+	Undocked Panels	अनडॉक किए गए पैनल
+	Unfreeze	अनफ़्रीज़ करें
+	Ungroup Shapes	आकृतियाँ असमूहित करें
+	Unlink {}	{} को अनलिंक करें
+	Unlock All Layers	सभी लेयर्स अनलॉक करें
+	Unlock All Masks	सभी मास्क अनलॉक करें
+	Unmult	Unmult
+	Unmute Keyframes	कीफ़्रेम अनम्यूट करें
+	Update Markers From Source	स्रोत से मार्कर अपडेट करें
+	Upper Field First	ऊपरी फ़ील्ड पहले
+	URL:	URL:
+	Use Current Time	वर्तमान समय उपयोग करें
+	Use Dimensions From	आयाम यहाँ से उपयोग करें
+	Use Display Color Management	प्रदर्शन रंग प्रबंधन उपयोग करें
+	Use Draft Deformation	ड्राफ़्ट विरूपण उपयोग करें
+	Use Gradients	ग्रेडिएंट उपयोग करें
+	Use In-Window Menu Bar on macOS	macOS पर इन-विंडो मेनू बार उपयोग करें
+	Use Label Color for Layer Handles and Paths	लेयर हैंडल और पथों के लिए लेबल रंग उपयोग करें
+	Use Label Color for Related Tabs	संबंधित टैब के लिए लेबल रंग उपयोग करें
+	Use Source File Timecode	स्रोत फ़ाइल टाइमकोड उपयोग करें
+	Use System Color Picker	सिस्टम रंग चयनकर्ता उपयोग करें
+	Use the sRGB curve (ignore Gamma)	sRGB वक्र उपयोग करें (गामा अनदेखा करें)
+	Use this option to place the currently selected layers together into a new intermediate composition.	वर्तमान में चयनित लेयर को एक साथ एक नए मध्यवर्ती कम्पोज़िशन में रखने के लिए इस विकल्प का उपयोग करें।
+	used once	एक बार उपयोग किया गया
+	used {} times	{} बार उपयोग किया गया
+	User Presets	उपयोगकर्ता प्रीसेट
+	Utility	उपयोगिता
+	Vanishing Point (.vpe)...	वैनिशिंग पॉइंट (.vpe)...
+	Variable Font Axes	परिवर्तनीय फ़ॉन्ट अक्ष
+	Variable fonts only	केवल परिवर्तनीय फ़ॉन्ट
+	Variable Radial Blur	परिवर्तनीय रेडियल ब्लर
+	Vector Blur	वेक्टर ब्लर
+	Vegas	Vegas
+	Venetian Blinds	वेनिशियन ब्लाइंड्स
+	Vertical ruler	ऊर्ध्वाधर रूलर
+	Video Codec: {}	वीडियो कोडेक: {}
+	Video Device	वीडियो डिवाइस
+	Video Limiter	वीडियो लिमिटर
+	Video Output During Playback	प्लेबैक के दौरान वीडियो आउटपुट
+	Video preview is off (Preview panel): audio only	वीडियो पूर्वावलोकन बंद है (पूर्वावलोकन पैनल): केवल ऑडियो
+	Video preview off: audio only	वीडियो पूर्वावलोकन बंद: केवल ऑडियो
+	Video rendering and effects	वीडियो रेंडरिंग और प्रभाव
+	Video Scopes	वीडियो स्कोप
+	Video start (ISO date-time, hh:mm:ss, timecode; empty: file date)	वीडियो प्रारंभ (ISO दिनांक-समय, hh:mm:ss, टाइमकोड; खाली: फ़ाइल दिनांक)
+	Video...	वीडियो...
+	View	दृश्य
+	View Options...	दृश्य विकल्प...
+	View:	व्यू:
+	Viewer controls	दर्शक नियंत्रण
+	Viewer Zoom Quality	दर्शक ज़ूम गुणवत्ता
+	Views:	दृश्य:
+	Vignette	विनेट
+	Visible Keyframes on All Layers	सभी लेयर पर दृश्यमान कीफ़्रेम
+	Visible Keyframes on Selected Layers	चयनित लेयर पर दृश्यमान कीफ़्रेम
+	VR	VR
+	VR Blur	VR ब्लर
+	VR Chromatic Aberrations	VR रंगीन विपथन
+	VR Color Gradients	VR रंग ग्रेडिएंट
+	VR Comp Editor	VR कम्प संपादक
+	VR Converter	VR कनवर्टर
+	VR De-Noise	VR डी-नॉइज़
+	VR Digital Glitch	VR डिजिटल ग्लिच
+	VR Environments	VR पर्यावरण
+	VR Fractal Noise	VR फ़्रैक्टल शोर
+	VR Glow	VR चमक
+	VR Plane to Sphere	VR समतल से गोला
+	VR Rotate Sphere	VR गोला घुमाएँ
+	VR Sharpen	VR शार्पन
+	VR Sphere to Plane	VR गोले से समतल
+	Waiting to solve	हल होने की प्रतीक्षा है
+	Warn User When Executing Files	फ़ाइलें निष्पादित करते समय उपयोगकर्ता को चेतावनी दें
+	Warp Dissolve	वार्प डिज़ॉल्व
+	Warp Stabilizer	वार्प स्टेबलाइज़र
+	Warp Stabilizer VFX	वार्प स्टेबलाइज़र VFX
+	Watch Folder...	फ़ोल्डर देखें...
+	Water Ripples	पानी की तरंगें
+	Wave Warp	तरंग वार्प
+	Wave World	तरंग संसार
+	Waveform	वेवफ़ॉर्म
+	Welcome to EffectCraft	EffectCraft में आपका स्वागत है
+	Wiggler	विगलर
+	Wiggly	विगली
+	Window Graphics	विंडो ग्राफ़िक्स
+	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.	विंडो ग्राफ़िक्स अगले लॉन्च से लागू होता है। यदि विंडो खुलते समय ग्राफ़िक्स ड्राइवर EffectCraft को रोकता है, तो अगला लॉन्च OpenGL पर स्विच हो जाता है।
+	Wireframe	वायरफ़्रेम
+	With Layered Comp	लेयर्ड कम्प के साथ
+	Word Wrap	वर्ड रैप
+	Work Area	कार्य क्षेत्र
+	Working gamma	कार्य गामा
+	Working space	कार्य स्थान
+	Woven Threads	बुने हुए धागे
+	Write-on	राइट-ऑन
+	Writes Final Cut Pro XML (.xml), which Premiere Pro opens with File ▸ Import. Native .prproj files are not written.	Final Cut Pro XML (.xml) लिखता है, जिसे Premiere Pro फ़ाइल ▸ आयात करें से खोलता है। नेटिव .prproj फ़ाइलें नहीं लिखी जातीं।
+	X and Y	X और Y
+	X only	केवल X
+	Y only	केवल Y
+	Yesterday	कल
+	You can undo this.	आप इसे पूर्ववत कर सकते हैं।
+	You can't undo this.	आप इसे पूर्ववत नहीं कर सकते।
+	Your recent files will show here	आपकी हाल की फ़ाइलें यहाँ दिखेंगी
+	{} contributors · {} commits	{} योगदानकर्ता · {} कमिट
+	{} day ago	{} दिन पहले
+	{} days ago	{} दिन पहले
+	{} hour ago	{} घंटे पहले
+	{} hours ago	{} घंटे पहले
+	{} minute ago	{} मिनट पहले
+	{} minutes ago	{} मिनट पहले
+	{} x {}, {}MB per 8bpc frame	{} x {}, {}MB प्रति 8bpc फ़्रेम
+	{} — coming soon	{} — जल्द आ रहा है
+	{} — double-click to open, {}-click to reveal	{} — खोलने के लिए डबल-क्लिक करें, दिखाने के लिए {}-क्लिक करें
+	{}: {} left out or changed	{}: {} छोड़ दिए गए या बदले गए
+	… and {} more	… और {} अधिक
+	⌘/Ctrl-drag a pin to record its motion	इसकी गति रिकॉर्ड करने के लिए पिन को ⌘/Ctrl-खींचें
+	▣ {}	▣ {}
+	⚠ {} is used by:	⚠ {} इसके द्वारा उपयोग किया जाता है:

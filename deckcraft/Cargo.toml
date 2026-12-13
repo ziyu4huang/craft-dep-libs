@@ -1,0 +1,422 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "apps/*", "xtask"]
+default-members = ["crates/*", "apps/deckcraft", "apps/deckcraft-cli"]
+
+[workspace.package]
+version = "0.20.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+rust-version = "1.95"
+repository = "https://github.com/storytold/deckcraft"
+
+[workspace.dependencies]
+# OPC part-name primitives and package reader/writer.
+craft-opc = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "0.1.0" }
+# Compound File Binary directory reads (password-protected deck detection).
+craft-cfb = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "0.1.0" }
+# Bounded XML reader and writer primitives.
+craft-xml = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "0.1.0" }
+# DrawingML colours, themes, charts, tables and text (craft-libs#778, #792).
+craft-drawingml = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "0.1.0" }
+# PresentationML PPTX/POTX/PPSX reader and writer (craft-libs#778).
+craft-pptx = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "0.1.0" }
+# Shared MCP stdio framing and protocol constants (craft-libs#778).
+craft-mcp-server = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "0.1.0" }
+# internal
+deckcraft-geom = { path = "crates/geom" }
+deckcraft-color = { path = "crates/color" }
+deckcraft-model = { path = "crates/model" }
+deckcraft-fonts = { path = "crates/fonts" }
+deckcraft-text = { path = "crates/text" }
+deckcraft-render = { path = "crates/render" }
+deckcraft-pdf = { path = "crates/pdf" }
+deckcraft-pptx = { path = "crates/pptx" }
+deckcraft-ppt = { path = "crates/ppt" }
+deckcraft-format = { path = "crates/format" }
+deckcraft-anim = { path = "crates/anim" }
+deckcraft-engine = { path = "crates/engine" }
+deckcraft-mcp = { path = "crates/mcp" }
+deckcraft-ui-egui = { path = "crates/ui-egui" }
+deckcraft-media = { path = "crates/media" }
+
+# foundation
+kurbo = { version = "0.13", features = ["serde"] }
+thiserror = "2"
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+log = "0.4"
+proptest = "1"
+rayon = "1"
+unicode-bidi = "0.3"
+unicode-segmentation = "1"
+unicode-linebreak = "0.1"
+# Base features are wasm-safe (`std` only). The non-wasm `clock` feature is requested
+# per-crate for targets that read the local clock (see crates/text).
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+
+# text / rendering / formats
+skrifa = "0.47"
+harfrust = "0.13"
+vello_cpu = "0.2"
+vello_common = { version = "0.2", default-features = false }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "tiff", "bmp"] }
+# Base64 for command payloads (engine); base64_compat keeps the legacy lenient decoder. Same rev as craft-deckcraft-format.
+craft-mime = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+# craft-media, craft-audio and craft-video share types and stay on one rev.
+# The .deckcraft package layer (identity, manifest, member names, bounded reads); crates/format maps the presentation onto it.
+craft-deckcraft-format = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+craft-rtf = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+craft-media = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0", default-features = false }
+craft-audio = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0", default-features = false, features = ["opus-decode"] }
+# H.264, HEVC, VP9 and AV1 decoders.
+craft-video = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0", default-features = false, features = ["h264-decode", "hevc-decode", "vp9-decode", "av1-decode", "threads"] }
+# WMF, EMF and EMF+ reader.
+craft-metafile = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+craft-pdf = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0", default-features = false, features = ["write", "write-simple-text"] }
+# craft-update: app-specific pretend versions apply to startup and manual checks.
+craft-update = { git = "https://github.com/storytold/craft-libs", version = "=0.1.0", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", features = ["ui"] }
+craft-ui = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+# The framework runtime's host: the app's identity, its window services, its key overrides and the theme mode
+# the framework's components draw in.
+craft-host = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+craft-keymap = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+craft-theme = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+craft-window = { git = "https://github.com/storytold/craft-libs", rev = "8fa4db64a9bb943520259ea95331a303ba788f21", version = "=0.1.0" }
+i_overlay = "9"
+quick-xml = "0.41"
+zip = { version = "3", default-features = false, features = ["deflate"] }
+miniz_oxide = { version = "0.9", default-features = false, features = ["with-alloc"] }
+
+# ui
+egui = { version = "0.37", default-features = false }
+egui_extras = { version = "0.37", default-features = false }
+eframe = { version = "0.37", default-features = false }
+egui_kittest = "0.37"
+web-time = "1.1"
+rfd = "0.17"
+arboard = { version = "3.6", default-features = false }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+cognitive_complexity = "deny"
+too_many_arguments = "deny"
+wildcard_imports = "deny"
+dbg_macro = "warn"
+todo = "warn"
+type_complexity = "allow"
+self_named_constructors = "allow"
+large_enum_variant = "allow"
+result_large_err = "allow"
+
+# Line tables keep file and line in panics and backtraces; full debug info
+# for every test binary and dependency would multiply the target dir size.
+# The test profile inherits both settings.
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 16
+debug = 0
+
+[patch.crates-io]
+hayro = { path = "../craft-libs/vendor/hayro" } # unified-deps vendored fork pin
+hayro-cmap = { path = "../craft-libs/vendor/hayro-cmap" } # unified-deps vendored fork pin
+hayro-interpret = { path = "../craft-libs/vendor/hayro-interpret" } # unified-deps vendored fork pin
+hayro-jbig2 = { path = "../craft-libs/vendor/hayro-jbig2" } # unified-deps vendored fork pin
+hayro-postscript = { path = "../craft-libs/vendor/hayro-postscript" } # unified-deps vendored fork pin
+hayro-syntax = { path = "../craft-libs/vendor/hayro-syntax" } # unified-deps vendored fork pin
+linesweeper = { path = "../craft-libs/vendor/linesweeper" } # unified-deps vendored fork pin
+vello_common = { path = "../craft-libs/vendor/vello_common" } # unified-deps vendored fork pin
+vello_cpu = { path = "../craft-libs/vendor/vello_cpu" } # unified-deps vendored fork pin
+krilla = { path = "../craft-libs/vendor/krilla" } # unified-deps vendored fork pin
+ecolor = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+emath = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+epaint = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+epaint_default_fonts = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+egui = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+egui-winit = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+egui-wgpu = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+egui_glow = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+egui_extras = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+egui_kittest = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+eframe = { git = "https://github.com/storytold/egui.git", rev = "c4550042e06a4bb43b2c453464b21e247e295dff" }
+winit = { git = "https://github.com/storytold/winit.git", rev = "3fd7ae64762f82a73b78bd24f453f82c4291067d" }
+
+
+# ==== unified-deps patch layer (generated by scripts/gen-patch.sh) ====
+# Unifies all craft-libs crates onto the local checkout at ../craft-libs
+# and pins the egui/winit forks to the revs that checkout expects,
+# regardless of what revs upstream pins. Regenerate with:
+#   scripts/gen-patch.sh <app>
+[patch."https://github.com/storytold/craft-libs"]
+craft-aaf = { path = "../craft-libs/crates/aaf" }
+craft-aep = { path = "../craft-libs/crates/aep" }
+craft-affinity = { path = "../craft-libs/crates/affinity" }
+craft-ai-core = { path = "../craft-libs/crates/ai-core" }
+craft-ai = { path = "../craft-libs/crates/ai" }
+craft-android-res = { path = "../craft-libs/crates/android-res" }
+craft-anicraft-format = { path = "../craft-libs/crates/anicraft-format" }
+craft-appkit = { path = "../craft-libs/crates/appkit" }
+craft-asr = { path = "../craft-libs/crates/asr" }
+craft-assuan = { path = "../craft-libs/crates/assuan" }
+craft-atomic = { path = "../craft-libs/crates/atomic" }
+craft-audio-dsp = { path = "../craft-libs/crates/audio-dsp" }
+craft-audio = { path = "../craft-libs/crates/audio" }
+craft-automation = { path = "../craft-libs/crates/automation" }
+craft-avid-media-composer = { path = "../craft-libs/crates/avid-media-composer" }
+craft-behavior = { path = "../craft-libs/crates/behavior" }
+craft-ber = { path = "../craft-libs/crates/ber" }
+craft-browse = { path = "../craft-libs/crates/browse" }
+craft-captions = { path = "../craft-libs/crates/captions" }
+craft-cdr = { path = "../craft-libs/crates/cdr" }
+craft-cfb = { path = "../craft-libs/crates/cfb" }
+craft-cloud-local = { path = "../craft-libs/crates/cloud-local" }
+craft-cloud-ui = { path = "../craft-libs/crates/cloud-ui" }
+craft-cloud = { path = "../craft-libs/crates/cloud" }
+craft-cms = { path = "../craft-libs/crates/cms" }
+craft-codepage = { path = "../craft-libs/crates/codepage" }
+craft-color-transform = { path = "../craft-libs/crates/color-transform" }
+craft-color-ui = { path = "../craft-libs/crates/color-ui" }
+craft-color = { path = "../craft-libs/crates/color" }
+craft-control-protocol = { path = "../craft-libs/crates/control-protocol" }
+craft-control = { path = "../craft-libs/crates/control" }
+craft = { path = "../craft-libs/crates/craft" }
+craft-crop-geom = { path = "../craft-libs/crates/crop-geom" }
+craft-crs = { path = "../craft-libs/crates/crs" }
+craft-crw = { path = "../craft-libs/crates/crw" }
+craft-csv = { path = "../craft-libs/crates/csv" }
+craft-dav = { path = "../craft-libs/crates/dav" }
+craft-dds = { path = "../craft-libs/crates/dds" }
+craft-deckcraft-format = { path = "../craft-libs/crates/deckcraft-format" }
+craft-design-lint = { path = "../craft-libs/crates/design-lint" }
+craft-designcraft-format = { path = "../craft-libs/crates/designcraft-format" }
+craft-develop-model = { path = "../craft-libs/crates/develop-model" }
+craft-develop = { path = "../craft-libs/crates/develop" }
+craft-dex = { path = "../craft-libs/crates/dex" }
+craft-dialogs = { path = "../craft-libs/crates/dialogs" }
+craft-doc-binary = { path = "../craft-libs/crates/doc-binary" }
+craft-doc = { path = "../craft-libs/crates/doc" }
+craft-docpath = { path = "../craft-libs/crates/docpath" }
+craft-document-bundle = { path = "../craft-libs/crates/document-bundle" }
+craft-docx = { path = "../craft-libs/crates/docx" }
+craft-dpx = { path = "../craft-libs/crates/dpx" }
+craft-draw = { path = "../craft-libs/crates/draw" }
+craft-drawingml = { path = "../craft-libs/crates/drawingml" }
+craft-dwg = { path = "../craft-libs/crates/dwg" }
+craft-dxf = { path = "../craft-libs/crates/dxf" }
+craft-ease = { path = "../craft-libs/crates/ease" }
+craft-ecproj-format = { path = "../craft-libs/crates/ecproj-format" }
+craft-elf = { path = "../craft-libs/crates/elf" }
+craft-eps = { path = "../craft-libs/crates/eps" }
+craft-epub = { path = "../craft-libs/crates/epub" }
+craft-esign = { path = "../craft-libs/crates/esign" }
+craft-evm = { path = "../craft-libs/crates/evm" }
+craft-ews = { path = "../craft-libs/crates/ews" }
+craft-exr = { path = "../craft-libs/crates/exr" }
+craft-fcproj-format = { path = "../craft-libs/crates/fcproj-format" }
+feature-root = { path = "../craft-libs/crates/feature-root" }
+craft-fig = { path = "../craft-libs/crates/fig" }
+craft-figcraft-format = { path = "../craft-libs/crates/figcraft-format" }
+craft-figma-rest = { path = "../craft-libs/crates/figma-rest" }
+craft-file-formats = { path = "../craft-libs/crates/file-formats" }
+craft-file-import = { path = "../craft-libs/crates/file-import" }
+craft-flags = { path = "../craft-libs/crates/flags" }
+craft-flow = { path = "../craft-libs/crates/flow" }
+craft-font-catalog = { path = "../craft-libs/crates/font-catalog" }
+craft-font-manager = { path = "../craft-libs/crates/font-manager" }
+craft-font-os-windows = { path = "../craft-libs/crates/font-os-windows" }
+craft-font-store = { path = "../craft-libs/crates/font-store" }
+craft-font-subset = { path = "../craft-libs/crates/font-subset" }
+craft-fonts-build = { path = "../craft-libs/crates/fonts-build" }
+craft-format = { path = "../craft-libs/crates/format" }
+craft-frame = { path = "../craft-libs/crates/frame" }
+craft-gainmap = { path = "../craft-libs/crates/gainmap" }
+craft-gcode = { path = "../craft-libs/crates/gcode" }
+craft-geom = { path = "../craft-libs/crates/geom" }
+craft-gif = { path = "../craft-libs/crates/gif" }
+craft-gpu-device = { path = "../craft-libs/crates/gpu-device" }
+craft-gpu-null = { path = "../craft-libs/crates/gpu-null" }
+craft-gpu-providers = { path = "../craft-libs/crates/gpu-providers" }
+craft-gpu-wgpu = { path = "../craft-libs/crates/gpu-wgpu" }
+craft-gpu-yuv = { path = "../craft-libs/crates/gpu-yuv" }
+craft-gpu = { path = "../craft-libs/crates/gpu" }
+craft-gridcraft-format = { path = "../craft-libs/crates/gridcraft-format" }
+craft-gzip = { path = "../craft-libs/crates/gzip" }
+craft-har = { path = "../craft-libs/crates/har" }
+craft-hdr = { path = "../craft-libs/crates/hdr" }
+craft-heif = { path = "../craft-libs/crates/heif" }
+craft-host = { path = "../craft-libs/crates/host" }
+craft-html = { path = "../craft-libs/crates/html" }
+craft-http-url = { path = "../craft-libs/crates/http-url" }
+craft-i18n-build = { path = "../craft-libs/crates/i18n-build" }
+craft-i18n = { path = "../craft-libs/crates/i18n" }
+craft-ical = { path = "../craft-libs/crates/ical" }
+craft-idml = { path = "../craft-libs/crates/idml" }
+craft-image-codecs = { path = "../craft-libs/crates/image-codecs" }
+craft-imaging = { path = "../craft-libs/crates/imaging" }
+craft-indd = { path = "../craft-libs/crates/indd" }
+craft-ipc = { path = "../craft-libs/crates/ipc" }
+craft-ipp = { path = "../craft-libs/crates/ipp" }
+craft-java-class = { path = "../craft-libs/crates/java-class" }
+craft-jmap = { path = "../craft-libs/crates/jmap" }
+craft-jpeg = { path = "../craft-libs/crates/jpeg" }
+craft-jsonc = { path = "../craft-libs/crates/jsonc" }
+craft-jsonrpc = { path = "../craft-libs/crates/jsonrpc" }
+craft-jxl = { path = "../craft-libs/crates/jxl" }
+craft-keymap = { path = "../craft-libs/crates/keymap" }
+craft-kiwi = { path = "../craft-libs/crates/kiwi" }
+craft-kra = { path = "../craft-libs/crates/kra" }
+craft-latex = { path = "../craft-libs/crates/latex" }
+craft-layers = { path = "../craft-libs/crates/layers" }
+craft-lottie = { path = "../craft-libs/crates/lottie" }
+craft-macho = { path = "../craft-libs/crates/macho" }
+craft-markdown = { path = "../craft-libs/crates/markdown" }
+craft-material-graph = { path = "../craft-libs/crates/material-graph" }
+craft-materialx = { path = "../craft-libs/crates/materialx" }
+craft-math = { path = "../craft-libs/crates/math" }
+craft-mcmat = { path = "../craft-libs/crates/mcmat" }
+craft-mcp-server = { path = "../craft-libs/crates/mcp-server" }
+craft-mcp = { path = "../craft-libs/crates/mcp" }
+craft-media-catalog = { path = "../craft-libs/crates/media-catalog" }
+craft-media-source = { path = "../craft-libs/crates/media-source" }
+craft-media-testkit = { path = "../craft-libs/crates/media-testkit" }
+craft-media = { path = "../craft-libs/crates/media" }
+craft-menu = { path = "../craft-libs/crates/menu" }
+craft-mesh-ops = { path = "../craft-libs/crates/mesh-ops" }
+craft-mesh = { path = "../craft-libs/crates/mesh" }
+craft-metadata = { path = "../craft-libs/crates/metadata" }
+craft-metafile = { path = "../craft-libs/crates/metafile" }
+craft-midi = { path = "../craft-libs/crates/midi" }
+craft-mime = { path = "../craft-libs/crates/mime" }
+craft-nest = { path = "../craft-libs/crates/nest" }
+craft-nightly = { path = "../craft-libs/crates/nightly" }
+craft-odf = { path = "../craft-libs/crates/odf" }
+craft-ods = { path = "../craft-libs/crates/ods" }
+craft-offcrypto = { path = "../craft-libs/crates/offcrypto" }
+craft-opc = { path = "../craft-libs/crates/opc" }
+craft-openpgp = { path = "../craft-libs/crates/openpgp" }
+craft-ora = { path = "../craft-libs/crates/ora" }
+craft-pages = { path = "../craft-libs/crates/pages" }
+craft-palette = { path = "../craft-libs/crates/palette" }
+craft-pathops = { path = "../craft-libs/crates/pathops" }
+craft-pbr = { path = "../craft-libs/crates/pbr" }
+craft-pcap = { path = "../craft-libs/crates/pcap" }
+craft-pcraft-bundle = { path = "../craft-libs/crates/pcraft-bundle" }
+craft-pcraft-format = { path = "../craft-libs/crates/pcraft-format" }
+craft-pdf = { path = "../craft-libs/crates/pdf" }
+craft-pdn = { path = "../craft-libs/crates/pdn" }
+craft-pe = { path = "../craft-libs/crates/pe" }
+craft-penpot = { path = "../craft-libs/crates/penpot" }
+craft-pkcs7 = { path = "../craft-libs/crates/pkcs7" }
+craft-plate-test = { path = "../craft-libs/crates/plate-test" }
+craft-platform = { path = "../craft-libs/crates/platform" }
+craft-plist = { path = "../craft-libs/crates/plist" }
+craft-plotter = { path = "../craft-libs/crates/plotter" }
+craft-png = { path = "../craft-libs/crates/png" }
+craft-ppt-binary = { path = "../craft-libs/crates/ppt-binary" }
+craft-pptx = { path = "../craft-libs/crates/pptx" }
+craft-prc = { path = "../craft-libs/crates/prc" }
+craft-prepress = { path = "../craft-libs/crates/prepress" }
+craft-press-print = { path = "../craft-libs/crates/press-print" }
+craft-print = { path = "../craft-libs/crates/print" }
+craft-proof = { path = "../craft-libs/crates/proof" }
+craft-proto = { path = "../craft-libs/crates/proto" }
+craft-prproj = { path = "../craft-libs/crates/prproj" }
+craft-ps = { path = "../craft-libs/crates/ps" }
+craft-psd = { path = "../craft-libs/crates/psd" }
+craft-pst = { path = "../craft-libs/crates/pst" }
+craft-quit = { path = "../craft-libs/crates/quit" }
+craft-raster-codecs = { path = "../craft-libs/crates/raster-codecs" }
+craft-raster3d = { path = "../craft-libs/crates/raster3d" }
+craft-raw = { path = "../craft-libs/crates/raw" }
+craft-render-parity = { path = "../craft-libs/crates/render-parity" }
+craft-review = { path = "../craft-libs/crates/review" }
+craft-rtf = { path = "../craft-libs/crates/rtf" }
+craft-sbs = { path = "../craft-libs/crates/sbs" }
+craft-scopes = { path = "../craft-libs/crates/scopes" }
+craft-score = { path = "../craft-libs/crates/score" }
+craft-scraft-format = { path = "../craft-libs/crates/scraft-format" }
+craft-settings = { path = "../craft-libs/crates/settings" }
+craft-sf2 = { path = "../craft-libs/crates/sf2" }
+craft-shared-vec = { path = "../craft-libs/crates/shared-vec" }
+craft-sheet = { path = "../craft-libs/crates/sheet" }
+craft-shx = { path = "../craft-libs/crates/shx" }
+craft-silhouette-studio = { path = "../craft-libs/crates/silhouette-studio" }
+craft-sketch = { path = "../craft-libs/crates/sketch" }
+craft-smime = { path = "../craft-libs/crates/smime" }
+craft-snappy = { path = "../craft-libs/crates/snappy" }
+craft-sniff = { path = "../craft-libs/crates/sniff" }
+craft-sourcemap = { path = "../craft-libs/crates/sourcemap" }
+craft-sqlite = { path = "../craft-libs/crates/sqlite" }
+craft-ssip = { path = "../craft-libs/crates/ssip" }
+craft-stencilcraft-document = { path = "../craft-libs/crates/stencilcraft-document" }
+craft-stencilcraft-format = { path = "../craft-libs/crates/stencilcraft-format" }
+story-render = { path = "../craft-libs/crates/story-render" }
+craft-stream-codecs = { path = "../craft-libs/crates/stream-codecs" }
+craft-suite-account = { path = "../craft-libs/crates/suite-account" }
+craft-svg-paths = { path = "../craft-libs/crates/svg-paths" }
+craft-svg = { path = "../craft-libs/crates/svg" }
+craft-table = { path = "../craft-libs/crates/table" }
+craft-tablet = { path = "../craft-libs/crates/tablet" }
+craft-tar = { path = "../craft-libs/crates/tar" }
+craft-tcraft = { path = "../craft-libs/crates/tcraft" }
+craft-testkit = { path = "../craft-libs/crates/testkit" }
+craft-text = { path = "../craft-libs/crates/text" }
+craft-texture = { path = "../craft-libs/crates/texture" }
+craft-tga = { path = "../craft-libs/crates/tga" }
+craft-theme-editor = { path = "../craft-libs/crates/theme-editor" }
+craft-theme-store = { path = "../craft-libs/crates/theme-store" }
+craft-theme = { path = "../craft-libs/crates/theme" }
+craft-tiff = { path = "../craft-libs/crates/tiff" }
+craft-time = { path = "../craft-libs/crates/time" }
+craft-timeline = { path = "../craft-libs/crates/timeline" }
+craft-trace = { path = "../craft-libs/crates/trace" }
+craft-tracked = { path = "../craft-libs/crates/tracked" }
+craft-ui-bench = { path = "../craft-libs/crates/ui-bench" }
+craft-ui-canvas = { path = "../craft-libs/crates/ui-canvas" }
+craft-ui-contract = { path = "../craft-libs/crates/ui-contract" }
+craft-ui-gallery = { path = "../craft-libs/crates/ui-gallery" }
+craft-ui-macros = { path = "../craft-libs/crates/ui-macros" }
+craft-ui-panels = { path = "../craft-libs/crates/ui-panels" }
+craft-ui-patterns = { path = "../craft-libs/crates/ui-patterns" }
+craft-ui-shell = { path = "../craft-libs/crates/ui-shell" }
+craft-ui-test-kit = { path = "../craft-libs/crates/ui-test-kit" }
+craft-ui-widgets = { path = "../craft-libs/crates/ui-widgets" }
+craft-ui = { path = "../craft-libs/crates/ui" }
+craft-update = { path = "../craft-libs/crates/update" }
+craft-usd = { path = "../craft-libs/crates/usd" }
+craft-vcard = { path = "../craft-libs/crates/vcard" }
+craft-vectorcraft-format = { path = "../craft-libs/crates/vectorcraft-format" }
+craft-vectordrawable = { path = "../craft-libs/crates/vectordrawable" }
+craft-video = { path = "../craft-libs/crates/video" }
+craft-wasm = { path = "../craft-libs/crates/wasm" }
+craft-wayland = { path = "../craft-libs/crates/wayland" }
+craft-web-api = { path = "../craft-libs/crates/web-api" }
+craft-web-host = { path = "../craft-libs/crates/web-host" }
+craft-webp = { path = "../craft-libs/crates/webp" }
+craft-win32 = { path = "../craft-libs/crates/win32" }
+craft-window = { path = "../craft-libs/crates/window" }
+craft-wordmodel = { path = "../craft-libs/crates/wordmodel" }
+craft-xcf = { path = "../craft-libs/crates/xcf" }
+craft-xfa = { path = "../craft-libs/crates/xfa" }
+craft-xfdf = { path = "../craft-libs/crates/xfdf" }
+craft-xfl = { path = "../craft-libs/crates/xfl" }
+craft-xls = { path = "../craft-libs/crates/xls" }
+craft-xlsx = { path = "../craft-libs/crates/xlsx" }
+craft-xml = { path = "../craft-libs/crates/xml" }
+craft-xtask = { path = "../craft-libs/crates/xtask" }
+craft-y4m = { path = "../craft-libs/crates/y4m" }
+craft-zip = { path = "../craft-libs/crates/zip" }
+[patch."https://github.com/storytold/harfbuzz.git"]
+harfbuzz-subset-sys = { path = "../vendor/harfbuzz/rust/harfbuzz-subset-sys" }
+# ==== end unified-deps patch layer ====

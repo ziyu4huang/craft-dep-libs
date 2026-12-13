@@ -1,0 +1,189 @@
+# Čeština (cs) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	O aplikaci StencilCraft
+	Action	Akce
+	Add Anchor Points	Přidat kotevní body
+	All Artwork Above	Veškerou kresbu výše
+	All Text Objects	Všechny textové objekty
+	All on Same Layers	Vše ve stejných vrstvách
+	Apply Last Effect	Použít poslední efekt
+	Auto Spell Check	Automatická kontrola pravopisu
+	Bevel	Zkosený
+	Blank	Prázdné
+	Blank Document Presets ({count})	Předvolby prázdných dokumentů ({count})
+	Bleed	Spadávka
+	Brush	Štětec
+	Character Spacing	Proložení znaků
+	Clean Up…	Vyčistit…
+	Clipping Masks	Ořezové masky
+	Close Path	Uzavřít cestu
+	Concentric	Soustřednost
+	Contiguous	Souvislé
+	Contour	Kontura
+	Convert Anchor Point	Převést kotevní bod
+	Copyright Symbol	Symbol copyrightu
+	Create Outlines	Převést na křivky
+	Create Trim Marks	Vytvořit značky ořezu
+	Crop Image	Oříznout obraz
+	Custom…	Vlastní…
+	Delete Point	Odstranit bod
+	Delete Preset	Odstranit přednastavení
+	Design File Compatibility	Kompatibilita souborů návrhů
+	Despeckle	Odstranit skvrny
+	Distribute spacing	Rozmístit mezery
+	Document Setup…	Nastavení dokumentu…
+	Documentation	Dokumentace
+	Edit Clipping Path	Upravit ořezovou cestu
+	Edit Custom Dictionary…	Upravit vlastní slovník…
+	Edit Selection…	Upravit výběr…
+	Envelope Options…	Možnosti obálky…
+	Erase…	Gumovat…
+	Exclude	Vyloučit
+	Expand Appearance	Rozložit vzhled
+	Expand Shape	Rozložit tvar
+	Expand…	Rozložit…
+	Export As PNG…	Exportovat jako PNG…
+	Export As SVG…	Exportovat jako SVG…
+	Export Selection…	Exportovat výběr…
+	Fill & Stroke	Výplň a tah
+	Fill Color	Barva výplně
+	Filters	Filtry
+	Find Font…	Najít písmo…
+	Find and Replace…	Najít a nahradit…
+	Fisheye	Rybí oko
+	Fit to Page	Přizpůsobit stránce
+	Flag	Vlajka
+	Font Family	Rodina písma
+	Font Family & Style	Rodina a řez písma
+	Font Family, Style & Size	Rodina, řez a velikost písma
+	Free Distort	Volná deformace
+	Freehand	Od ruky
+	Gap	Mezera
+	Graphic Style	Grafický styl
+	Graphic Styles	Grafické styly
+	Greyscale	Stupně šedi
+	Grid spacing	Rozteč rastru
+	Group name	Název skupiny
+	History…	Historie…
+	Horizontal & Vertical Align Center	Vodorovně a svisle zarovnat na střed
+	Horizontal Distribute Center	Vodorovně rozmístit středy
+	Horizontal Distribute Left	Vodorovně rozmístit levé okraje
+	Horizontal Distribute Right	Vodorovně rozmístit pravé okraje
+	Horizontal Distribute Space	Vodorovně rozmístit mezery
+	Image Trace	Vektorizace obrazu
+	Image Trace…	Vektorizace obrazu…
+	Image…	Obraz…
+	Increment angle	Přírůstek úhlu
+	Inverse	Invertovat výběr
+	Lasso Select	Výběr lasem
+	Library…	Knihovna…
+	Line Spacing	Řádkování
+	Make Compound Path	Vytvořit složenou cestu
+	Make Guides	Vytvořit vodítka
+	Make and Expand	Vytvořit a rozložit
+	Make with Mesh…	Vytvořit sítí…
+	Make with Top Object	Vytvořit horním objektem
+	Merge…	Sloučit…
+	Minus Back	Odečíst zadní
+	Minus Front	Odečíst přední
+	Move…	Přesunout…
+	New from Template…	Nový ze šablony…
+	Next Object Above	Další objekt nad
+	Next Object Below	Další objekt pod
+	No Fill	Bez výplně
+	No Recent Documents	Žádné nedávné dokumenty
+	Normal Screen Mode	Normální režim obrazovky
+	Objects	Objekty
+	Offset Path…	Odsadit cestu…
+	Offset…	Posun…
+	Open Paths	Otevřené cesty
+	Open folder	Otevřít složku
+	Ornaments	Ornamenty
+	Other Layers	Ostatní vrstvy
+	Outline Stroke	Převést tah na obrys
+	Outline view	Zobrazení obrysů
+	Page Setup	Vzhled stránky
+	Page width	Šířka stránky
+	Paste in Back	Vložit dozadu
+	Paste in Front	Vložit dopředu
+	Paste in Place	Vložit na místo
+	Paste without Formatting	Vložit bez formátování
+	Perpendicular	Kolmá
+	Pixel Preview	Náhled obrazových bodů
+	Place…	Umístit…
+	Presentation Mode	Režim prezentace
+	Preset Details	Podrobnosti předvolby
+	Print Preview	Náhled tisku
+	Print resolution	Rozlišení tisku
+	Quit	Ukončit
+	Rasterize…	Rastrovat…
+	Recent ({count})	Nedávné ({count})
+	Recent Fonts	Nedávná písma
+	Recolor	Přebarvit
+	Recolor Artwork	Přebarvit kresbu
+	Registered Trademark Symbol	Symbol registrované ochranné známky
+	Registration Marks	Soutiskové značky
+	Release	Uvolnit
+	Release Compound Path	Uvolnit složenou cestu
+	Release Guides	Uvolnit vodítka
+	Reset Bounding Box	Obnovit ohraničovací rámeček
+	Reset Rotate View	Obnovit otočení zobrazení
+	Reset Workspace	Obnovit pracovní prostor
+	Reset with Warp…	Obnovit pokřivením…
+	Reverse Path Direction	Obrátit směr cesty
+	Rotate 180°	Otočit o 180°
+	Rotate 90° Clockwise	Otočit o 90° doprava
+	Rotate View	Otočení zobrazení
+	Rotate view	Otočit zobrazení
+	Rotate…	Otočit…
+	Row	Řádek
+	Same	Stejné
+	Save as PDF…	Uložit jako PDF…
+	Scale…	Změnit velikost…
+	Selections	Výběry
+	Sentence case	Velké první písmeno věty
+	Shear	Zkosit
+	Shear…	Zkosit…
+	Show Hidden Characters	Zobrazit skryté znaky
+	Sides	Počet stran
+	Smart Punctuation…	Inteligentní interpunkce…
+	Smooth	Hladký
+	Snap to Point	Přichytávat k bodům
+	Solid fill	Plná výplň
+	Spelling…	Pravopis…
+	Spiral	Spirála
+	Split Into Grid…	Rozdělit do mřížky…
+	Start Recording	Zahájit nahrávání
+	Start angle	Počáteční úhel
+	Stray Points	Osamocené body
+	Stroke Weight	Tloušťka tahu
+	Text Fill Color	Barva výplně textu
+	Text Stroke Color	Barva tahu textu
+	Text size	Velikost textu
+	Title Case	Velká Počáteční Písmena
+	Trace	Vektorizovat
+	Transform Again	Transformovat znovu
+	Transform Each…	Transformovat jednotlivě…
+	Trim View	Oříznuté zobrazení
+	Tutorials	Výukové materiály
+	Type on a Path	Text na cestě
+	Unite	Sjednotit
+	Unlock All	Odemknout vše
+	Update Selection	Aktualizovat výběr
+	Variation	Variace
+	Vertical Distribute Bottom	Svisle rozmístit dolní okraje
+	Vertical Distribute Center	Svisle rozmístit středy
+	Vertical Distribute Space	Svisle rozmístit mezery
+	Vertical Distribute Top	Svisle rozmístit horní okraje
+	Zoom to Selection	Zvětšit na výběr

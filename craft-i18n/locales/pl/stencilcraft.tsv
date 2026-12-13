@@ -1,0 +1,182 @@
+# Polski (pl) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	O programie StencilCraft
+	Action	Akcja
+	Add Anchor Points	Dodaj punkty kontrolne
+	All Artwork Above	Całą kompozycję powyżej
+	All Text Objects	Wszystkie obiekty tekstowe
+	All on Same Layers	Wszystko na tych samych warstwach
+	Apply Last Effect	Zastosuj ostatni efekt
+	Auto Spell Check	Automatyczne sprawdzanie pisowni
+	Bevel	Ścięte
+	Blank	Pusty
+	Blank Document Presets ({count})	Ustawienia wstępne pustych dokumentów ({count})
+	Bleed	Spad
+	Brush	Pędzel
+	Character Spacing	Odstępy między znakami
+	Clean Up…	Oczyść…
+	Clipping Masks	Maski przycinające
+	Close Path	Zamknij ścieżkę
+	Contiguous	Sąsiadujące
+	Contour	Kontur
+	Convert Anchor Point	Konwertuj punkt kontrolny
+	Copyright Symbol	Symbol praw autorskich
+	Count	Licznik
+	Create Outlines	Utwórz kontury
+	Create Trim Marks	Utwórz znaczniki przycięcia
+	Crop Image	Kadruj obraz
+	Delete Point	Usuń punkt
+	Delete Preset	Usuń ustawienie
+	Design File Compatibility	Zgodność plików projektowych
+	Despeckle	Usuń plamki
+	Distribute spacing	Rozłóż odstępy
+	Document Setup…	Ustawienia dokumentu…
+	Documentation	Dokumentacja
+	Edit Clipping Path	Edytuj ścieżkę przycinającą
+	Edit Custom Dictionary…	Edytuj słownik użytkownika…
+	Edit Selection…	Edytuj zaznaczenie…
+	Envelope Options…	Opcje koperty…
+	Erase…	Wymaż…
+	Exclude	Wyklucz
+	Expand Appearance	Rozszerz wygląd
+	Expand Shape	Rozszerz kształt
+	Expand…	Rozszerz…
+	Export As PNG…	Eksportuj jako PNG…
+	Export As SVG…	Eksportuj jako SVG…
+	Export Selection…	Eksportuj zaznaczenie…
+	Fill & Stroke	Wypełnienie i obrys
+	Fill Color	Kolor wypełnienia
+	Find Font…	Znajdź czcionkę…
+	Find and Replace…	Znajdź i zamień…
+	Fisheye	Rybie oko
+	Fit to Page	Dopasuj do strony
+	Flag	Flaga
+	Font Family	Rodzina czcionek
+	Font Family & Style	Rodzina i styl czcionki
+	Font Family, Style & Size	Rodzina, styl i rozmiar czcionki
+	Free Distort	Swobodne zniekształcanie
+	Gap	Odstęp
+	Graphic Style	Styl graficzny
+	Graphic Styles	Style graficzne
+	Greek	Grecki
+	Greyscale	Skala szarości
+	Group name	Nazwa grupy
+	History…	Historia…
+	Horizontal & Vertical Align Center	Wyrównaj do środka w poziomie i pionie
+	Horizontal Distribute Center	Rozmieść poziomo według środków
+	Horizontal Distribute Left	Rozmieść poziomo według lewych krawędzi
+	Horizontal Distribute Right	Rozmieść poziomo według prawych krawędzi
+	Horizontal Distribute Space	Rozmieść odstępy poziomo
+	Image Trace	Obrys obrazu
+	Image Trace…	Obrys obrazu…
+	Image…	Obraz…
+	Inverse	Odwróć zaznaczenie
+	Lasso Select	Zaznaczanie lassem
+	Library…	Biblioteka…
+	Line Spacing	Interlinia
+	Make Compound Path	Utwórz ścieżkę złożoną
+	Make Guides	Utwórz linie pomocnicze
+	Make and Expand	Utwórz i rozszerz
+	Make with Mesh…	Utwórz z siatką…
+	Make with Top Object	Utwórz z obiektem wierzchnim
+	Merge…	Scal…
+	Minus Back	Odejmij tył
+	Minus Front	Odejmij przód
+	Move…	Przesuń…
+	New from Template…	Nowy z szablonu…
+	Next Object Above	Następny obiekt powyżej
+	Next Object Below	Następny obiekt poniżej
+	No Fill	Brak wypełnienia
+	No Recent Documents	Brak ostatnich dokumentów
+	Normal Screen Mode	Normalny tryb ekranu
+	Objects	Obiekty
+	Offset Path…	Odsuń ścieżkę…
+	Offset…	Przesunięcie…
+	Open Paths	Otwarte ścieżki
+	Open folder	Otwórz folder
+	Ornaments	Ornamenty
+	Other Layers	Pozostałe warstwy
+	Outline Stroke	Obrys konturu
+	Outline view	Widok konturów
+	Page Setup	Ustawienia strony
+	Page width	Szerokość strony
+	Paste in Back	Wklej pod spód
+	Paste in Front	Wklej na wierzch
+	Paste in Place	Wklej w miejscu
+	Paste without Formatting	Wklej bez formatowania
+	Pixel Preview	Podgląd pikseli
+	Place…	Umieść…
+	Presentation Mode	Tryb prezentacji
+	Preset Details	Szczegóły ustawienia wstępnego
+	Print Preview	Podgląd wydruku
+	Print resolution	Rozdzielczość wydruku
+	Quit	Zakończ
+	Rasterize…	Rasteryzuj…
+	Recent ({count})	Ostatnie ({count})
+	Recent Fonts	Ostatnie czcionki
+	Recolor	Zmień kolory
+	Recolor Artwork	Zmień kolory kompozycji
+	Registered Trademark Symbol	Symbol zastrzeżonego znaku towarowego
+	Registration Marks	Znaczniki pasowania
+	Release	Uwolnij
+	Release Compound Path	Uwolnij ścieżkę złożoną
+	Release Guides	Uwolnij linie pomocnicze
+	Reset Bounding Box	Resetuj obwiednię
+	Reset Rotate View	Resetuj obrót widoku
+	Reset Workspace	Resetuj obszar roboczy
+	Reset with Warp…	Resetuj z wypaczeniem…
+	Reverse Path Direction	Odwróć kierunek ścieżki
+	Rotate 180°	Obróć o 180°
+	Rotate 90° Clockwise	Obróć o 90° w prawo
+	Rotate View	Obróć widok
+	Rotate view	Obróć widok
+	Rotate…	Obróć…
+	Row	Wiersz
+	Same	Taki sam
+	Save as PDF…	Zapisz jako PDF…
+	Scale…	Skaluj…
+	Selections	Zaznaczenia
+	Sentence case	Jak w zdaniu
+	Shear	Pochyl
+	Shear…	Pochyl…
+	Show Hidden Characters	Pokaż ukryte znaki
+	Sides	Boki
+	Smart Punctuation…	Inteligentna interpunkcja…
+	Smooth	Gładki
+	Snap to Point	Przyciągaj do punktów
+	Solid fill	Wypełnienie pełne
+	Spelling…	Pisownia…
+	Spiral	Spirala
+	Split Into Grid…	Podziel na siatkę…
+	Start Recording	Rozpocznij nagrywanie
+	Stray Points	Zbłąkane punkty
+	Stroke Weight	Grubość obrysu
+	Text Fill Color	Kolor wypełnienia tekstu
+	Text Stroke Color	Kolor obrysu tekstu
+	Text size	Rozmiar tekstu
+	Title Case	Jak W Tytule
+	Trace	Obrysuj
+	Transform Again	Przekształć ponownie
+	Transform Each…	Przekształć każdy…
+	Trim View	Widok przycięty
+	Tutorials	Samouczki
+	Type on a Path	Tekst na ścieżce
+	Unite	Połącz
+	Unlock All	Odblokuj wszystko
+	Update Selection	Aktualizuj zaznaczenie
+	Vertical Distribute Bottom	Rozmieść pionowo według dolnych krawędzi
+	Vertical Distribute Center	Rozmieść pionowo według środków
+	Vertical Distribute Space	Rozmieść odstępy pionowo
+	Vertical Distribute Top	Rozmieść pionowo według górnych krawędzi
+	Zoom to Selection	Powiększaj do zaznaczenia

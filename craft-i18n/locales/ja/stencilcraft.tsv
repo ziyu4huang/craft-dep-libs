@@ -1,0 +1,187 @@
+# 日本語 (ja) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	StencilCraft について
+	Action	アクション
+	Add Anchor Points	アンカーポイントの追加
+	All Artwork Above	前面のすべてのアートワーク
+	All Text Objects	すべてのテキストオブジェクト
+	All on Same Layers	同じレイヤー上のすべて
+	Apply Last Effect	前回の効果を適用
+	Auto Spell Check	自動スペルチェック
+	Bevel	ベベル
+	Blank	空白
+	Blank Document Presets ({count})	空白ドキュメントのプリセット（{count}）
+	Bleed	裁ち落とし
+	Brush	ブラシ
+	Brush size	ブラシサイズ
+	Character Spacing	文字間隔
+	Clean Up…	余分なポイントを削除…
+	Clipping Masks	クリッピングマスク
+	Close Path	パスを閉じる
+	Contiguous	隣接
+	Contour	輪郭
+	Convert Anchor Point	アンカーポイントの切り替え
+	Copyright Symbol	著作権記号
+	Create Outlines	アウトラインを作成
+	Create Trim Marks	トリムマークを作成
+	Crop Image	画像の切り抜き
+	Custom…	カスタム…
+	Delete Point	ポイントを削除
+	Delete Preset	プリセットを削除
+	Design File Compatibility	デザインファイルの互換性
+	Despeckle	ダスト除去
+	Discard changes	変更を破棄
+	Distribute Horizontally	水平方向に均等配置
+	Distribute Vertically	垂直方向に均等配置
+	Distribute spacing	間隔を均等に配置
+	Document Setup…	ドキュメント設定…
+	Documentation	ドキュメント
+	Edit Clipping Path	クリッピングパスを編集
+	Edit Custom Dictionary…	カスタム辞書を編集…
+	Edit Selection…	選択範囲を編集…
+	Envelope Options…	エンベロープオプション…
+	Erase…	消去…
+	Exclude	中マド
+	Expand Appearance	アピアランスを分割
+	Expand Shape	シェイプを拡張
+	Expand…	分割・拡張…
+	Export As PNG…	PNG として書き出し…
+	Export As SVG…	SVG として書き出し…
+	Export Selection…	選択範囲を書き出し…
+	Fill & Stroke	塗りと線
+	Fill Color	カラー (塗り)
+	Filters	フィルター
+	Find Font…	フォントの検索と置換…
+	Find and Replace…	検索と置換…
+	Fisheye	魚眼
+	Flag	旗
+	Font Family	フォントファミリー
+	Font Family & Style	フォントファミリー (スタイル)
+	Font Family, Style & Size	フォントファミリー (スタイルとサイズ)
+	Free Distort	自由変形
+	Graphic Style	グラフィックスタイル
+	Graphic Styles	グラフィックスタイル
+	Greyscale	グレースケール
+	Group name	グループ名
+	History…	履歴…
+	Horizontal & Vertical Align Center	水平方向および垂直方向中央に整列
+	Horizontal Distribute Center	水平方向中央に分布
+	Horizontal Distribute Left	水平方向左に分布
+	Horizontal Distribute Right	水平方向右に分布
+	Horizontal Distribute Space	水平方向等間隔に分布
+	Image Trace	画像トレース
+	Image Trace…	画像トレース…
+	Image…	画像…
+	Inner	内側
+	Inverse	選択範囲を反転
+	Lasso Select	なげなわ選択
+	Library…	ライブラリ…
+	Line Spacing	行間
+	Make Compound Path	複合パスを作成
+	Make Guides	ガイドを作成
+	Make and Expand	作成して拡張
+	Make with Mesh…	メッシュで作成…
+	Make with Top Object	最前面のオブジェクトで作成
+	Merge…	結合…
+	Minus Back	背面オブジェクトで型抜き
+	Minus Front	前面オブジェクトで型抜き
+	Move…	移動…
+	New from Template…	テンプレートから新規…
+	Next Object Above	前面のオブジェクト
+	Next Object Below	背面のオブジェクト
+	No Fill	塗りつぶしなし
+	No Recent Documents	最近使用したドキュメントはありません
+	Normal Screen Mode	標準スクリーンモード
+	Objects	オブジェクト
+	Offset Path…	パスのオフセット…
+	Offset…	オフセット…
+	Open Paths	オープンパス
+	Ornaments	装飾記号
+	Other Layers	その他のレイヤー
+	Outline Stroke	パスのアウトライン
+	Outline view	アウトライン表示
+	Page Setup	ページ設定
+	Page width	ページ幅
+	Paste in Back	背面へペースト
+	Paste in Front	前面へペースト
+	Paste in Place	同じ位置にペースト
+	Paste without Formatting	書式なしでペースト
+	Perpendicular	垂直距離
+	Pixel Preview	ピクセルプレビュー
+	Place…	配置…
+	Presentation Mode	プレゼンテーションモード
+	Preset Details	プリセットの詳細
+	Print Preview	プリントプレビュー
+	Print resolution	印刷解像度
+	Quit	終了
+	Rasterize…	ラスタライズ…
+	Recent ({count})	最近使用した項目（{count}）
+	Recent Fonts	最近使用したフォント
+	Recolor	再配色
+	Recolor Artwork	アートワークを再配色
+	Registered Trademark Symbol	登録商標記号
+	Registration Marks	見当合わせマーク
+	Release	解除
+	Release Compound Path	複合パスを解除
+	Release Guides	ガイドを解除
+	Replicate	レプリケート
+	Reset Bounding Box	バウンディングボックスのリセット
+	Reset Rotate View	ビューを回転の初期化
+	Reset Workspace	ワークスペースをリセット
+	Reset with Warp…	ワープでリセット…
+	Reverse Path Direction	パスの方向反転
+	Rotate 180°	180°回転
+	Rotate 90° Clockwise	時計回りに 90°回転
+	Rotate View	ビューを回転
+	Rotate view	表示を回転
+	Rotate…	回転…
+	Row	行
+	Same	共通
+	Save as PDF…	PDF として保存…
+	Scale…	拡大・縮小…
+	Selections	選択範囲
+	Sentence case	文頭のみ大文字
+	Shear	シアー
+	Shear…	シアー…
+	Show Hidden Characters	制御文字を表示
+	Sides	辺の数
+	Smart Punctuation…	欧文用字形の自動置換…
+	Smooth	スムーズ
+	Snap to Point	ポイントにスナップ
+	Solid fill	単色の塗りつぶし
+	Spelling…	スペルチェック…
+	Spiral	スパイラル
+	Split Into Grid…	グリッドに分割…
+	Start Recording	記録を開始
+	Stencil	ステンシル
+	Stray Points	余分なポイント
+	Stroke Weight	線幅
+	Text Fill Color	テキストカラー (塗り)
+	Text Stroke Color	テキストカラー (線)
+	Text size	文字サイズ
+	Title Case	単語の先頭のみ大文字
+	Trace	トレース
+	Transform Again	変形の繰り返し
+	Transform Each…	個別に変形…
+	Trim View	トリミング表示
+	Tutorials	チュートリアル
+	Type on a Path	パス上文字オプション
+	Unite	合体
+	Unlock All	すべてをロック解除
+	Update Selection	選択範囲を更新
+	Vertical Distribute Bottom	垂直方向下に分布
+	Vertical Distribute Center	垂直方向中央に分布
+	Vertical Distribute Space	垂直方向等間隔に分布
+	Vertical Distribute Top	垂直方向上に分布
+	Zoom to Selection	選択範囲にズーム

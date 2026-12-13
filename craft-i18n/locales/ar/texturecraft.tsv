@@ -1,0 +1,1056 @@
+# العربية (ar) interface catalog for TextureCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	"{layer}" can't be filled: select a paint layer or a layer's mask	"{layer}" لا يمكن تعبئتها: حدد طبقة رسم أو قناع طبقة
+	"{layer}" has no paint yet: the filter changes what you paint on it.	لا يوجد رسم على "{layer}" بعد: يغيّر المرشح ما ترسمه عليها.
+	0 turns autosave off. Copies go to {folder}	0 يعطل الحفظ التلقائي. تُحفظ النُسخ في {folder}
+	1 effect	تأثير واحد
+	2D view only	عرض ثنائي الأبعاد فقط
+	32 bits (float)	32 بت (فاصلة عائمة)
+	3D mesh	مجسم ثلاثي الأبعاد
+	3D MESH	مجسم ثلاثي الأبعاد
+	3D meshes	مجسمات ثلاثية الأبعاد
+	3D texture painting: layers, masks, smart materials, mesh map baking and export.	رسم الخامات ثلاثية الأبعاد: طبقات، أقنعة، مواد ذكية، خبز خرائط المجسم والتصدير.
+	3D view only	عرض ثلاثي الأبعاد فقط
+	3D/2D views	عرض 3D/2D
+	A click fills what is under it; a dragged rectangle fills what it selects as it grows	النقرة تملأ ما تحتها، والمستطيل المسحوب يملأ ما يحدده أثناء اتساعه
+	A folder blends its children (pass-through). Set per-channel opacity in the layer rows.	المجلد يدمج عناصره الفرعية (تمرير مباشر). حدد عتامة كل قناة في صفوف الطبقات.
+	A layout named {name} already exists. Replace it?	يوجد تخطيط باسم {name} بالفعل. هل تريد استبداله؟
+	a missing layer	طبقة مفقودة
+	About TextureCraft	حول TextureCraft
+	About TextureCraft...	حول TextureCraft...
+	Accent color	لون التمييز
+	ACES filmic	ACES سينمائي
+	Add an anchor point to a layer below to use its stack as a mask.	أضف نقطة ارتكاز إلى طبقة سفلية لاستخدام مكدسها كقناع.
+	Add anchor point	إضافة نقطة ارتكاز
+	Add as decal (view center)	إضافة كملصق (مركز العرض)
+	Add black mask	إضافة قناع أسود
+	Add channel	إضافة قناة
+	Add color	إضافة لون
+	Add compare mask	إضافة قناع مقارنة
+	Add effect	إضافة تأثير
+	Add fill	إضافة تعبئة
+	Add fill layer	إضافة طبقة تعبئة
+	Add filter	إضافة مرشح
+	Add folder	إضافة مجلد
+	Add generator	إضافة مولّد
+	Add High-Poly Meshes	إضافة مجسمات عالية التفاصيل
+	Add levels	إضافة مستويات
+	Add mask	إضافة قناع
+	Add mask with color selection	إضافة قناع مع تحديد لوني
+	Add output	إضافة مخرج
+	Add paint	إضافة رسم
+	Add paint layer	إضافة طبقة رسم
+	Add smart material from the shelf	إضافة مادة ذكية من الرف
+	Add to the layer content	إضافة إلى محتوى الطبقة
+	Add to the mask	إضافة إلى القناع
+	Add white mask	إضافة قناع أبيض
+	Add...	إضافة...
+	Adjustments	تعديلات
+	Advanced settings	إعدادات متقدمة
+	Aligned	مصطف
+	Aligned: the offset set by the first stroke is kept. V + click sets a new source.	محاذاة: يُحتفظ بالإزاحة المحددة بالضربة الأولى. V + النقر يحدد مصدراً جديداً.
+	Alignment	محاذاة
+	Alignment and culling	المحاذاة والاستبعاد
+	All layers	كل الطبقات
+	Alphas	أقنعة ألفا
+	Also bound to {item} ({menu})	مرتبط أيضاً بـ {item} ({menu})
+	Alt + LMB drag	سحب بـ Alt + زر الفأرة الأيسر
+	Alt+click: show only this layer. Alt+Shift+click: without its mask.	Alt+نقر: عرض هذه الطبقة فقط. Alt+Shift+نقر: بدون قناعها.
+	Amber	كهرماني
+	Ambient	المحيط
+	Ambient Occlusion	الانسداد المحيطي (AO)
+	Ambient occlusion	الانسداد المحيطي (AO)
+	Anchor point	نقطة ارتكاز
+	Anchor: {name}	نقطة ارتكاز: {name}
+	Anchor: {name} ({channel})	نقطة ارتكاز: {name} ({channel})
+	Angle (degrees)	الزاوية (بالدرجات)
+	Angle fade from	تلاشي الزاوية من
+	Angle fade to	تلاشي الزاوية إلى
+	Angle jitter	اضطراب الزاوية
+	Angle span	مدى الزاوية
+	aniso	تباين
+	aniso angle	زاوية التباين
+	Anisotropy angle	زاوية تباين الخواص
+	Anisotropy level	مستوى تباين الخواص
+	Antialiasing	تنعيم الحواف
+	ao	انسداد محيطي
+	AO intensity	شدة الانسداد المحيطي (AO)
+	Aperture	فتحة العدسة
+	Apply Diffusion	تطبيق الانتشار
+	Apply smart mask {name}	تطبيق القناع الذكي {name}
+	ArtCraft website...	موقع ArtCraft الإلكتروني...
+	Assets	الأصول
+	Attenuation	التوهين
+	Auto Tonemapping	تعيين درجات الألوان تلقائيًا
+	Automatic (from the mesh UVs)	تلقائي (من إحداثيات UV للمجسم)
+	Autosave every	حفظ تلقائي كل
+	Autosaves, smart materials, presets, templates and UI layouts go to the data folder. A new folder applies on restart; files already saved stay where they are.	تُحفظ النسخ التلقائية والمواد الذكية والإعدادات المسبقة والقوالب وتخطيطات الواجهة في مجلد البيانات. يُطبَّق المجلد الجديد عند إعادة التشغيل، وتبقى الملفات المحفوظة في مكانها.
+	Average Normals	توسيط النواظم
+	Axis	المحور
+	Axis position	موضع المحور
+	Back to painting	العودة إلى الرسم
+	Back view	عرض خلفي
+	Backface culling	استبعاد الوجوه الخلفية
+	Bake an ID map (F8) to pick colors from the mesh.	اخبز خريطة المعرّفات ID (F8) لالتقاط الألوان من الشبكة.
+	Bake Mesh Maps	خبز خرائط المجسم
+	Bake mesh maps	خبز خرائط المجسم
+	Bake mesh maps (F8) for curvature, AO and thickness based generators.	اخبز خرائط المجسم (F8) للمولدات المعتمدة على الانحناء والانسداد المحيطي والسماكة.
+	Bake Selected Textures ({n})	خبز الخامات المحددة ({n})
+	Baked Lighting	إضاءة مخبوزة
+	Baked maps imported: {count}	الخرائط المخبوزة المستوردة: {count}
+	Baking	الخبز
+	Baking Visualization	تصور الخبز
+	Baking {map} ({n}/{total})	جارٍ خبز {map} ({n}/{total})
+	Baking {map} ({n}/{total}), texture set {set} of {sets}	جارٍ خبز {map} ({n}/{total})، مجموعة الخامات {set} من {sets}
+	Base color	اللون الأساسي
+	Base color is the diffuse color, Specular the F0 color and Glossiness 1 - roughness (add these channels in the texture set settings).	اللون الأساسي هو اللون المنتشر، واللمعان هو لون F0، والصفاء هو 1 - الخشونة (أضف هذه القنوات في إعدادات مجموعة الخامات).
+	Base color, Metallic, Roughness and Specular level.	اللون الأساسي، المعدنية، الخشونة ومستوى اللمعان.
+	Based on each texture set's size	بناءً على حجم كل مجموعة خامات
+	Basic settings	الإعدادات الأساسية
+	BBox	صندوق الإحاطة
+	Bent Normals	النواظم المنحنية
+	Bevel	شطف الحواف
+	Blending	الدمج
+	Blending mode of the displayed channel	نمط الدمج للقناة المعروضة
+	Blur	تمويه
+	Blur and sharpen	تمويه وتوضيح
+	Blur Directional	تمويه اتجاهي
+	Bottom view	عرض سفلي
+	Bounces	الارتدادات
+	Bricks	طوب
+	Brightness	السطوع
+	Brush	فرشاة
+	Brush flow (left/right) and angle (up/down)	تدفق الفرشاة (يسار/يمين) والزاوية (أعلى/أسفل)
+	Brush name	اسم الفرشاة
+	Brush size	حجم الفرشاة
+	Brush size (left/right) and hardness (up/down)	حجم الفرشاة (يسار/يمين) والصلابة (أعلى/أسفل)
+	Brush size (wheel up smaller, down larger)	حجم الفرشاة (العجلة للأعلى أصغر، للأسفل أكبر)
+	Brush size and hardness in fine steps	حجم الفرشاة والصلابة بخطوات دقيقة
+	Brush size down / up	تصغير / تكبير حجم الفرشاة
+	Brushed lines	خطوط مصقولة بالفرشاة
+	Brushes	الفرش
+	BSphere	كرة الإحاطة
+	Built-in (read-only): duplicate it to edit	مدمج (للقراءة فقط): انسخه لتعديله
+	Built-in mesh	مجسم مدمج
+	Built-in templates are read-only: duplicate one to edit it	القوالب المدمجة للقراءة فقط: انسخ قالباً لتعديله
+	Built-in: {mesh}	مدمج: {mesh}
+	By Mesh Name	حسب اسم المجسم
+	Cage	القفص
+	Cage Scene	مشهد القفص
+	Cage Type	نوع القفص
+	Cage: {name}	القفص (Cage): {name}
+	Camera	الكاميرا
+	Camera settings	إعدادات الكاميرا
+	Cancel the stroke	إلغاء ضربة الفرشاة
+	Cavities	التجاويف
+	Cell size (texels at 2K)	حجم الخلية (تكسل بدقة 2K)
+	Cells	خلايا
+	Change them in Texture Set Settings	غيّرها من إعدادات مجموعة الخامات
+	Channel	القناة
+	Channel source: uniform value, procedural, image or anchor	مصدر القناة: قيمة موحدة، إجرائي، صورة أو نقطة ارتكاز
+	Channels dragged	القنوات المسحوبة
+	Check All	تحديد الكل
+	Check for Updates...	التحقق من وجود تحديثات...
+	Checker	رقعة شطرنج
+	Choose another mesh file for the project. It is read when you press OK.	اختر ملف مجسم آخر للمشروع. تتم قراءته عند الضغط على موافق.
+	Choosing or reimporting a mesh recomputes all channels.	يؤدي اختيار مجسم أو إعادة استيراده إلى إعادة حساب جميع القنوات.
+	Clamp	تقييد القيم
+	Clear mask	مسح القناع
+	Clear recent projects	مسح المشاريع الأخيرة
+	Click (Path tool)	نقر (أداة المسار)
+	Click a mesh part to show or hide the selected layer on it.	انقر على جزء من المجسم لإظهار أو إخفاء الطبقة المحددة عليه.
+	Click the first point (Path tool)	نقر على النقطة الأولى (أداة المسار)
+	Click the mesh to pick its material into the brush	انقر على المجسم لالتقاط مادته إلى الفرشاة
+	Click the mesh to place the decal	انقر على المجسم لوضع الملصق
+	Click the model to place the symmetry plane there (Esc cancels)	انقر على النموذج لوضع مستوى التناظر هناك (Esc للإلغاء)
+	Click, then press the new shortcut (Esc cancels)	انقر، ثم اضغط الاختصار الجديد (Esc للإلغاء)
+	Click: turn this channel on or off. Alt+click: this channel only	انقر: تشغيل هذه القناة أو إيقافها. Alt+نقر: هذه القناة فقط
+	Clone on {layer}	استنساخ على {layer}
+	Clone: pick the point to copy from	الاستنساخ: اختر النقطة المراد النسخ منها
+	Closed path	مسار مغلق
+	Cloud	سحابة
+	Clouds	سحب
+	coat	طلاء
+	Coat normal	ناظم الطبقة الشفافة
+	coat nrm	ناظم الطلاء
+	coat rough	خشونة الطلاء
+	Coat roughness	خشونة الطبقة الشفافة
+	Coat weight	وزن الطبقة الشفافة
+	color	لون
+	Color burn	حرق لوني (Color Burn)
+	Color dodge	تفتيح لوني (Color Dodge)
+	Color Generator	مولد الألوان
+	Color of the light that travels under the surface (each channel goes as far as its value)	لون الضوء المنتقل تحت السطح (تصل كل قناة بقدر قيمتها)
+	Color picker	منتقي الألوان
+	Color selection	تحديد لوني
+	Color Source	مصدر اللون
+	Color space	فضاء الألوان
+	Color to replace	اللون المراد استبداله
+	Colors near the first shift towards the second, keeping their shading.	الألوان القريبة من الأولى تتحول نحو الثانية مع الحفاظ على تظليلها.
+	Colors read as gray. Add a levels or blur effect above to shape the result.	تُقرأ الألوان كرمادي. أضف تأثير مستويات أو تمويه في الأعلى لتشكيل النتيجة.
+	Colors the procedural or anchor from dark to light through color stops	يلوّن الإجرائي أو نقطة الارتكاز من الداكن إلى الفاتح عبر نقاط الألوان
+	Combine with the layer's height	الدمج مع ارتفاع الطبقة
+	Common Parameters	المعلمات المشتركة
+	Common Settings	الإعدادات المشتركة
+	Compare mask	قناع مقارنة
+	Compositing	التركيب
+	Constant	ثابت
+	Constants	ثوابت
+	Contained center: fill polygons whose center is in the rectangle	المركز المحتوى: تعبئة المضلعات التي يقع مركزها داخل المستطيل
+	Content effects	تأثيرات المحتوى
+	Continue with the sample project	المتابعة مع المشروع النموذجي
+	Contrast/Luminosity	التباين / الإضاءة
+	Converted maps	الخرائط المحوّلة
+	Cooked at {size} px	حُسبت بدقة {size} بكسل
+	Copper	نحاسي
+	Copy effect	نسخ التأثير
+	Copy from	نسخ من
+	Copy layer(s)	نسخ الطبقة (الطبقات)
+	Copy mask to clipboard	نسخ القناع إلى الحافظة
+	Copy RGB values	نسخ قيم RGB
+	Copy the selected layer alone (its empty parts copy nothing)	نسخ الطبقة المحددة وحدها (الأجزاء الفارغة لا تنسخ شيئاً)
+	Copy to all texture sets	نسخ إلى جميع مجموعات الخامات
+	Copy what the texture set shows	نسخ ما تعرضه مجموعة الخامات
+	Coral	مرجاني
+	Cores kept for the UI	أنوية محجوزة للواجهة
+	Cosine	جيب التمام (Cosine)
+	Couldn't encode the render	تعذر ترميز التصيير
+	Couldn't export textures: {error}	تعذر تصدير الخامات: {error}
+	Couldn't export the mesh: {error}	تعذر تصدير المجسم: {error}
+	Couldn't export the template: {error}	تعذر تصدير القالب: {error}
+	Couldn't import {name}: {error}	تعذر استيراد {name}: {error}
+	Couldn't open {name}: {error}	تعذر فتح {name}: {error}
+	Couldn't read the render back from the GPU	تعذرت قراءة التصيير من وحدة معالجة الرسوميات (GPU)
+	Couldn't save the render: {error}	تعذر حفظ التصيير: {error}
+	Couldn't save {name}: {error}	تعذر حفظ {name}: {error}
+	Count	العدد
+	Count per stamp	العدد لكل طبعة
+	Crate	صندوق
+	Create smart mask	إنشاء قناع ذكي
+	Create smart material	إنشاء مادة ذكية
+	Ctrl + LMB drag	سحب بـ Ctrl + زر الفأرة الأيسر
+	Ctrl + RMB drag	سحب بـ Ctrl + زر الفأرة الأيمن
+	Ctrl + Shift + LMB	Ctrl + Shift + زر الفأرة الأيسر
+	Ctrl + Shift + RMB drag	سحب بـ Ctrl + Shift + زر الفأرة الأيمن
+	Ctrl + wheel	Ctrl + عجلة الفأرة
+	Ctrl+right-drag in a view sets the size and hardness, Ctrl+left-drag the flow and angle.	Ctrl+السحب بالزر الأيمن في عرض يضبط الحجم والصلابة، وCtrl+السحب بالزر الأيسر يضبط التدفق والزاوية.
+	Ctrl+Shift+right-drag: size and hardness in fine steps.	Ctrl+Shift+السحب بالزر الأيمن: الحجم والصلابة بخطوات دقيقة.
+	Cube	مكعب
+	Current layer	الطبقة الحالية
+	Custom File	ملف مخصص
+	Cut effect	قص التأثير
+	Cut layer(s)	قص الطبقة (الطبقات)
+	Cyan / red	سماوي / أحمر
+	Cylinder	أسطوانة
+	Cylindrical projection	إسقاط أسطواني
+	Dark to light: the content's luminance picks a color along these stops.	من الداكن إلى الفاتح: تحدد إضاءة المحتوى لوناً على طول نقاط التوقف هذه.
+	Darken (Min)	تغميق (الحد الأدنى)
+	Data folder	مجلد البيانات
+	Decal	ملصق
+	Decal projection	إسقاط الملصق
+	Default camera	الكاميرا الافتراضية
+	Delete template	حذف القالب
+	Delete the layout {name}?	هل تريد حذف التخطيط {name}؟
+	Delete the selected template	حذف القالب المحدد
+	Delete the template "{name}"? Its file is removed and this cannot be undone.	هل تريد حذف القالب "{name}"؟ سيتم حذف ملفه ولا يمكن التراجع عن ذلك.
+	Delete this camera	حذف هذه الكاميرا
+	Deleted template "{name}"	تم حذف القالب "{name}"
+	Denoise	إزالة الضوضاء
+	Depth of field	عمق الميدان
+	Depth of field (viewport and Rendering mode)	عمق الميدان (منفذ العرض ونمط التصيير)
+	Depth of the sharp plane along the view (0: the orbit center)	عمق المستوى الحاد على طول خط النظر (0: مركز المدار)
+	Detail sizes	أحجام التفاصيل
+	Details saved to {file}	حُفظت التفاصيل في {file}
+	Difference	الفرق
+	Dilation + default background color	تمديد + لون الخلفية الافتراضي
+	Dilation + transparent	تمديد + شفاف
+	Dilation infinite	تمديد لا نهائي
+	Dilation Width	عرض التمديد
+	DirectX normal map	خريطة نواظم DirectX
+	Dirt	أوساخ
+	Disable	تعطيل
+	Discard changes	تجاهل التغييرات
+	Displacement (height channel)	إزاحة (قناة الارتفاع)
+	Display	العرض
+	Display material	عرض المادة
+	Display next channel	عرض القناة التالية
+	Display next mesh map	عرض خريطة المجسم التالية
+	Display previous channel	عرض القناة السابقة
+	Display previous mesh map	عرض خريطة المجسم السابقة
+	Display Settings	إعدادات العرض
+	Distance-Based	حسب المسافة
+	Distribution	التوزيع
+	Document resolution	دقة المستند
+	Documentation...	التوثيق...
+	Don't save	عدم الحفظ
+	Done on CPU: {n} / {max} samples, {s} s	اكتمل على المعالج (CPU): {n} / {max} عينة، {s} ث
+	Done on GPU: {n} / {max} samples, {s} s	اكتمل على المعالج الرسومي (GPU): {n} / {max} عينة، {s} ث
+	Double-click or press Enter to edit	انقر نقرًا مزدوجًا أو اضغط Enter للتعديل
+	Double-click to rename	انقر نقراً مزدوجاً لإعادة التسمية
+	Download as	تنزيل باسم
+	Downloaded {name}	تم تنزيل {name}
+	Drag onto an output channel	اسحب إلى قناة إخراج
+	Drag the frame to move the decal, a corner to scale it, the round handle to turn it	اسحب الإطار لتحريك الملصق، أو الزاوية لتغيير حجمه، أو المقبض الدائري لتدويره
+	Drags the layer stack's values along the stroke into the selected layer.	يسحب قيم مكدس الطبقات على طول الضربة إلى الطبقة المحددة.
+	Draw snapped straight lines	رسم خطوط مستقيمة مثبّتة
+	Draws {name} of texture set "{set}". Edits to the source show in every instance.	يرسم {name} لمجموعة الخامات "{set}". التعديلات على المصدر تظهر في كل نسخة.
+	Drop an image from the Assets panel here to use it as the stencil	أفلت هنا صورة من لوحة الأصول لاستخدامها كستنسل
+	Drop an image from the Assets panel here to use it as this mesh map	أفلت صورة من لوحة الأصول هنا لاستخدامها كخريطة المجسم هذه
+	Dry streaks	خطوط جافة
+	Duplicate effect	تكرار التأثير
+	Duplicate layer(s)	تكرار الطبقة (الطبقات)
+	Duplicate the selected template	تكرار القالب المحدد
+	Edge Contrast	تباين الحواف
+	Edge Detect	اكتشاف الحواف
+	Edge Distance	مسافة الحواف
+	Edge Protection	حماية الحواف
+	Edges	الحواف
+	Edges and cavities	الحواف والتجاويف
+	Edit keyboard shortcuts...	تعديل اختصارات لوحة المفاتيح...
+	Edit path {n}	تحرير المسار {n}
+	Edit quick mask	تحرير القناع السريع
+	Editing quick mask: paint where painting is allowed (U to finish)	تحرير القناع السريع: ارسم حيث يُسمح بالرسم (اضغط U للإنهاء)
+	Editing the quick mask: fills paint where painting is allowed. Press U to finish.	تحرير القناع السريع: ترسم التعبئات حيث يُسمح بالرسم. اضغط U للإنهاء.
+	Editing the quick mask: strokes paint where painting is allowed. Press U to finish.	تحرير القناع السريع: ترسم الضربات حيث يُسمح بالرسم. اضغط U للإنهاء.
+	emiss	إشعاع
+	Emissive	إشعاع
+	Enable or disable the effect	تمكين أو تعطيل التأثير
+	Enable quick mask	تمكين القناع السريع
+	Enable Seams	تفعيل الوصلات
+	Enter a finite number	أدخل عددًا محدودًا
+	Environment blur	تمويه البيئة
+	Environment exposure (EV)	تعريض البيئة (EV)
+	Environment map	خريطة البيئة
+	Environment opacity	عتامة البيئة
+	Environment rotation	دوران البيئة
+	Environment settings	إعدادات البيئة
+	Environment: {name}	البيئة: {name}
+	Environments	البيئات
+	Erase mask of {layer}	محو قناع {layer}
+	Erase on {layer}	محو على {layer}
+	Esc (Path tool)	Esc (أداة المسار)
+	Exclusion	استبعاد (Exclusion)
+	Expand or collapse the folder	توسيع المجلد أو طيه
+	Export mask to file...	تصدير القناع إلى ملف...
+	Export mesh	تصدير المجسم
+	Export Mesh...	تصدير المجسم...
+	Export template	تصدير القالب
+	Export templates	تصدير القوالب
+	Export textures	تصدير الخامات
+	Export Textures...	تصدير الخامات...
+	Export the selected template (.json)	تصدير القالب المحدد (.json)
+	Exported mesh to {path}	تم تصدير المجسم إلى {path}
+	Exported template "{name}" to {path}	تم تصدير القالب "{name}" إلى {path}
+	Exported {n} textures to {folder}	تم تصدير {n} خامة إلى {folder}
+	F0 from specular level	F0 من مستوى اللمعان
+	Fabric weave	نسيج قماش
+	Face Normals Based	استنادًا إلى متجهات الأوجه العمودية
+	Field of view (deg)	مجال الرؤية (بالدرجات)
+	File ID	معرّف الملف
+	File name without extension; variables insert names	اسم الملف بدون الامتداد؛ تُدرج المتغيرات الأسماء
+	File not found	الملف غير موجود
+	File type	نوع الملف
+	Fill layer	طبقة تعبئة
+	Fill mode	وضع التعبئة
+	Fill only polygons the camera sees (3D view)	تعبئة المضلعات التي تراها الكاميرا فقط (العرض ثلاثي الأبعاد)
+	Fill the closed path (lasso)	تعبئة المسار المغلق (حبل التحديد)
+	Fill the path (close it first)	تعبئة المسار (أغلقه أولاً)
+	Filter	مرشح
+	Filter the remaining noise while keeping edges and texture detail	تصفية الضوضاء المتبقية مع الحفاظ على الحواف وتفاصيل الخامة
+	Filters	مرشحات
+	Fine noise	ضوضاء دقيقة
+	Fingerprints	بصمات أصابع
+	Finish or cancel the path first; it is in the 2D view	أنهِ المسار أو ألغه أولاً؛ فهو في العرض ثنائي الأبعاد
+	Finish or cancel the path first; it is in the 3D view	أنهِ المسار أو ألغه أولاً؛ فهو في العرض ثلاثي الأبعاد
+	Fit the input range to the histogram	ملاءمة نطاق الإدخال مع المدرج التكراري
+	Flatten layer	تسطيح الطبقة
+	Flip the copy's image	اقلب صورة النسخة
+	Flips the image's green channel, for normal maps made with Y pointing down	يقلب القناة الخضراء للصورة، لخرائط النواظم المصنوعة ومحور Y يشير إلى الأسفل
+	Flow	التدفق
+	Flow and opacity	التدفق والعتامة
+	Flow jitter	اضطراب التدفق
+	Focus distance	مسافة التركيز
+	Focus: show only the active texture set	تركيز: إظهار مجموعة الخامات النشطة فقط
+	Fold or unfold these effects	طيّ هذه التأثيرات أو فردها
+	Folders	مجلدات
+	Follow Newest Map	تتبّع أحدث خريطة
+	Follow path	اتباع المسار
+	For the whole project: how normal map images set as mesh maps are read (set them again after a change), and the default for export	للمشروع كله: طريقة قراءة صور خرائط النواظم المعيَّنة كخرائط للمجسم (أعد تعيينها بعد التغيير) والقيمة الافتراضية للتصدير
+	Frame texture set	تأطير مجموعة الخامات
+	Free and open source (MIT OR Apache-2.0), written in Rust.	مجاني ومفتوح المصدر (MIT أو Apache-2.0)، كُتب بلغة Rust.
+	From template	من قالب
+	From template / project	من قالب / مشروع
+	Front view	عرض أمامي
+	Full Scene	المشهد الكامل
+	Gamma	غاما (Gamma)
+	General export parameters	معلمات التصدير العامة
+	General properties	الخصائص العامة
+	Generate from Mesh	إنشاء من المجسم
+	Generate from Normal Map	إنشاء من خريطة المتجهات العمودية
+	Generator	مولّد
+	Geometry and UVs only	الهندسة وإحداثيات UV فقط
+	Geometry mask	قناع هندسي
+	GGX specular with height-correlated Smith visibility, Lambert diffuse, split-sum image-based lighting with spherical-harmonics irradiance and horizon fading.	لمعان GGX مع رؤية سميث المرتبطة بالارتفاع، وانتشار لامبرت، وإضاءة معتمدة على الصور بمجموع مقسم مع إشعاع توافقيات كروية وتلاشي الأفق.
+	gloss	صفاء
+	Glossiness	الصفاء (Glossiness)
+	Glossiness from roughness	الصفاء من الخشونة
+	glTF binary with textures	glTF ثنائي مع الخامات
+	Go to camera 1	الانتقال إلى الكاميرا 1
+	Go to camera 2	الانتقال إلى الكاميرا 2
+	Go to camera 3	الانتقال إلى الكاميرا 3
+	Go to camera 4	الانتقال إلى الكاميرا 4
+	Go to camera 5	الانتقال إلى الكاميرا 5
+	Go to camera 6	الانتقال إلى الكاميرا 6
+	Go to camera 7	الانتقال إلى الكاميرا 7
+	Go to camera 8	الانتقال إلى الكاميرا 8
+	Go to camera 9	الانتقال إلى الكاميرا 9
+	GPU error: {error}	خطأ في GPU: {error}
+	Gradient	تدرج لوني
+	Gradient Map	خريطة التدرج
+	Gravity	الجاذبية
+	Gray + A	رمادي + A
+	Gray 50%	رمادي 50%
+	Green channel convention of normal maps: OpenGL (Y+) or DirectX (Y-). Imported and exported normal maps follow it.	اصطلاح القناة الخضراء لخرائط النواظم: OpenGL (Y+) أو DirectX (Y-). تتبعه خرائط النواظم المستوردة والمصدّرة.
+	Ground Plane	مستوى الأرض
+	Ground Plane Offset	إزاحة مستوى الأرض
+	Group layer(s)	تجميع الطبقة (الطبقات)
+	Grunge	تعتيق (Grunge)
+	Half	نصف
+	Hammered	مطروق
+	Hard light	ضوء ساطع (Hard Light)
+	Hardness	الصلابة
+	HDR environments	بيئات HDR
+	height	ارتفاع
+	Height offset	إزاحة الارتفاع
+	Height to normal strength	قوة تحويل الارتفاع إلى ناظم
+	Hide all	إخفاء الكل
+	Hide UI	إخفاء واجهة المستخدم
+	Hide while painting	إخفاء أثناء الرسم
+	High	عالي
+	High Definition Mesh (HP)	المجسم عالي الدقة (HP)
+	High Poly Mesh Suffix	لاحقة المجسم عالي الدقة
+	High Poly Scene	مشهد عالي التفاصيل
+	High poly: {name}	عالي الدقة: {name}
+	High-Poly Parameters	معلمات المجسم عالي التفاصيل
+	Highlights	المناطق المضيئة
+	Histogram Range	نطاق المدرج التكراري
+	Histogram Scan	مسح المدرج التكراري
+	Histogram Shift	إزاحة المدرج التكراري
+	History	السجل
+	Hit-test	اختبار الإصابة
+	Hold S: left-drag rotates, right-drag scales, middle-drag moves the stencil.	استمر بالضغط على S: السحب بالزر الأيسر يدوّر، والأيمن يغيّر الحجم، والأوسط يحرّك الستنسل.
+	Hold V and click the mesh to set the clone source	استمر بالضغط على V وانقر على المجسم لتعيين مصدر الاستنساخ
+	Hold V and click the mesh to set the source, then paint elsewhere to copy it.	استمر بالضغط على V وانقر على المجسم لتعيين المصدر، ثم ارسم في مكان آخر لنسخه.
+	How a rectangle selects polygons	كيف يحدد المستطيل المضلعات
+	How far light travels under the surface, as a fraction of the mesh size (where the Scattering weight channel is painted)	المسافة التي ينتقل بها الضوء تحت السطح، كنسبة من حجم المجسم (حيث تُرسَم قناة وزن التشتت)
+	How strongly transmissive surfaces bend light (where the Transmission channel is painted): water 1.33, glass 1.5, diamond 2.42	مدى انكسار الضوء في الأسطح النافذة (حيث تُرسَم قناة النفاذية): ماء 1.33، زجاج 1.5، ألماس 2.42
+	HSL Perceptive	HSL إدراكي
+	Hue shift (degrees)	إزاحة تدرج اللون (بالدرجات)
+	ID	المُعرّف (ID)
+	Ignore Backface	تجاهل الوجه الخلفي
+	Ignore Backface Suffix	لاحقة تجاهل الوجه الخلفي
+	Image: {name}	صورة: {name}
+	Import a template (.json)	استيراد قالب (.json)
+	Import an image (File > Import resources) to project it onto the mesh.	استورد صورة (ملف > استيراد الموارد) لإسقاطها على المجسم.
+	Import baked maps	استيراد خرائط مخبوزة
+	Import HDR...	استيراد HDR...
+	Import images to use them in fills and masks	استورد الصور لاستخدامها في التعبئة والأقنعة
+	Import material...	استيراد خامة...
+	Import MaterialX material...	استيراد مادة MaterialX...
+	Import resources...	استيراد الموارد...
+	Import settings	إعدادات الاستيراد
+	Import...	استيراد...
+	Imported template "{name}"	تم استيراد القالب "{name}"
+	Imported {name}	تم استيراد {name}
+	Include in Bake	تضمين في الخبز
+	Index of refraction	معامل الانكسار
+	Input high	المدخل العالي
+	Input low	المدخل المنخفض
+	Input maps	خرائط المدخلات
+	Insert a variable	إدراج متغير
+	Instance	نسخة مرتبطة (Instance)
+	Instantiate across texture sets	إنشاء نسخ مرتبطة عبر مجموعات الخامات
+	Intensity (texels at 2K)	الشدة (تكسل بدقة 2K)
+	Interface scale	مقياس الواجهة
+	Intersection: fill polygons the rectangle touches	التقاطع: تعبئة المضلعات التي يلمسها المستطيل
+	Inverse divide	قسمة عكسية
+	Inverse Subtract	طرح عكسي
+	Invert mask	عكس القناع
+	Invert mask background	عكس خلفية القناع
+	Invert mask value	عكس قيمة القناع
+	Invert quick mask	عكس القناع السريع
+	Invert show/hide	عكس الإظهار/الإخفاء
+	Jitters	اضطرابات (Jitters)
+	Join the ArtCraft community on Discord	انضم إلى مجتمع ArtCraft على Discord
+	Join the community (Discord)...	الانضمام إلى المجتمع (Discord)...
+	Keep editing	متابعة التحرير
+	Key light (shadow-casting light, direct only)	الضوء الرئيسي (ضوء ملقي للظلال، مباشر فقط)
+	Keyboard	لوحة المفاتيح
+	Keyboard shortcuts	اختصارات لوحة المفاتيح
+	Layer mask	قناع الطبقة
+	Layer memory: {mb} MB	ذاكرة الطبقات: {mb} ميغابايت
+	Layouts	التخطيطات
+	Lazy mouse	الفأرة الكسولة (Lazy mouse)
+	Lazy mouse distance	مسافة الفأرة الكسولة
+	Leather grain	حبيبات جلدية
+	Left view	عرض أيسر
+	Lens size: how quickly things blur away from the focus distance	حجم العدسة: سرعة تمويه العناصر البعيدة عن مسافة التركيز
+	Levels	المستويات
+	Lifetime (steps)	عمر الجسيم (بالخطوات)
+	Light / direction	الضوء / الاتجاه
+	Light azimuth (degrees)	سمت الضوء (بالدرجات)
+	Light elevation (degrees)	ارتفاع الضوء (بالدرجات)
+	Light intensity	شدة الضوء
+	Lighten (Max)	تفتيح (الحد الأقصى)
+	Linear burn	حرق خطي (Linear Burn)
+	Linear dodge (Add)	تفتيح خطي (إضافة)
+	Linear light	ضوء خطي (Linear Light)
+	List of exports	قائمة الصادرات
+	LMB	زر الفأرة الأيسر
+	LMB drag on a point (Path tool)	سحب بزر الفأرة الأيسر على نقطة (أداة المسار)
+	Load Cage	تحميل القفص
+	Load UI Layout	تحميل تخطيط الواجهة
+	Loaded UI layout {path}	تم تحميل تخطيط الواجهة {path}
+	Lock Output Size	قفل حجم الإخراج
+	Log	السجل
+	Low	منخفض
+	Low Poly Mesh Suffix	لاحقة المجسم منخفض الدقة
+	Luminosity	اللمعان (Luminosity)
+	Made by the ArtCraft team and community.	صُنع بواسطة فريق ArtCraft والمجتمع.
+	Magenta / green	أرجواني / أخضر
+	Main shader	المظلل الرئيسي
+	Manage layouts	إدارة التخطيطات
+	Manage layouts...	إدارة التخطيطات...
+	Manipulator size	حجم أداة التحريك
+	Manual	يدوي
+	Marble veins	عروق الرخام
+	Mask copied to the clipboard	تم نسخ القناع إلى الحافظة
+	Mask Editor: Edge wear	محرر الأقنعة: تآكل الحواف
+	Mask effects	تأثيرات القناع
+	Mask value (gray)	قيمة القناع (رمادي)
+	Mask with height	قناع بالارتفاع
+	MASK: {layer}	القناع: {layer}
+	Match	المطابقة
+	Material	المادة
+	Material ball	كرة المادة
+	Material Color	لون المادة
+	Material finish	إنهاء المادة
+	MaterialCraft material	خامة MaterialCraft
+	Materials	المواد
+	MaterialX materials	مواد MaterialX
+	MatFinish Grind	إنهاء المادة: جلخ
+	MatFinish Hammered	إنهاء المادة: مطروق
+	MatFinish Raw	إنهاء المادة: خام
+	MatFinish Sanded	إنهاء المادة: مصنفر
+	Max Frontal Distance	أقصى مسافة أمامية
+	Max Occluder Distance	أقصى مسافة للحاجب
+	Max project size on open	الحد الأقصى لحجم المشروع عند الفتح
+	Max RAM while saving	أقصى ذاكرة عند الحفظ
+	Max Rear Distance	أقصى مسافة خلفية
+	Maximum	الحد الأقصى
+	Maximum decompressed project data. Increase this limit to open larger projects.	الحد الأقصى لبيانات المشروع بعد فك الضغط. ارفع هذا الحد لفتح مشاريع أكبر.
+	Medium dark	متوسط الدكنة
+	Medium light	متوسط السطوع
+	Mesh fill	تعبئة المجسم
+	Mesh ID	معرّف المجسم
+	Mesh Map Bakers	مُخبِزات خرائط المجسم
+	Mesh Map Settings	إعدادات خرائط المجسم
+	Mesh map: {map}	خريطة المجسم: {map}
+	Mesh maps	خرائط المجسم
+	Mesh maps baked	تم خبز خرائط المجسم
+	Mesh Normals Based	استنادًا إلى متجهات الشبكة العمودية
+	Meshes	المجسمات
+	metal	معدن
+	Metallic	معدنية
+	Midtones	درجات الإضاءة المتوسطة
+	min	د
+	Min Occluder Distance	أدنى مسافة للحاجب
+	Minimum	الحد الأدنى
+	Minimum size (%)	الحد الأدنى للحجم (%)
+	Mirror across	اعكس عبر
+	Mirror symmetry	تناظر مرآوي
+	missing	مفقود
+	Missing (bake to create)	مفقود (اخبز للإنشاء)
+	missing source	مصدر مفقود
+	Mixed AO	انسداد محيطي مختلط
+	MMB drag / Alt + MMB	سحب بزر الفأرة الأوسط / Alt + زر الفأرة الأوسط
+	Mode	النمط
+	More in Assets > Alphas: click one, or drag it here	المزيد في الأصول > أقنعة ألفا: انقر على واحد، أو اسحبه إلى هنا
+	Move down	تحريك لأسفل
+	Move up	تحريك لأعلى
+	Moves the surface by the height channel on a finer copy of the mesh, at the height to normal strength (viewport only: painting follows the base surface)	يحرك السطح وفق قناة الارتفاع على نسخة أدق من المجسم، بقوة تحويل الارتفاع إلى ناظم (منفذ العرض فقط: الرسم يتبع السطح الأساسي)
+	My brushes	فرشي
+	My smart masks	أقنعتي الذكية
+	My smart materials	موادي الذكية
+	Name each file after its texture set, like Body_normal.png	سمِّ كل ملف باسم مجموعة الخامات الخاصة به، مثل Body_normal.png
+	Name of the layout	اسم التخطيط
+	Navigation buttons	أزرار التنقل
+	Never	أبدًا
+	New project	مشروع جديد
+	New project...	مشروع جديد...
+	New template	قالب جديد
+	No font on this system can show this language	لا يوجد خط على هذا النظام يمكنه عرض هذه اللغة
+	no GPU	بدون GPU
+	No GPU renderer available	لا يتوفر مصيّر GPU
+	No High-Poly Meshes	لا توجد مجسمات عالية التفاصيل
+	No outputs yet: add one above, then drag input maps onto its channels.	لا توجد مخرجات بعد: أضف مخرجاً بالأعلى، ثم اسحب خرائط المدخلات إلى قنواته.
+	No padding (passthrough)	بدون حشو (تمرير مباشر)
+	No Parameters	لا توجد معلمات
+	No recent projects yet	لا توجد مشاريع حديثة بعد
+	No saved layouts	لا توجد تخطيطات محفوظة
+	No UV tiles	لا توجد بلاطات UV
+	Noise amount	كمية الضوضاء
+	Noise scale	مقياس الضوضاء
+	None	بلا
+	none	بلا
+	Normal DirectX	ناظم DirectX
+	Normal from height	ناظم من الارتفاع
+	Normal Invert	عكس الناظم
+	Normal map combine	دمج خرائط النواظم
+	Normal map detail	تفاصيل خريطة النواظم
+	Normal map format	صيغة خريطة النواظم
+	Normal map inverse detail	عكس تفاصيل خريطة النواظم
+	Normal OpenGL	ناظم OpenGL
+	Normal: painting uses the flat normal	عادي: يستخدم الرسم الناظم المسطح
+	Normalization	تسوية (Normalization)
+	Normalization Scale	نطاق التطبيع
+	Normalization Type	نوع التطبيع
+	Not aligned: every stroke starts at the source. V + click sets a new source.	غير مصطف: تبدأ كل ضربة من المصدر. V + نقر يحدد مصدرًا جديدًا.
+	Not enough GPU memory to show texture set "{name}" fully: lower the viewport Texture resolution in Settings. Painting and export are not affected.	لا توجد ذاكرة GPU كافية لعرض مجموعة الخامات "{name}" كاملة: خفّض دقة الخامة لمنفذ العرض في الإعدادات. لا يتأثر الرسم والتصدير.
+	Not enough GPU memory to show {count} texture sets fully ({names}): lower the viewport Texture resolution in Settings. Painting and export are not affected.	لا توجد ذاكرة GPU كافية لعرض {count} من مجموعات الخامات كاملة ({names}): خفّض دقة الخامة لمنفذ العرض في الإعدادات. لا يتأثر الرسم والتصدير.
+	Not exported: no source in this texture set	لم يتم التصدير: لا يوجد مصدر في مجموعة الخامات هذه
+	Not imported: {files}	لم يتم استيرادها: {files}
+	Not saved: {error}	لم يتم الحفظ: {error}
+	nrm	ناظم
+	Off	معطل
+	off	معطل
+	Offset	إزاحة
+	Offset right	إزاحة لليمين
+	Offset up	إزاحة لأعلى
+	Offset {axis}	إزاحة {axis}
+	Offsets the textures by the height channel, at the height to normal strength	يزيح الخامات وفق قناة الارتفاع، بقوة تحويل الارتفاع إلى ناظم
+	On	مفعل
+	On: the offset from the first stroke is kept. Off: every stroke starts at the source point.	مفعّل: يُحتفظ بالإزاحة عن الضربة الأولى. معطّل: تبدأ كل ضربة من نقطة المصدر.
+	Only Same Mesh Name	نفس اسم المجسم فقط
+	op	عتامة
+	Open in MaterialCraft	فتح في MaterialCraft
+	Open sample project...	فتح مشروع نموذجي...
+	Open...	فتح...
+	Opened in MaterialCraft: use File > Send to TextureCraft there to bring your changes back	فُتحت في MaterialCraft: استخدم هناك ملف > إرسال إلى TextureCraft لإعادة تغييراتك
+	Opened {name}	تم فتح {name}
+	Optional channels add a clear coat (Coat weight, Coat roughness, Coat normal), sheen (Sheen weight, color, roughness), anisotropy (Anisotropy level, angle), subsurface scattering (Scattering weight) and transmission (Transmission).	تضيف القنوات الاختيارية طبقة طلاء شفافة (وزن الطلاء، خشونة الطلاء، ناظم الطلاء)، ولمعاناً (وزن اللمعان، لونه، خشونته)، وتباين الخواص (مستوى التباين، زاويته)، وتشتتاً تحت السطح (وزن التشتت)، ونفاذية (النفاذية).
+	Orbit	مدار
+	Orbit (3D view)	مدار (العرض ثلاثي الأبعاد)
+	Orbit: press and drag to turn the view around the model	مدار: اضغط واسحب لتدوير العرض حول النموذج
+	Orthographic	متوازي (إملائي)
+	Output directory	دليل الإخراج
+	Output high	المخرج العالي
+	Output low	المخرج المنخفض
+	Output Size	حجم المخرج
+	Output template	قالب الإخراج
+	Output templates	قوالب الإخراج
+	Overlay	تراكب (Overlay)
+	Overlay opacity	عتامة التراكب
+	Padding	الحشو (Padding)
+	Paint	رسم
+	Paint a straight line from where the last stroke ended	رسم خط مستقيم من حيث انتهت الضربة الأخيرة
+	Paint Cage	رسم القفص
+	Paint chips	قشور الطلاء
+	Paint layer	طبقة رسم
+	Paint mask of {layer}	رسم قناع {layer}
+	Paint on the mesh to edit the layer content.	ارسم على المجسم لتعديل محتوى الطبقة.
+	Paint on the mesh to edit this mask. Use the Material tab's mask value for gray.	ارسم على المجسم لتعديل هذا القناع. استخدم قيمة القناع في لسان تبويب المادة للتدرج الرمادي.
+	Paint on {layer}	رسم على {layer}
+	Paint Skew Correction	رسم تصحيح الميل
+	Paint with the current tool	الرسم بالأداة الحالية
+	Painted layer pixels {pixels} MB, composited channels {composites} MB, compositing cache {cache} MB	بكسلات الطبقات المرسومة {pixels} ميغابايت، القنوات المركبة {composites} ميغابايت، ذاكرة التخزين المؤقت للتركيب {cache} ميغابايت
+	Painted strokes follow the surface when the new mesh's UVs differ	تتبع الضربات المرسومة السطح عندما تختلف إحداثيات UV للمجسم الجديد
+	Painting is paused while a bake is shown. Cancel the bake or wait for it to finish.	الرسم متوقف مؤقتًا أثناء عرض عملية الخبز. ألغِ الخبز أو انتظر حتى ينتهي.
+	Pan	تحريك العرض (Pan)
+	Pan: press and drag to move the view	تحريك العرض: اضغط واسحب لتحريك العرض
+	Parallax occlusion (height channel)	إزاحة المنظور (قناة الارتفاع)
+	Parameters change in the desktop app, with MaterialCraft installed	تتغير المعلمات في تطبيق سطح المكتب مع تثبيت MaterialCraft
+	Partial mask values follow the layer's height: high parts show first	قيم القناع الجزئية تتبع ارتفاع الطبقة: تظهر الأجزاء المرتفعة أولاً
+	Particle brush (slides down the surface)	فرشاة الجسيمات (تنزلق على السطح)
+	Particle brush: particles slide down the surface	فرشاة الجسيمات: تنزلق الجسيمات على السطح
+	Particles	جسيمات
+	Passthrough	تمرير مباشر (Passthrough)
+	Paste as instance	لصق كنسخة مرتبطة (Instance)
+	Paste effect	لصق التأثير
+	Paste layer(s)	لصق الطبقة (الطبقات)
+	Path trace on the processor instead of the graphics card (slower)	تتبع المسار على المعالج بدلاً من بطاقة الرسوميات (أبطأ)
+	Path: add a point; on the curve it inserts one	المسار: إضافة نقطة؛ وعلى المنحنى تُدرج نقطة
+	Path: apply it with the brush	المسار: تطبيقه بالفرشاة
+	Path: cancel it	المسار: إلغاؤه
+	Path: click adds a point, click the curve inserts one, drag moves it, Enter applies, Esc cancels	المسار: النقر يضيف نقطة، والنقر على المنحنى يُدرج نقطة، والسحب يحركها، وEnter يطبق، وEsc يلغي
+	Path: close it (needs 3 points)	المسار: إغلاقه (يتطلب 3 نقاط)
+	Path: move the point	المسار: نقل النقطة
+	Path: remove the selected or last point	المسار: إزالة النقطة المحددة أو الأخيرة
+	Paths stay editable: pick one to move its points or change its brush and material, and the sublayer repaints at once. Add paths with the Path tool.	تبقى المسارات قابلة للتعديل: اختر مسارًا لتحريك نقاطه أو تغيير فرشاته ومادته، فتُعاد رسم الطبقة الفرعية فورًا. أضف المسارات بأداة المسار.
+	Pattern scale	مقياس النمط
+	PBR - Metallic Roughness (TextureCraft)	PBR - خشونة ومعدنية (TextureCraft)
+	Per Material	لكل مادة
+	Perlin noise	ضوضاء بيرلن (Perlin)
+	Perspective	منظوري
+	Pick color	التقاط لون
+	Pick focus in the viewport	اختر نقطة التركيز في منفذ العرض
+	Pick point	تحديد نقطة
+	Pin light	ضوء مثبت (Pin Light)
+	Place as decal	وضع كملصق
+	Place on the surface	وضع على السطح
+	Place path points on the mesh	وضع نقاط المسار على المجسم
+	Planar projection	إسقاط مستوٍ
+	Plane	مستوٍ
+	PNG image	صورة PNG
+	Polygon fill	تعبئة مضلع
+	Pores	مسام
+	Position gradient	تدرج الموضع
+	Position jitter	اضطراب الموضع
+	Position X	الموضع X
+	Position Y	الموضع Y
+	Posterize	تبسيط الألوان (Posterize)
+	Preserve stroke positions on mesh	الاحتفاظ بمواضع الضربات على المجسم
+	Press a key...	اضغط على مفتاح...
+	Procedurals	إجرائيات
+	Project	المشروع
+	Project configuration	تكوين المشروع
+	Project Configuration...	تكوين المشروع...
+	Project Mesh (LP)	مجسم الإسقاط (LP)
+	Project opened	تم فتح المشروع
+	PROJECT SETTINGS	إعدادات المشروع
+	Project template	قالب المشروع
+	Projection	الإسقاط
+	Projection mask of {layer}	إسقاط قناع {layer}
+	Projection on {layer}	إسقاط على {layer}
+	Projection paints in the 3D view	يرسم الإسقاط في العرض ثلاثي الأبعاد
+	Projection: move the stencil	الإسقاط: نقل الستنسل
+	Projection: rotate the stencil	الإسقاط: تدوير الستنسل
+	Projection: scale the stencil	الإسقاط: تغيير مقياس الستنسل
+	Projects and meshes	المشاريع والمجسمات
+	Properties	الخصائص
+	Put the stencil back in the middle of the view at its starting size and rotation	أعد الستنسل إلى وسط العرض بحجمه ودورانه الابتدائيين
+	Quarter	ربع
+	Quick mask	قناع سريع
+	Quick mask stroke	ضربة القناع السريع
+	Quit	إنهاء
+	Radial settings	إعدادات التناظر الدائري
+	Radial symmetry	تناظر دائري
+	Radius (texels at 2K)	نصف القطر (تكسل بدقة 2K)
+	Range	النطاق
+	Raw curvature	الانحناء الخام
+	Re-cook	إعادة الحساب
+	Read the mesh file again, keeping the layers and painted strokes	يعيد قراءة ملف المجسم مع الاحتفاظ بالطبقات والضربات المرسومة
+	Reads the curvature map as baked: changing the mode or a size turns detail sizes on.	يقرأ خريطة الانحناء كما خُبزت: تغيير الوضع أو أحد الأحجام يفعّل أحجام التفاصيل.
+	Rebind any menu item, tool or command	إعادة ربط أي عنصر قائمة، أو أداة أو أمر
+	Recent projects	المشاريع الأخيرة
+	Records the stack up to this layer. Fill effects in masks (and fill layers) above can read it as a source.	يسجل المكدس حتى هذه الطبقة. يمكن لتأثيرات التعبئة في الأقنعة (وطبقات التعبئة) بالأعلى قراءته كمصدر.
+	Rectangle fill	تعبئة مستطيلة
+	Reimport mesh	إعادة استيراد المجسم
+	Relative to Bounding Box	بالنسبة إلى صندوق الإحاطة
+	Relative to Low Mesh	بالنسبة إلى المجسم منخفض التفاصيل
+	Relative to Min/Max	بالنسبة إلى الحد الأدنى والأقصى
+	Relative to Ray Distances	بالنسبة إلى مسافات الأشعة
+	Relative to the bounding box diagonal.	نسبة إلى قطر المربع المحيط.
+	Remove Cage	إزالة القفص
+	Remove channel	إزالة القناة
+	Remove effect	إزالة التأثير
+	Remove last	إزالة الأخير
+	Remove layer	إزالة الطبقة
+	Remove layer(s)	إزالة الطبقة (الطبقات)
+	Remove mask	إزالة القناع
+	Remove point	إزالة النقطة
+	Remove resolution override	إزالة تجاوز الدقة
+	Remove resource	إزالة المورد
+	Remove Skew Correction	إزالة تصحيح الانحراف
+	Remove skew correction	إزالة تصحيح الانحراف
+	Remove the shortcut	إزالة الاختصار
+	Remove this output	إزالة هذا المخرج
+	Remove unused resources...	إزالة الموارد غير المستخدمة...
+	Rename the selected template	إعادة تسمية القالب المحدد
+	Render on the CPU	التصيير على المعالج (CPU)
+	RENDERING	التصيير
+	Rendering	التصيير
+	Rendering (path traced)	التصيير (بتتبع المسار)
+	Rendering on CPU: {n} / {max} samples, {s} s	التصيير على المعالج (CPU): {n} / {max} عينة، {s} ث
+	Rendering on GPU: {n} / {max} samples, {s} s	التصيير على المعالج الرسومي (GPU): {n} / {max} عينة، {s} ث
+	Rendering, path traced	التصيير، بتتبع المسار
+	Replace Color	استبدال اللون
+	Replace layout	استبدال التخطيط
+	Replacement color	لون الاستبدال
+	Report a bug...	الإبلاغ عن خطأ...
+	Rescan the library folder	إعادة فحص مجلد المكتبة
+	Reset	إعادة تعيين
+	Reset all	إعادة ضبط الكل
+	Reset Painted Cage	إعادة تعيين القفص المرسوم
+	Reset panel layout	إعادة تعيين تخطيط اللوحات
+	Reset stencil	إعادة تعيين الستنسل
+	Reset the panels, view layout, zoom and every other view setting to their defaults? Settings and shortcuts stay. To reset only the panels, use Reset panel layout.	هل تريد إعادة اللوحات وتخطيط العرض والتكبير وكل إعدادات العرض الأخرى إلى قيمها الافتراضية؟ تبقى الإعدادات والاختصارات كما هي. لإعادة تعيين اللوحات فقط، استخدم إعادة تعيين تخطيط اللوحات.
+	Reset to defaults	إعادة الضبط إلى الإعدادات الافتراضية
+	Reset to {shortcut}	إعادة الضبط إلى {shortcut}
+	Reset UI	إعادة ضبط واجهة المستخدم
+	Resizing	تغيير الحجم
+	Restore Defaults	استعادة الإعدادات الافتراضية
+	Restore every default shortcut	استعادة كل الاختصارات الافتراضية
+	Return to Painting Mode	العودة إلى نمط الرسم
+	Return to this step	العودة إلى هذه الخطوة
+	Right view	عرض أيمن
+	Right-click a layer > Create smart mask	انقر بزر الفأرة الأيمن على طبقة > إنشاء قناع ذكي
+	Right-click a layer > Create smart material	انقر بزر الفأرة الأيمن على طبقة > إنشاء مادة ذكية
+	RMB drag	سحب بزر الفأرة الأيمن
+	Rotation (degrees)	التدوير (بالدرجات)
+	rough	خشونة
+	Roughness	الخشونة
+	Roughness from glossiness	الخشونة من الصفاء
+	Round	دائري
+	Rounded cube	مكعب مدور الزوايا
+	S + left-drag rotates (with Shift in 15° steps), S + right-drag scales, S + middle-drag moves; or use Position X / Y.	S + سحب بزر الفأرة الأيسر يدوّر (مع Shift بخطوات 15°)، وS + سحب بزر الفأرة الأيمن يغيّر المقياس، وS + سحب بزر الفأرة الأوسط ينقل؛ أو استخدم الموضع X / Y.
+	Samples	العينات
+	Sampling Radius	نصف قطر العينات
+	Save a copy...	حفظ نسخة...
+	Save as...	حفظ باسم...
+	Save current brush	حفظ الفرشاة الحالية
+	Save current layout as...	حفظ التخطيط الحالي باسم...
+	Save current layout...	حفظ التخطيط الحالي...
+	Save current project as template	حفظ المشروع الحالي كقالب
+	Save layout	حفظ التخطيط
+	Save render...	حفظ التصيير...
+	Save the changes to {name} before closing?	هل تريد حفظ التغييرات في {name} قبل الإغلاق؟
+	Save the changes to {name} first?	هل تريد حفظ التغييرات في {name} أولًا؟
+	Save UI Layout	حفظ تخطيط الواجهة
+	Save view as camera	حفظ المنظور ككاميرا
+	Saved layout {name}	تم حفظ التخطيط {name}
+	Saved UI layout {path}	تم حفظ تخطيط الواجهة {path}
+	Saved {path}	تم الحفظ في {path}
+	Saving UI layouts to files is available in the desktop app	حفظ تخطيطات الواجهة إلى ملفات متاح في تطبيق سطح المكتب
+	Saving uses the other cores and at most this share of the free RAM. At least one core always works.	يستخدم الحفظ الأنوية الأخرى وحدًا أقصى بهذه النسبة من الذاكرة الحرة. يعمل نواة واحدة على الأقل دائمًا.
+	Scale	المقياس
+	Scale / tiling	المقياس / التكرار
+	Scaling Divisor	قاسم المقياس
+	scatter	تشتت
+	Scatter color	لون التشتت
+	Scatter radius	نصف قطر التشتت
+	Scattering weight	وزن التشتت
+	Scratches	خدوش
+	Screen	شاشة (Screen)
+	Screenshot of the viewport	لقطة شاشة لمنفذ العرض
+	Seams Intensity	شدة الوصلات
+	Search all assets	البحث في جميع الأصول
+	Search commands or keys	البحث في الأوامر أو المفاتيح
+	Secondary Rays	أشعة ثانوية
+	Seed	البذرة العشوائية (Seed)
+	Select a layer	تحديد طبقة
+	Select a paint layer or a layer's mask to fill	حدد طبقة رسم أو قناع طبقة للتعبئة
+	Select an output template	تحديد قالب إخراج
+	Select source	تحديد المصدر
+	Select the layer content	تحديد محتوى الطبقة
+	Select the mask (Alt+click: show it in the viewport)	تحديد القناع (Alt+نقر: عرضه في منفذ العرض)
+	Select...	تحديد...
+	Selection mode	وضع التحديد
+	Self Intersection	التقاطع الذاتي
+	Self Occlusion	انسداد ذاتي
+	Settings...	الإعدادات...
+	Shader instance	نسخة المظلل
+	Shader Settings	إعدادات المظلل
+	Shadows	الظلال
+	Sharpen	توضيح الحواف (Sharpen)
+	sheen	لمعان
+	Sheen color	لون اللمعان
+	sheen color	لون اللمعان
+	Sheen color × weight	لون اللمعان × الوزن
+	sheen rough	خشونة اللمعان
+	Sheen roughness	خشونة اللمعان
+	Sheen weight	وزن اللمعان
+	Shift + LMB	Shift + زر الفأرة الأيسر
+	Shift + RMB drag	سحب بـ Shift + زر الفأرة الأيمن
+	Shift + wheel	Shift + عجلة الفأرة
+	Shortcuts list...	قائمة الاختصارات...
+	Show all	إظهار الكل
+	Show at startup	إظهار عند بدء التشغيل
+	Show axis	إظهار المحور
+	Show axis position manipulator	إظهار أداة تحريك موضع المحور
+	Show cursor	إظهار المؤشر
+	Show entire mesh	إظهار المجسم كاملاً
+	Show for Selected Texture Set Only	العرض لمجموعة الخامات المحددة فقط
+	Show intersection	إظهار التقاطع
+	Show log...	إظهار السجل...
+	Show on all parts	إظهار على جميع الأجزاء
+	Show or hide texture sets	إظهار مجموعات الخامات أو إخفاؤها
+	Show or hide the layer	إظهار أو إخفاء الطبقة
+	Show or hide the texture set	إظهار أو إخفاء مجموعة الخامات
+	Show plane	إظهار المستوى
+	Show UV wireframe in the 2D view	إظهار الهيكل السلكي لـ UV في العرض ثنائي الأبعاد
+	Show wireframe in the 3D view	إظهار الهيكل السلكي في العرض ثلاثي الأبعاد
+	Signed addition (AddSub)	جمع ذو إشارة (AddSub)
+	Size in screen space	الحجم في فضاء الشاشة
+	Size jitter	اضطراب الحجم
+	Size of the textures the viewport shows: lower uses less GPU memory with large texture sets. Painting and export keep full resolution.	حجم الخامات التي يعرضها منفذ العرض: الحجم الأصغر يستهلك ذاكرة GPU أقل مع مجموعات الخامات الكبيرة. يحتفظ الرسم والتصدير بالدقة الكاملة.
+	Skew Correction	تصحيح الانحراف
+	Skew Correction Method	طريقة تصحيح الانحراف
+	Slope Blur	تمويه المنحدر (Slope Blur)
+	Slope scale	مقياس المنحدر
+	Smart mask saved to {path}	تم حفظ القناع الذكي في {path}
+	Smart masks	أقنعة ذكية
+	Smart material saved to {path}	تم حفظ المادة الذكية في {path}
+	Smart materials	مواد ذكية
+	Smooth	ناعم
+	Smudge	تلطيخ (Smudge)
+	Smudge on {layer}	تلطيخ على {layer}
+	Soft light	ضوء خافت (Soft Light)
+	Solo layer	عرض الطبقة منفردة
+	Solo layer without its mask	عرض الطبقة منفردة بدون قناعها
+	Solo: {layer}	عرض منفرد: {layer}
+	Solo: {layer} (mask ignored)	عرض منفرد: {layer} (تم تجاهل القناع)
+	Source  U {u}  V {v}	المصدر  U {u}  V {v}
+	spec	لمعان
+	Specular	اللمعان (Specular)
+	specular	لمعان
+	Specular level	مستوى اللمعان
+	Sphere	كرة
+	Spherical projection	إسقاط كروي
+	Spray	رش (Spray)
+	Spread Angle	زاوية الانتشار
+	Stamp depth	عمق الطبعة
+	Start window	نافذة البدء
+	Starting render...	بدء التصيير...
+	Stencil	ستنسل (Stencil)
+	Steps	الخطوات
+	Streaks	خطوط
+	Stripes	أشرطة
+	Stroke opacity	عتامة الضربة
+	Submesh	مجسم فرعي
+	Subsampling 2x2	استعيان فرعي 2×2
+	Subsampling 4x4	استعيان فرعي 4×4
+	Subsampling 8x8	استعيان فرعي 8×8
+	Subsurface scattering	تشتت تحت السطح (SSS)
+	Symmetry	التناظر
+	Symmetry color display	لون عرض التناظر
+	Symmetry settings	إعدادات التناظر
+	System title bar (applies on restart)	شريط عنوان النظام (يُطبّق عند إعادة التشغيل)
+	Tangent | Wrap	مماس | التفاف
+	Template name	اسم القالب
+	Temporal anti-aliasing (refines the 3D view while it is still)	تنعيم حواف زمني (يحسّن العرض ثلاثي الأبعاد أثناء ثباته)
+	Texture resolution	دقة الخامة
+	Texture set '{name}' is not active for painting. Select it in the Texture Sets list.	مجموعة الخامات '{name}' غير نشطة للرسم. حددها في قائمة مجموعات الخامات.
+	Texture set channels	قنوات مجموعة الخامات
+	Texture set resolution	دقة مجموعة الخامات
+	Texture Set Settings	إعدادات مجموعة الخامات
+	Texture Sets	مجموعات الخامات
+	Texture sets	مجموعات الخامات
+	TextureCraft had to close:	اضطر TextureCraft إلى الإغلاق:
+	TextureCraft PBR - Metallic Roughness	TextureCraft PBR - خشونة ومعدنية
+	TextureCraft PBR - Specular Glossiness	TextureCraft PBR - لمعان وصفاء
+	TextureCraft project	مشروع TextureCraft
+	TextureCraft project or mesh	مشروع أو مجسم TextureCraft
+	Textures	الخامات
+	Textures embedded; for game engines and most viewers	الخامات مدمجة؛ لمحركات الألعاب ومعظم برامج العرض
+	Textures packaged; for USD tools and AR Quick Look	الخامات محزومة؛ لأدوات USD وميزة المعاينة السريعة للواقع المعزز
+	That name is taken	هذا الاسم مستخدم بالفعل
+	The bake worker stopped	توقف عامل الخبز
+	The eraser removes paint from the enabled channels.	تزيل الممحاة الطلاء من القنوات الممكنة.
+	The file dialog couldn't be shown: {error}	تعذر عرض نافذة الملفات: {error}
+	The first stroke sets the offset from the source.	تحدد الضربة الأولى الإزاحة عن المصدر.
+	The GPU couldn't render this scene: {error}	تعذر على معالج الرسوميات (GPU) تصيير هذا المشهد: {error}
+	The image's alpha cuts the decal's shape; faces turned away and surfaces beyond its depth stay clear.	تقطع ألفا الصورة شكل الملصق؛ وتبقى الوجوه المتجهة بعيداً والأسطح التي تتجاوز عمقها واضحة.
+	The last edit of the template "{name}" is not saved: {error}. Switching away drops it.	لم يتم حفظ آخر تعديل للقالب "{name}": {error}. سيؤدي التبديل إلى تجاهله.
+	The mesh file the project is built on. Hover the path to see it in full.	ملف المجسم الذي يقوم عليه المشروع. مرّر المؤشر فوق المسار لرؤيته كاملاً.
+	The next click in the 3D view moves the decal there	النقر التالي في العرض ثلاثي الأبعاد ينقل الملصق إلى هناك
+	The project changed while the dialog was open, so nothing was done	تغيّر المشروع أثناء فتح النافذة، لذا لم يُنفَّذ أي إجراء
+	The resize worker stopped	توقف عامل تغيير الحجم
+	The UV tiles (UDIMs) of each texture set, shown for reference. Change them in Texture Set Settings.	بلاطات UV (UDIM) لكل مجموعة خامات، للاطلاع فقط. غيّرها من إعدادات مجموعة الخامات.
+	There is no mesh file to read again. Select one.	لا يوجد ملف مجسم لإعادة قراءته. حدّد ملفاً.
+	These are the brush's material channels, the same ones Paint writes and the Material tab shows. A channel the selected layer does not have is skipped.	هذه هي قنوات المادة الخاصة بالفرشاة، وهي نفسها التي يكتبها الرسم وتعرضها علامة تبويب المادة. يتم تخطي أي قناة لا تحتويها الطبقة المحددة.
+	Thin areas	المناطق الرقيقة
+	Threshold	العتبة (Threshold)
+	Tile	تكرار (Tile)
+	Tiles	بلاطات
+	Title bar	شريط العنوان
+	Toggle mask	تبديل القناع
+	Tolerance	التفاوت (Tolerance)
+	Tone mapping	مطابقة درجات الألوان (Tone mapping)
+	Top view	عرض علوي
+	Torus	طارة (Torus)
+	transm	نفاذية
+	Transmission	النفاذية (Transmission)
+	Tri-planar projection	إسقاط ثلاثي المستويات (Tri-planar)
+	Triangle fill	تعبئة مثلث
+	Triangle fills single triangles, Polygon whole quads and n-gons, Mesh the connected geometry, UV island the UV islands	المثلث يملأ مثلثات منفردة، والمضلع رباعيات ومضلعات كاملة، والمجسم الهندسة المتصلة، وجزيرة UV جزر UV
+	Turn the environment light (3D view)	تدوير إضاءة البيئة (العرض ثلاثي الأبعاد)
+	Twill weave	نسيج مائل
+	UDIM plane	مستوي UDIM
+	UDIM tiles painted by this texture set, each at the set's size	بلاطات UDIM المرسومة بمجموعة الخامات هذه، كل منها بحجم المجموعة
+	UI layout	تخطيط الواجهة
+	UI layout: {error}	تخطيط الواجهة: {error}
+	UI layouts	تخطيطات الواجهة
+	UI {ms} ms	واجهة المستخدم {ms} مللي ثانية
+	Unfinished template edit	تعديل قالب غير مكتمل
+	Uniform	موحد (Uniform)
+	Uniform value	قيمة موحدة
+	USD binary, textures alongside	USD ثنائي، الخامات بجانبه
+	USD text, textures alongside	USD نصي، الخامات بجانبه
+	USDZ with textures	USDZ مع الخامات
+	Use an equirectangular .hdr or .exr image as the environment	استخدم صورة .hdr أو .exr متساوية المستطيلات كبيئة
+	Use as brush alpha	استخدام كألفا للفرشاة
+	Use Low Poly Mesh as High Poly Mesh	استخدام المجسم منخفض الدقة كمجسم عالي الدقة
+	Use the control channel or `texturecraft-cli render` for screenshots	استخدم قناة التحكم أو الأمر `texturecraft-cli render` لالتقاط لقطات الشاشة
+	Use the operating system's window frame and buttons instead of TextureCraft's own title bar	استخدام إطار وأزرار نافذة نظام التشغيل بدلاً من شريط عنوان TextureCraft الخاص
+	Use this brush (keeps its size)	استخدام هذه الفرشاة (مع الحفاظ على حجمها)
+	UV checker	رقعة فحص UV
+	UV island fill	تعبئة جزيرة UV
+	UV projection	إسقاط UV
+	UV Seams	فواصل UV
+	UV Tile settings (UDIMs)	إعدادات بلاطات UV (UDIM)
+	UV tile {tile} resolution	دقة بلاطة UV {tile}
+	UV tiles	بلاطات UV
+	UV tiles (UDIM)	بلاطات UV (UDIM)
+	UV transformations	تحويلات UV
+	Value Bounds Max	الحد الأقصى للقيمة
+	Value Bounds Min	الحد الأدنى للقيمة
+	Version: {version} ({gpu})	الإصدار: {version} ({gpu})
+	Vertex Color	لون الرأس
+	View through this camera	الرؤية من خلال هذه الكاميرا
+	Viewer settings	إعدادات العارض
+	Viewport	منفذ العرض
+	Viewport and brush (fixed)	منفذ العرض والفرشاة (ثابت)
+	Views	طرق العرض
+	Visible polygons only	المضلعات المرئية فقط
+	Vivid light	ضوء ساطع (Vivid Light)
+	Voronoi	فورونوي (Voronoi)
+	Warp	التواء (Warp)
+	Warp Directional	التواء اتجاهي
+	Wavefront OBJ with MTL, textures alongside	Wavefront OBJ مع MTL، والخامات بجانبه
+	WebGPU isn't available in this browser, so TextureCraft runs on WebGL2: Rendering mode path traces on the CPU (slower) and large texture sets show at reduced resolution. A current Chrome, Edge or Safari has WebGPU.	WebGPU غير متاح في هذا المتصفح، لذا يعمل TextureCraft على WebGL2: نمط التصيير يتتبع المسار على المعالج (أبطأ) ومجموعات الخامات الكبيرة تظهر بدقة مخفضة. يتوفر WebGPU في الإصدارات الحديثة من Chrome وEdge وSafari.
+	What the 3D view shows while the bake runs: the newest finished map, one finished map, or the material. Maps not baked yet show a neutral value.	ما يعرضه العرض ثلاثي الأبعاد أثناء الخبز: أحدث خريطة مكتملة، أو أي خريطة مكتملة تختارها، أو الخامة. الخرائط التي لم تُخبز بعد تعرض قيمة محايدة.
+	Wheel / Alt + RMB drag	العجلة / سحب بـ Alt + زر الفأرة الأيمن
+	Width (texels at 2K)	العرض (تكسل بدقة 2K)
+	Wood grain	حبيبات الخشب
+	Works in texture space, like the blur: it does not cross UV seams.	يعمل في فضاء الخامات، مثل التمويه: لا يعبر درزات UV.
+	World Space Normal	ناظم الفضاء العالمي
+	Write 1 minus the value in this channel	كتابة 1 ناقص القيمة في هذه القناة
+	Yellow / blue	أصفر / أزرق
+	Zoom	تكبير/تصغير
+	Zoom: press and drag up to move closer, down to move away	تكبير/تصغير: اضغط واسحب لأعلى للاقتراب ولأسفل للابتعاد
+	Zoom: press and drag up to zoom in, down to zoom out	تكبير/تصغير: اضغط واسحب لأعلى للتكبير ولأسفل للتصغير
+	{action} (undone)	{action} (تم التراجع)
+	{count} effects	{count} تأثيرات
+	{file}: add above the selected layer (or drag it into the layer stack or onto the viewport)	{file}: إضافة فوق الطبقة المحددة (أو اسحبها إلى مكدس الطبقات أو إلى منفذ العرض)
+	{file}: replace the selected layer's mask (or drag it onto a layer in the stack)	{file}: استبدل قناع الطبقة المحددة (أو اسحبه إلى طبقة في المكدس)
+	{key} + LMB	{key} + زر الفأرة الأيسر
+	{key} + LMB drag	سحب بـ {key} + زر الفأرة الأيسر
+	{key} + MMB drag	سحب بـ {key} + زر الفأرة الأوسط
+	{key} + RMB drag	سحب بـ {key} + زر الفأرة الأيمن
+	{name} copy	نسخة من {name}
+	{n} bits	{n} بت
+	{n} control points. Click the mesh (or the 2D view) to add points and drag them to adjust; click the first point to close the path. Enter paints it with the brush (a closed, filled path fills its inside), Esc cancels.	{n} نقاط تحكم. انقر على المجسم (أو العرض ثنائي الأبعاد) لإضافة نقاط واسحبها للضبط؛ وانقر على النقطة الأولى لإغلاق المسار. مفتاح Enter يرسمه بالفرشاة (المسار المغلق والمملوء يملأ داخله)، وEsc يلغي.
+	{n} items share a shortcut; the first one listed wins.	{n} عناصر تشترك في نفس الاختصار؛ العنصر الأول المدرج له الأولوية.
+	{pattern} (scale {scale}, seed {seed})	{pattern} (المقياس {scale}، البذرة {seed})

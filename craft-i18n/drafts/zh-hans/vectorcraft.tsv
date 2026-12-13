@@ -1,0 +1,318 @@
+# Drafts of locales/zh-hans/vectorcraft.tsv: rows not yet accepted by a Reviewer.
+	Add as Single Graphic
+	Add to Custom Dictionary
+	Apply Gradient Preset
+	Apply SVG Filter
+	Automatic Plane Positioning
+	Bulgarian
+	Cancel Image Trace
+	Cancel Opening
+	Caps Lock Cursor State
+	Catalan
+	Change in Custom Dictionary
+	Check Spelling
+	Check for Updates…
+	Chinese
+	Configure Shape
+	Croatian
+	Czech
+	Danish
+	Delete Gradient Preset
+	Delete SVG Filter
+	Delete from Custom Dictionary
+	Drop Script Engine
+	Edit Character Style
+	Edit Paragraph Style
+	Edit Profile
+	Expand as Wireframes
+	Export All Open Documents
+	Finnish
+	German: Swiss
+	Glyph Categories
+	Gradient Presets
+	Heavy Blur
+	Import Metadata Template…
+	Import SVG Filter…
+	List Installed Scripts
+	List Script Engines
+	Map Graphic
+	Metadata Templates
+	Move Document
+	Move Object on Path
+	Move Type Path Handle
+	Neon & Glow
+	New Document Profiles
+	New SVG Filter
+	No Suggestions
+	Norwegian
+	PSD Info
+	Polish
+	Reset Profile
+	Reshape Type Path
+	Rough Edges
+	SVG Filter
+	Save Gradient Preset
+	Select Object on Path
+	Select Symbol Instance Part
+	Serbian: Cyrillic
+	Serbian: Latin
+	Set Panel View
+	Show Hidden Panels at Edge
+	Soft Blur
+	Spelling Suggestions
+	Stroke Weight Down
+	Stroke Weight Up
+	Swedish
+	Thicken
+	Thin
+	Add art with Add as Single Graphic, or drop art here.
+	Anchor Point of Perspective Artwork
+	Dimension Lines
+	Dimension Text
+	Duplicate Effects
+	Extension Lines
+	Face
+	Hide Presets
+	Intersection of Gridlines
+	Invalid panel layout; restored the default dock
+	Line Gap
+	Manage Profiles
+	Mapped graphics
+	Materials
+	NEW DOCUMENT PROFILES
+	Pick a graphic above to map it onto the object.
+	Remove Graphic
+	Replace the selected 3D objects with the edges of their faces, as stroked paths.
+	Save Gradient Preset…
+	Select a 3D object to map the graphic onto it.
+	Show Presets
+	The selected objects have different graphics.
+	Units & Scale
+	VectorCraft Updates
+	Word Gap
+	Edit SVG Filter
+	Import SVG Filter
+	Remove Effects
+swatch	Amber
+swatch	Aqua
+swatch	Azure
+swatch	Black
+swatch	Blue
+swatch	Bright Blue
+swatch	Bright Green
+swatch	Bright Red
+swatch	Bright Violet
+swatch	Bright Yellow
+swatch	Brights
+swatch	Brown
+swatch	Chocolate
+swatch	Coffee
+swatch	Copper
+swatch	Cyan
+swatch	Cyan Green
+swatch	Emerald
+swatch	Espresso
+swatch	Grays
+swatch	Green
+swatch	Indigo
+swatch	Lime
+swatch	Magenta
+swatch	Ocean
+swatch	Orange
+swatch	Orange Red
+swatch	Pink
+swatch	Purple
+swatch	Radial White, Black
+swatch	Red
+swatch	Rose
+swatch	Rust
+swatch	Sand
+swatch	Sunset
+swatch	Tan
+swatch	Teal
+swatch	Violet
+swatch	Walnut
+swatch	White
+swatch	White, Black
+swatch	Yellow
+swatch	Yellow Green
+swatch	[None]
+swatch	[Registration]
+@msg	`anchor` must be a [subpath, anchor] pair
+@msg	`anchor` needs `id`, the path the point is on
+@msg	`artboard` must be a whole number
+@msg	`artboard` must be an artboard's index
+@msg	`artboards` must contain whole numbers
+@msg	`baseAlong` must be one of x, y
+@msg	`family` is required
+@msg	`family` must be a string
+@msg	`fontAxes` must be an object of axis tags and values, such as {{"wght": 650}}
+@msg	`from.byte` is past the end of {id}'s text
+@msg	`from.byte` must be a whole number
+@msg	`from.id` must be a type object's id
+@msg	`from.id` {id} is not a type object
+@msg	`from.id` {id} is not one of the type objects checked
+@msg	`from` must be {{id, byte}}
+@msg	`from` takes id and byte, not `{k}`
+@msg	`glyphForm` must be one of {_1}
+@msg	`index` must be a whole number
+@msg	`index` must be the index of an applied SVG filter
+@msg	`items` is a list of {{kind, item}}
+@msg	`items` must be a list of {{id, points}}
+@msg	`items` must be an array of {{id, anchors}}
+@msg	`limit` must be a whole number from 1 to {MAX_SIMILAR}
+@msg	`lineWidth` must be a number, not {w}
+@msg	`lineWidth` must be from {min} to {max} pt, not {w}
+@msg	`max` must be 1 to {MAX_WORDS}
+@msg	`panel` is swatches, graphicStyles or symbols
+@msg	`reference` must be a whole number from 0 to 8
+@msg	`ringSeed` must be below 2^53, not {r}
+@msg	`showImportOptions` must be true or false
+@msg	`side` must be left, right or null
+@msg	`source` is the only path, line or label that graph group `target` stands for
+@msg	`start` is a number up to 1 (below 0: before an open path's start)
+@msg	`style` must be "pencil" or "brush", not {v}
+@msg	`tolerance` must be from {_1} to {_2} pt
+@msg	`words` must be a list of {{id, start, end}}
+@msg	`{_1}`: U+{_2} is a control character or past U+FFFF
+@msg	`{_1}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters
+@msg	`{code}` is not a code from U+0000 to U+FFFF
+@msg	`{font}`: `{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters
+@msg	`{font}`: `{name}`: characters must be a string
+@msg	`{font}`: `{name}`: {e}
+@msg	`{font}`: each character set must be {{name, characters, font…}}
+@msg	`{font}`: each character set needs a name
+@msg	`{font}`: unknown key `{k}` in a character set
+@msg	`{key}` must be a list of artboard indices
+@msg	`{key}` must be a non-empty list of artboard indices
+@msg	`{key}` must be a number from 0 to 1
+@msg	`{key}` must be a whole number between {min} and {max} (got {n})
+@msg	`{key}` must be a whole number of at least 0, not {v}
+@msg	`{key}` must be from 0 to {max} pt
+@msg	`{key}` must be from 0 to {max}, not {n}
+@msg	`{key}` must contain whole numbers
+@msg	`{k}` isn't an export setting: {_1}, openLocation
+@msg	`{name}` already carries the {_1} role
+@msg	`{name}` can't name a character set
+@msg	`{name}` isn't a global or spot color
+@msg	`{name}`: U+{code} is a control character or past U+FFFF
+@msg	`{name}`: U+{code} is listed twice
+@msg	`{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters
+@msg	`{name}`: a composite font keeps at most {CUSTOM_SETS_MAX} character sets
+@msg	`{name}`: custom must be a list of character sets
+@msg	`{raw}` can't name a character set (1 to {COMPOSITE_NAME_MAX} characters, no control characters)
+@msg	`{var_key}` must be from {_1} to {most}
+@msg	a composite font keeps at most {CUSTOM_SETS_MAX} character sets
+@msg	a document holds at most {_1} SVG filters, and applying a default filter adds it
+@msg	a new document has no artboard
+@msg	a slice's text has more than the {MAX_SLICE_TEXT} characters a PSD file holds
+@msg	a word's `id` must be a type object's id
+@msg	a word's `{k}` must be a whole number
+@msg	alignToPixelGrid must be true or false
+@msg	an image is too large to draw
+@msg	an image of {sw} × {sh} pixels is too large to resample
+@msg	anchor [{_1}, {_2}] of object {id} is not a selected anchor point
+@msg	byColor needs the seam fills' group under every path: move it to the bottom or delete it
+@msg	can't open `{_1}`: not a PDF
+@msg	cannot apply brush `{name}`: path has no stroke
+@msg	could not decode image: {_1}
+@msg	data set `{name}` holds a graph value for `{var}` with {_1}
+@msg	data set `{name}` holds a graph value for `{var}` without rows or series
+@msg	data set `{name}` holds an image value for `{var}` that isn't a file's absolute path
+@msg	data set `{set}` holds a graph value for `{var}` longer than {MAX_GRAPH_CSV} bytes
+@msg	data set `{set}` holds a graph value for `{var}` with {_1}
+@msg	data set `{set}` holds a value for `{_1}` that isn't {what}
+@msg	data set `{set}` holds a value for `{var}` that isn't a graph's `data` element
+@msg	each format is an object {{format, scale?, suffix?}}
+@msg	each of `fonts` is {{family, style?}}; 1 to 1000 of them
+@msg	each of `items` is {{kind, item}}
+@msg	each of `words` must be {{id, start, end}}
+@msg	each of `words` takes id, start and end, not `{k}`
+@msg	files must be {{name, dataBase64}}
+@msg	give `anchor` or `guide`, not both
+@msg	give `matches`: [{{kind, name, target}}]
+@msg	give `points` or `rect`, not both
+@msg	give the settings to change, e.g. {{"formats": [{{"format": "png", "scale": "2x"}}]}}
+@msg	give {{key, value}} or {{values}}
+@msg	image is too large to draw
+@msg	importSlices must be true or false
+@msg	invalid 16-bit pixel buffer
+@msg	invalid 8-bit pixel buffer
+@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully
+@msg	linkPages can't be used with textAs: outlines: linked pages show the file's own type
+@msg	linkPages can't open a file with a password: linked pages are read again without it
+@msg	linkPages must be true or false
+@msg	linkPages needs the file's path: linked pages are read from it
+@msg	linkPages: `{file}` is over {_1} MB
+@msg	linkPages: `{file}` isn't a PDF or a PDF-compatible .ai file
+@msg	match applies only with scope {scopes}
+@msg	match must be a paint as the document stores it
+@msg	missing `map` (rows [{{from, to}}] or {{current: new}})
+@msg	missing `newName` or `kind`
+@msg	missing `role`
+@msg	missing `swatch`
+@msg	mode must be replace or append
+@msg	no character set
+@msg	no panels are docked on the {_1} side
+@msg	no pattern `{pat}`
+@msg	no selected object fits on the sheet
+@msg	pdfs `single` writes artboards as the pages of one PDF: assets, layers and selection `each` write a PDF each
+@msg	plugin.remove: {_1}: {e}: nothing was removed
+@msg	preserveText writes type layers: it needs layers: true
+@msg	quotes must be {{double?, single?}}
+@msg	rect is [x, y, width, height] in points, with a width and a height above 0
+@msg	scope applies to a click: leave out points
+@msg	scope must be "one", "connected" or "samePaint"
+@msg	select a path that is neither locked nor hidden: text, images and symbol instances can't have a fold line role
+@msg	select another anchor point to align to the key anchor
+@msg	select at most {MAX_SHAPES} objects to nest
+@msg	slice {number} has no finite bounds and can't be written to PSD
+@msg	sort `{x}`: name, kind, status or size
+@msg	style `{style}` of `{family}` is not available
+@msg	text must be {{characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}}
+@msg	textureImage: give {{path}} or {{name, dataBase64}} of an image file, or a texture as effect.list gives it
+@msg	the RGB policy can't be {_1}
+@msg	the character at byte {start} is not drawn: it falls before its path's start
+@msg	the composite fonts make a file larger than 4 MB, which Import can't read; export fewer of them
+@msg	the decoded samples don't fit the image
+@msg	the document has {count} slices, more than the {MAX_SLICES} a PSD file holds
+@msg	the document it was dropped on was closed
+@msg	the document it was dropped on was reverted
+@msg	the image is too large to change
+@msg	the image is too large to draw
+@msg	the image's size can't be read
+@msg	the lines and labels in graph group {_1} have different appearance rows: pass `aligned: true` or their ids
+@msg	the margin leaves no room on the sheet
+@msg	the panels are not hidden
+@msg	the place cursor that asked for these import options is no longer loaded
+@msg	the plug-in store can't be locked
+@msg	the selection has nothing to nest
+@msg	the slices are too large for PSD (at most 4 GB)
+@msg	the {_1} file holds no records
+@msg	the {_1} header is damaged
+@msg	there is no artboard for the sheet
+@msg	there is no artboard {i}
+@msg	through applies to scope "connected"
+@msg	through must be an array of at most 4096 edge ids
+@msg	through: {id} is not an edge of {g}, or is given twice
+@msg	two character sets are named `{name}`
+@msg	unknown `by` "{name}": expected one of {_1}
+@msg	unknown key `{k}`; a font takes name, parts and custom
+@msg	unknown role `{id}`: cut, crease, partialCut or perforation
+@msg	unknown role `{id}`: cut, crease, partialCut, perforation or none
+@msg	variable `{_1}` starts or ends with white space or holds a control character, which a variable library can't hold
+@msg	words of {_1} overlap at byte {a}
+@msg	{C}: {_1}: {e}: nothing was installed
+@msg	{EXPORT_SELECTION} must be true or false, not {v}
+@msg	{_1} is not a type object
+@msg	{a}..{b} is not a word of {_1}'s text
+@msg	{label} failed: {e}
+@msg	{label}: the clipping masks hide the selected art
+@msg	{mode_key} is one of {ERASER_MODES}, not `{id}`
+@msg	{mode_key} is one of {ERASER_MODES}, not {other}
+@msg	{name} is a default SVG filter, and the document holds no copy of it to delete
+@msg	{path}: invalid pixel buffer
+@msg	{var_key} must be 0 or more
+@msg	{var_key} must be at most {most}
+@msg	{why} (the {_1} role's swatch; addon.packaging.setRoleSwatch picks another)
+@msg	{w} × {h} pixels take {rgba} bytes as RGBA

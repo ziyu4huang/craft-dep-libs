@@ -1,0 +1,191 @@
+# 简体中文 (zh-hans) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	关于 StencilCraft
+	Action	动作
+	Add Anchor Points	添加锚点
+	All Artwork Above	上方所有图稿
+	All Text Objects	所有文本对象
+	All on Same Layers	同层上的所有对象
+	Apply Last Effect	应用上一次效果
+	Auto Spell Check	自动拼写检查
+	Bevel	斜角
+	Blank	空白
+	Blank Document Presets ({count})	空白文档预设（{count}）
+	Bleed	出血
+	Brush size	笔刷大小
+	Character Spacing	字符间距
+	Character spacing	字符间距
+	Clean Up…	清理…
+	Clipping Masks	剪切蒙版
+	Close Path	闭合路径
+	Concentric	同心
+	Contiguous	连续
+	Contour	等高线
+	Convert Anchor Point	转换锚点
+	Copyright Symbol	著作权符号
+	Count	计数
+	Create Outlines	创建轮廓
+	Create Trim Marks	创建裁切标记
+	Crop Image	裁剪图像
+	Delete Point	删除点
+	Delete Preset	删除预设
+	Design File Compatibility	设计文件兼容性
+	Despeckle	去斑
+	Discard changes	放弃更改
+	Distribute Horizontally	水平分布
+	Distribute Vertically	垂直分布
+	Distribute spacing	间距均匀分布
+	Document Setup…	文档设置…
+	Documentation	文档
+	Edit Clipping Path	编辑剪切路径
+	Edit Custom Dictionary…	编辑自定义词典…
+	Edit Selection…	编辑所选对象…
+	Envelope Options…	封套选项…
+	Erase…	擦除…
+	Exclude	差集
+	Expand Appearance	扩展外观
+	Expand Shape	扩展形状
+	Expand…	扩展…
+	Export As PNG…	导出为 PNG…
+	Export As SVG…	导出为 SVG…
+	Export Selection…	导出所选对象…
+	Fill & Stroke	填色和描边
+	Fill Color	填色
+	Find Font…	查找字体…
+	Find and Replace…	查找和替换…
+	Fisheye	鱼眼
+	Font Family	字体系列
+	Font Family & Style	字体系列和样式
+	Font Family, Style & Size	字体系列、样式和字号
+	Free Distort	自由变形
+	Freehand	徒手画
+	Graphic Style	图形样式
+	Graphic Styles	图形样式
+	Greek	希腊语
+	Greyscale	灰度
+	Grid spacing	栅格间距
+	Group name	组名称
+	History…	历史记录…
+	Horizontal & Vertical Align Center	水平和垂直居中对齐
+	Horizontal Distribute Center	水平分布中心
+	Horizontal Distribute Left	水平分布左缘
+	Horizontal Distribute Right	水平分布右缘
+	Horizontal Distribute Space	水平分布间距
+	Image Trace	图像描摹
+	Image Trace…	图像描摹…
+	Image…	图像…
+	Increment angle	增量角度
+	Inner	内部
+	Inverse	反向
+	Lasso Select	套索选择
+	Library…	库…
+	Line Spacing	行距
+	Make Compound Path	制作复合路径
+	Make Guides	创建参考线
+	Make and Expand	创建并扩展
+	Make with Mesh…	用网格创建…
+	Make with Top Object	用顶层对象创建
+	Merge…	合并…
+	Minus Back	减去底层
+	Minus Front	减去顶层
+	Move…	移动…
+	New from Template…	从模板新建…
+	Next Object Above	上方下一个对象
+	Next Object Below	下方下一个对象
+	No Fill	无填充
+	No Recent Documents	没有最近的文档
+	Normal Screen Mode	正常屏幕模式
+	Objects	对象
+	Offset Path…	偏移路径…
+	Offset…	位移…
+	Open Paths	开放路径
+	Ornaments	装饰字形
+	Other Layers	其他图层
+	Outline Stroke	轮廓化描边
+	Outline view	轮廓视图
+	Page Setup	页面设置
+	Page width	页宽
+	Paste in Back	贴在后面
+	Paste in Front	贴在前面
+	Paste in Place	原位粘贴
+	Paste without Formatting	无格式粘贴
+	Pixel Preview	像素预览
+	Place…	置入…
+	Presentation Mode	演示模式
+	Preset Details	预设详细信息
+	Print Preview	打印预览
+	Print resolution	打印分辨率
+	Quit	退出
+	Rasterize…	栅格化…
+	Recent ({count})	最近使用（{count}）
+	Recent Fonts	最近字体
+	Recolor	重新着色
+	Recolor Artwork	重新着色图稿
+	Registered Trademark Symbol	注册商标符号
+	Registration Marks	套准标记
+	Release	释放
+	Release Compound Path	释放复合路径
+	Release Guides	释放参考线
+	Replicate	复制
+	Reset Bounding Box	重置定界框
+	Reset Rotate View	重置旋转视图
+	Reset Workspace	重置工作区
+	Reset with Warp…	以变形重置…
+	Reverse Path Direction	反转路径方向
+	Rotate 180°	旋转 180°
+	Rotate 90° Clockwise	顺时针旋转 90°
+	Rotate View	旋转视图
+	Rotate view	旋转视图
+	Rotate…	旋转…
+	Row	行
+	Same	相同
+	Save as PDF…	存为 PDF…
+	Scale…	缩放…
+	Selections	选区
+	Sentence case	句首大写
+	Shear	倾斜
+	Shear…	倾斜…
+	Show Hidden Characters	显示隐藏字符
+	Sides	边数
+	Smart Punctuation…	智能标点…
+	Smooth	平滑
+	Snap to Point	对齐点
+	Solid fill	纯色填充
+	Spelling…	拼写…
+	Spiral	螺旋
+	Split Into Grid…	分割为网格…
+	Start Recording	开始录制
+	Start angle	起点角度
+	Stencil	模板
+	Stray Points	游离点
+	Stroke Weight	描边粗细
+	Text Fill Color	文字填色
+	Text Stroke Color	文字描边颜色
+	Text size	文字大小
+	Title Case	词首大写
+	Trace	描摹
+	Transform Again	再次变换
+	Transform Each…	分别变换…
+	Trim View	裁切视图
+	Tutorials	教程
+	Type on a Path	路径文字
+	Unite	联集
+	Unlock All	全部解锁
+	Update Selection	更新选区
+	Variation	变化
+	Vertical Distribute Bottom	垂直分布下缘
+	Vertical Distribute Center	垂直分布中心
+	Vertical Distribute Space	垂直分布间距
+	Vertical Distribute Top	垂直分布上缘
+	Zoom to Selection	缩放到所选对象

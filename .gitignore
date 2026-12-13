@@ -1,0 +1,11 @@
+# Build outputs (the only things excluded — this repo is a self-contained
+# snapshot: clone it or download the zip and build as-is)
+target/
+*/target/
+products/
+
+# Sync scratch
+.vendor-staging/
+
+# OS noise
+.DS_Store

@@ -1,0 +1,411 @@
+# ქართული (ka) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	StencilCraft-ის შესახებ
+	Action	მოქმედება
+	Actions	მოქმედებები
+	Actual Size	რეალური ზომა
+	Add	დამატება
+	Add Anchor Points	საყრდენი წერტილების დამატება
+	Align	სწორება
+	All	ყველა
+	All Artwork Above	ზემოთ მდებარე მთელი ნახატი
+	All Text Objects	ყველა ტექსტური ობიექტი
+	All on Same Layers	ყველა იმავე შრეებზე
+	Angle	კუთხე
+	Appearance	იერსახე
+	Apply	გამოყენება
+	Apply Last Effect	ბოლო ეფექტის გამოყენება
+	Arc	რკალი
+	Auto Spell Check	მართლწერის ავტომატური შემოწმება
+	Average	საშუალო
+	Bevel	წაკვეთილი
+	Blank	ცარიელი
+	Blank Document Presets ({count})	ცარიელი დოკუმენტის პრესეტები ({count})
+	Bleed	ჭრისპირა არე
+	Bold	მუქი
+	Brightness	სიკაშკაშე
+	Bring Forward	წინ გადმოტანა
+	Bring to Front	წინა პლანზე გადმოტანა
+	Brush	ფუნჯი
+	Bullet	ბურთულა
+	Cancel	გაუქმება
+	Canvas	ტილო
+	Center	ცენტრში
+	Character	სიმბოლო
+	Character Spacing	სიმბოლოთა ინტერვალი
+	Character spacing	სიმბოლოთა ინტერვალი
+	Check Spelling…	მართლწერის შემოწმება…
+	Clean Up…	ზედმეტის მოცილება…
+	Clear	გასუფთავება
+	Clear Guides	დამხმარე ხაზების გასუფთავება
+	Clipping Mask	მომჭრელი ნიღაბი
+	Clipping Masks	მომჭრელი ნიღბები
+	Close	დახურვა
+	Close All	ყველას დახურვა
+	Close Path	ტრაექტორიის შეკვრა
+	Color	ფერი
+	Concentric	კონცენტრული
+	Contiguous	მომიჯნავე
+	Contour	კონტურები
+	Contrast	კონტრასტი
+	Convert Anchor Point	საყრდენი წერტილის გარდაქმნა
+	Convert to Shape	ფიგურად გარდაქმნა
+	Copy	კოპირება
+	Copyright Symbol	საავტორო უფლების სიმბოლო
+	Corner	კუთხე
+	Count	რაოდენობა
+	Create	შექმნა
+	Create Outlines	კონტურებად გარდაქმნა
+	Create Trim Marks	ჭრის ნიშნების შექმნა
+	Crop	ჩამოჭრა
+	Crop Image	გამოსახულების ჩამოჭრა
+	Custom	მორგებული
+	Custom…	მორგებული…
+	Cut	ამოჭრა
+	Dark	ბნელი
+	Default	ნაგულისხმევი
+	Delete	წაშლა
+	Delete Layer	შრის წაშლა
+	Delete Point	წერტილის წაშლა
+	Delete Preset	პრესეტის წაშლა
+	Deselect	მონიშვნის მოხსნა
+	Deselect All	ყველა მონიშვნის მოხსნა
+	Design File Compatibility	დიზაინის ფაილების თავსებადობა
+	Despeckle	ლაქების მოცილება
+	Discard	უგულებელყოფა
+	Distance	მანძილი
+	Distort	დეფორმაცია
+	Distribute Horizontally	ჰორიზონტალურად განაწილება
+	Distribute Vertically	ვერტიკალურად განაწილება
+	Distribute spacing	ინტერვალის თანაბრად განაწილება
+	Divide	დაყოფა
+	Document	დოკუმენტი
+	Document Setup…	დოკუმენტის პარამეტრები…
+	Documentation	დოკუმენტაცია
+	Done	მზადაა
+	Duplicate	დუბლირება
+	Edit	რედაქტირება
+	Edit Clipping Path	მომჭრელი ტრაექტორიის რედაქტირება
+	Edit Contents	შიგთავსის რედაქტირება
+	Edit Custom Dictionary…	მომხმარებლის ლექსიკონის რედაქტირება…
+	Edit Selection…	მონიშნულის რედაქტირება…
+	Effect	ეფექტი
+	Effects	ეფექტები
+	Ellipse	ელიფსი
+	Em Space	გრძელი შორისი
+	En Space	მოკლე შორისი
+	Entire Font	მთელი შრიფტი
+	Envelope Options…	გარსის პარამეტრები…
+	Eraser	საშლელი
+	Exclude	გამორიცხვა
+	Expand	გაშლა
+	Expand Appearance	იერსახის გაშლა
+	Expand Shape	ფიგურის გაშლა
+	Expand…	გაშლა…
+	Export As PNG…	PNG-ად ექსპორტირება…
+	Export As SVG…	SVG-ად ექსპორტირება…
+	Export Selection…	მონიშნულის ექსპორტირება…
+	File	ფაილი
+	File Info…	ფაილის ინფორმაცია…
+	Fill	შევსება
+	Fill & Stroke	შევსება და კონტური
+	Fill Color	შევსების ფერი
+	Filters	ფილტრები
+	Find Font…	შრიფტის ძებნა…
+	Find Next	შემდეგის ძებნა
+	Find and Replace…	ძებნა და ჩანაცვლება…
+	Fisheye	თევზის თვალი
+	Fit	მორგება
+	Fit to Page	გვერდში ჩატევა
+	Flag	დროშა
+	Flatten	გაბრტყელება
+	Flip Horizontal	ჰორიზონტალურად არეკვლა
+	Flip Vertical	ვერტიკალურად არეკვლა
+	Font	შრიფტი
+	Font Family	შრიფტის ოჯახი
+	Font Family & Style	შრიფტის ოჯახი და სტილი
+	Font Family, Style & Size	შრიფტის ოჯახი, სტილი და ზომა
+	Font Size	შრიფტის ზომა
+	Fonts	შრიფტები
+	Free Distort	თავისუფალი დეფორმაცია
+	Freehand	ხელით ხაზვა
+	Full Screen Mode	სრულეკრანიანი რეჟიმი
+	Gap	შუალედი
+	Glyphs	გლიფები
+	Graphic Style	გრაფიკული სტილი
+	Graphic Styles	გრაფიკული სტილები
+	Greek	ბერძნული
+	Greyscale	ნაცრისფერი ტონები
+	Grid	ბადე
+	Grid spacing	ბადის ბიჯი
+	Group	დაჯგუფება
+	Group name	ჯგუფის სახელი
+	Guides	დამხმარე ხაზები
+	Hand	ხელი
+	Height	სიმაღლე
+	Help	დახმარება
+	Hide	დამალვა
+	High Pass	მაღალსიხშირული ფილტრი
+	History	ისტორია
+	History…	ისტორია…
+	Home	საწყისი ეკრანი
+	Horizontal	ჰორიზონტალური
+	Horizontal & Vertical Align Center	ჰორიზონტალურად და ვერტიკალურად ცენტრში სწორება
+	Horizontal Distribute Center	ჰორიზონტალური განაწილება ცენტრით
+	Horizontal Distribute Left	ჰორიზონტალური განაწილება მარცხენა კიდით
+	Horizontal Distribute Right	ჰორიზონტალური განაწილება მარჯვენა კიდით
+	Horizontal Distribute Space	ჰორიზონტალური განაწილება დაშორებით
+	Image	გამოსახულება
+	Image Trace	გამოსახულების ვექტორიზაცია
+	Image Trace…	გამოსახულების ვექტორიზაცია…
+	Image…	გამოსახულება…
+	Inches	დუიმები
+	Increment angle	კუთხის ბიჯი
+	Inner	შიდა რადიუსი
+	Intersect	გადაკვეთა
+	Inverse	მონიშვნის შებრუნება
+	Invert	ინვერსია
+	Italic	დახრილი
+	Join	შეერთება
+	Justification	სწორება
+	Justify	ორმხრივი სწორება
+	Keyboard Shortcuts	კლავიატურის მალსახმობები
+	Keyboard Shortcuts…	კლავიატურის მალსახმობები…
+	Landscape	ჰორიზონტალური
+	Language	ენა
+	Lasso Select	ლასოთი მონიშვნა
+	Layer	შრე
+	Layers	შრეები
+	Left	მარცხნივ
+	Libraries	ბიბლიოთეკები
+	Library	ბიბლიოთეკა
+	Library…	ბიბლიოთეკა…
+	Light	ღია
+	Line	ხაზი
+	Line Spacing	სტრიქონთა დაშორება
+	Lines	ხაზები
+	Lock	ჩაკეტვა
+	Lock Guides	დამხმარე ხაზების ჩაკეტვა
+	Low	დაბალი
+	Make Compound Path	შედგენილი ტრაექტორიის შექმნა
+	Make Guides	დამხმარე ხაზების შექმნა
+	Make and Expand	შექმნა და გაშლა
+	Make with Mesh…	ბადით შექმნა…
+	Make with Top Object	ზედა ობიექტით შექმნა
+	Measure	გაზომვა
+	Merge	შერწყმა
+	Merge…	შერწყმა…
+	Minus Back	უკანას გამოკლება
+	Minus Front	წინას გამოკლება
+	Mirror	სარკული
+	Model	მოდელი
+	Modify	შეცვლა
+	Move	გადატანა
+	Move…	გადაადგილება…
+	Name	სახელი
+	New from Template…	შაბლონიდან შექმნა…
+	New…	ახალი…
+	Next Object Above	შემდეგი ობიექტი ზემოთ
+	Next Object Below	შემდეგი ობიექტი ქვემოთ
+	No Fill	შევსების გარეშე
+	No Recent Documents	ბოლოდროინდელი დოკუმენტები არ არის
+	No selection	მონიშნული არაფერია
+	Nonbreaking Space	უწყვეტი შორისი
+	Normal Screen Mode	ჩვეულებრივი ეკრანის რეჟიმი
+	Object	ობიექტი
+	Objects	ობიექტები
+	Offset	წანაცვლება
+	Offset Path…	ტრაექტორიის წანაცვლება…
+	Offset…	წანაცვლება…
+	Opacity	გაუმჭვირვალობა
+	Open	გახსნა
+	Open Paths	ღია ტრაექტორიები
+	Open folder	საქაღალდის გახსნა
+	Open…	გახსნა…
+	Options…	პარამეტრები…
+	Orientation	ორიენტაცია
+	Ornaments	ორნამენტები
+	Other Layers	სხვა შრეები
+	Outline	კონტურები
+	Outline Stroke	კონტურის ფიგურად გარდაქმნა
+	Page	გვერდი
+	Page Setup	გვერდის პარამეტრები
+	Page width	გვერდის სიგანე
+	Panels	პანელები
+	Paragraph	აბზაცი
+	Paste	ჩასმა
+	Paste in Back	უკან ჩასმა
+	Paste in Front	წინ ჩასმა
+	Paste in Place	ადგილზე ჩასმა
+	Paste without Formatting	ფორმატირების გარეშე ჩასმა
+	Path	ტრაექტორია
+	Paths	ტრაექტორიები
+	Pattern	პატერნი
+	Pause	პაუზა
+	Pen	კალამი
+	Perpendicular	მართობულად
+	Pixel Preview	პიქსელების წინასწარი ნახვა
+	Place…	განთავსება…
+	Points	სხივები
+	Polygon	მრავალკუთხედი
+	Portrait	ვერტიკალური
+	Preferences	პარამეტრები
+	Preferences…	პარამეტრები…
+	Presentation Mode	პრეზენტაციის რეჟიმი
+	Preset Details	პრესეტის დეტალები
+	Pressure	დაწოლა
+	Preview	წინასწარი ნახვა
+	Print	ბეჭდვა
+	Print Preview	ნახვა ამობეჭდვამდე
+	Print resolution	ბეჭდვის გარჩევადობა
+	Print…	ბეჭდვა…
+	Properties	თვისებები
+	Punctuation	პუნქტუაცია
+	Quality	ხარისხი
+	Quit	გასვლა
+	Radial	რადიალური
+	Rasterize…	რასტრირება…
+	Recent	ბოლოდროინდელი
+	Recent ({count})	ბოლოდროინდელი ({count})
+	Recent Fonts	ბოლოდროინდელი შრიფტები
+	Recolor	ხელახლა შეფერადება
+	Recolor Artwork	ნახატის ხელახლა შეფერადება
+	Rectangle	მართკუთხედი
+	Redo	ხელახლა შესრულება
+	Registered Trademark Symbol	რეგისტრირებული სავაჭრო ნიშნის სიმბოლო
+	Registration Marks	შეთავსების ნიშნები
+	Regular	ჩვეულებრივი
+	Release	მოხსნა
+	Release Compound Path	შედგენილი ტრაექტორიის მოხსნა
+	Release Guides	დამხმარე ხაზების მოხსნა
+	Rename	სახელის შეცვლა
+	Replicate	გამრავლება
+	Reselect	ხელახლა მონიშვნა
+	Reset	ჩამოყრა
+	Reset Bounding Box	შემომსაზღვრელი ჩარჩოს ჩამოყრა
+	Reset Rotate View	ხედის შემობრუნების ჩამოყრა
+	Reset Workspace	სამუშაო სივრცის საწყისზე დაბრუნება
+	Reset with Warp…	გაღუნვით გადაყენება…
+	Restore	აღდგენა
+	Reverse Path Direction	ტრაექტორიის მიმართულების შებრუნება
+	Revert	წინა ვერსიაზე დაბრუნება
+	Right	მარჯვნივ
+	Rotate	შემობრუნება
+	Rotate 180°	180°-ით შემობრუნება
+	Rotate 90° Clockwise	90°-ით შემობრუნება საათის ისრის მიმართულებით
+	Rotate View	ხედის შემობრუნება
+	Rotate view	ხედის შემობრუნება
+	Rotate…	შემობრუნება…
+	Rounded Rectangle	მომრგვალებული მართკუთხედი
+	Row	მწკრივად
+	Rulers	სახაზავები
+	Same	იგივე
+	Saturation	გაჯერება
+	Save	შენახვა
+	Save As…	შენახვა როგორც…
+	Save Selection…	მონიშნულის შენახვა…
+	Save a Copy…	ასლის შენახვა…
+	Save as PDF…	PDF-ად შენახვა…
+	Save as Template…	შაბლონად შენახვა…
+	Scale	მასშტაბი
+	Scale Text Attributes	ტექსტის ატრიბუტების მასშტაბირება
+	Scale…	მასშტაბირება…
+	Segments	სეგმენტები
+	Select	მონიშვნა
+	Select All	ყველაფრის მონიშვნა
+	Select by Color	მონიშვნა ფერის მიხედვით
+	Selections	მონიშვნები
+	Send Backward	უკან გადატანა
+	Send to Back	უკანა პლანზე გადატანა
+	Sentence case	წინადადების რეგისტრი
+	Shape	ფიგურა
+	Shear	დახრა
+	Shear…	დახრა…
+	Show All	ყველას ჩვენება
+	Show Grid	ბადის ჩვენება
+	Show Guides	დამხმარე ხაზების ჩვენება
+	Show Hidden Characters	დამალული სიმბოლოების ჩვენება
+	Show Rulers	სახაზავების ჩვენება
+	Show in Folder	საქაღალდეში ჩვენება
+	Sides	გვერდები
+	Simplify	გამარტივება
+	Size	ზომა
+	Smart Guides	ჭკვიანი დამხმარე ხაზები
+	Smart Punctuation…	ჭკვიანი პუნქტუაცია…
+	Smooth	გლუვი
+	Snap to Grid	ბადეზე მიბმა
+	Snap to Point	წერტილზე მიბმა
+	Solid fill	ერთფეროვანი შევსება
+	Spacing	ინტერვალი
+	Spelling	მართლწერა
+	Spelling…	მართლწერა…
+	Spiral	სპირალი
+	Split Into Grid…	ბადედ გაყოფა…
+	Star	ვარსკვლავი
+	Start Recording	ჩაწერის დაწყება
+	Start angle	საწყისი კუთხე
+	Status	სტატუსი
+	Stray Points	მიმოფანტული წერტილები
+	Stroke	კონტური
+	Stroke Color	კონტურის ფერი
+	Stroke Weight	კონტურის სისქე
+	Style	სტილი
+	Subtract	გამოკლება
+	Swatches	ფერის ნიმუშები
+	Symbols	სიმბოლოები
+	Templates	შაბლონები
+	Text	ტექსტი
+	Text Fill Color	ტექსტის შევსების ფერი
+	Text Stroke Color	ტექსტის კონტურის ფერი
+	Text size	ტექსტის ზომა
+	Thickness	სისქე
+	Threshold	ზღვარი
+	Title Case	სათაურის რეგისტრი
+	Tolerance	დაშვება
+	Tool	ხელსაწყო
+	Tools	ხელსაწყოები
+	Trace	ვექტორიზაცია
+	Transform	გარდაქმნა
+	Transform Again	გარდაქმნის გამეორება
+	Transform Each…	თითოეულის გარდაქმნა…
+	Transparency	გამჭვირვალობა
+	Trim View	მოჭრილი ხედი
+	Tutorials	სასწავლო მასალები
+	Twist	გრეხა
+	Type	ტექსტი
+	Type on a Path	ტექსტი ტრაექტორიაზე
+	UPPERCASE	მთავრული
+	Undo	დაბრუნება
+	Ungroup	დაჯგუფების მოხსნა
+	Unite	გაერთიანება
+	Units	ერთეულები
+	Unlock All	ყველაფრის განბლოკვა
+	Untitled	უსათაურო
+	Update Selection	მონიშნულის განახლება
+	Variation	ვარიაცია
+	Vertical	ვერტიკალური
+	Vertical Distribute Bottom	ვერტიკალური განაწილება ქვედა კიდით
+	Vertical Distribute Center	ვერტიკალური განაწილება ცენტრით
+	Vertical Distribute Space	ვერტიკალური განაწილება დაშორებით
+	Vertical Distribute Top	ვერტიკალური განაწილება ზედა კიდით
+	View	ხედი
+	Visibility	ხილვადობა
+	Warp	გაღუნვა
+	Width	სიგანე
+	Window	ფანჯარა
+	Zoom	მასშტაბი
+	Zoom In	გადიდება
+	Zoom Out	დაპატარავება
+	Zoom to Selection	მონიშნულზე მასშტაბირება
+	lowercase	პატარა ასოები

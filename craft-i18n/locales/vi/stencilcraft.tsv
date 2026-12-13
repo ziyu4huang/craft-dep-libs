@@ -1,0 +1,188 @@
+# Tiếng Việt (vi) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Giới thiệu về StencilCraft
+	Action	Thao tác
+	Add Anchor Points	Thêm các điểm neo
+	All Artwork Above	Tất cả tác phẩm phía trên
+	All Text Objects	Tất cả đối tượng văn bản
+	All on Same Layers	Tất cả trên cùng lớp
+	Apply Last Effect	Áp dụng hiệu ứng cuối
+	Auto Spell Check	Kiểm tra chính tả tự động
+	Bevel	Vát
+	Blank	Trống
+	Blank Document Presets ({count})	Thiết lập sẵn cho tài liệu trống ({count})
+	Bleed	Vùng chảy màu
+	Brush	Cọ
+	Character Spacing	Khoảng cách ký tự
+	Character spacing	Khoảng cách ký tự
+	Clean Up…	Dọn dẹp…
+	Clipping Masks	Các mặt nạ cắt
+	Close Path	Đóng đường dẫn
+	Concentric	Đồng tâm
+	Contiguous	Liền kề
+	Contour	Đường bao
+	Convert Anchor Point	Chuyển đổi điểm neo
+	Copyright Symbol	Ký hiệu bản quyền
+	Count	Đếm
+	Create Outlines	Tạo đường bao
+	Create Trim Marks	Tạo dấu cắt xén
+	Crop Image	Cắt xén ảnh
+	Custom…	Tùy chỉnh…
+	Delete Point	Xóa điểm
+	Delete Preset	Xóa thiết lập sẵn
+	Design File Compatibility	Khả năng tương thích của tệp thiết kế
+	Despeckle	Khử đốm
+	Distribute spacing	Giãn đều khoảng cách
+	Document Setup…	Thiết lập tài liệu…
+	Documentation	Tài liệu hướng dẫn
+	Edit Clipping Path	Chỉnh sửa đường dẫn cắt
+	Edit Custom Dictionary…	Chỉnh sửa từ điển tùy chỉnh…
+	Edit Selection…	Chỉnh sửa vùng chọn…
+	Envelope Options…	Tùy chọn Envelope…
+	Erase…	Tẩy…
+	Exclude	Loại trừ
+	Expand Appearance	Mở rộng diện mạo
+	Expand Shape	Mở rộng hình dạng
+	Expand…	Mở rộng…
+	Export As PNG…	Xuất thành PNG…
+	Export As SVG…	Xuất thành SVG…
+	Export Selection…	Xuất vùng chọn…
+	Fill & Stroke	Tô & Nét
+	Fill Color	Màu tô
+	Filters	Bộ lọc
+	Find Font…	Tìm phông…
+	Find and Replace…	Tìm và thay thế…
+	Fisheye	Mắt cá
+	Flag	Cờ
+	Font Family	Họ phông
+	Font Family & Style	Họ phông & kiểu
+	Font Family, Style & Size	Họ phông, kiểu & cỡ
+	Free Distort	Làm méo tự do
+	Freehand	Tự do
+	Gap	Khoảng hở
+	Graphic Style	Kiểu đồ họa
+	Graphic Styles	Kiểu đồ họa
+	Greyscale	Thang xám
+	Grid spacing	Khoảng cách lưới
+	Group name	Tên nhóm
+	History…	Lịch sử…
+	Horizontal & Vertical Align Center	Căn chỉnh giữa ngang & dọc
+	Horizontal Distribute Center	Phân bố tâm theo chiều ngang
+	Horizontal Distribute Left	Phân bố trái theo chiều ngang
+	Horizontal Distribute Right	Phân bố phải theo chiều ngang
+	Horizontal Distribute Space	Phân bố đều theo chiều ngang
+	Image Trace	Vector hóa ảnh
+	Image Trace…	Vector hóa ảnh…
+	Image…	Hình ảnh…
+	Increment angle	Góc tăng dần
+	Inverse	Đảo ngược
+	Lasso Select	Chọn bằng khoanh vùng
+	Library…	Thư viện…
+	Line Spacing	Giãn dòng
+	Make Compound Path	Tạo đường dẫn phức
+	Make Guides	Tạo đường căn
+	Make and Expand	Tạo và mở rộng
+	Make with Mesh…	Tạo với lưới…
+	Make with Top Object	Tạo với đối tượng trên cùng
+	Merge…	Hợp nhất…
+	Minus Back	Trừ phía sau
+	Minus Front	Trừ phía trước
+	Move…	Di chuyển…
+	New from Template…	Mới từ mẫu…
+	Next Object Above	Đối tượng tiếp theo phía trên
+	Next Object Below	Đối tượng tiếp theo phía dưới
+	No Fill	Không tô
+	No Recent Documents	Không có tài liệu gần đây
+	Normal Screen Mode	Chế độ màn hình thường
+	Objects	Đối tượng
+	Offset Path…	Đường dẫn lệch…
+	Offset…	Dịch lệch…
+	Open Paths	Đường dẫn mở
+	Open folder	Mở thư mục
+	Ornaments	Họa tiết chữ
+	Other Layers	Các lớp khác
+	Outline Stroke	Đường bao nét
+	Page Setup	Thiết lập trang
+	Page width	Độ rộng trang
+	Paste in Back	Dán ra sau
+	Paste in Front	Dán ra trước
+	Paste in Place	Dán tại chỗ
+	Paste without Formatting	Dán không định dạng
+	Perpendicular	Vuông góc
+	Pixel Preview	Xem trước pixel
+	Place…	Đặt…
+	Presentation Mode	Chế độ trình bày
+	Preset Details	Chi tiết thiết lập sẵn
+	Print Preview	Xem trước in
+	Print resolution	Độ phân giải in
+	Quit	Thoát
+	Rasterize…	Raster hóa…
+	Recent ({count})	Gần đây ({count})
+	Recent Fonts	Phông chữ gần đây
+	Recolor	Tô màu lại
+	Recolor Artwork	Tô màu lại tác phẩm
+	Registered Trademark Symbol	Ký hiệu nhãn hiệu đã đăng ký
+	Registration Marks	Dấu chồng màu
+	Release	Giải phóng
+	Release Compound Path	Giải phóng đường dẫn phức
+	Release Guides	Giải phóng đường căn
+	Reset Bounding Box	Đặt lại hộp bao
+	Reset Rotate View	Đặt lại xoay chế độ xem
+	Reset Workspace	Đặt lại không gian làm việc
+	Reset with Warp…	Đặt lại với biến dạng…
+	Reverse Path Direction	Đảo ngược hướng đường dẫn
+	Rotate 180°	Xoay 180°
+	Rotate 90° Clockwise	Xoay 90° theo chiều kim đồng hồ
+	Rotate View	Xoay chế độ xem
+	Rotate view	Xoay chế độ xem
+	Rotate…	Xoay…
+	Row	Hàng
+	Same	Giống nhau
+	Save as PDF…	Lưu thành PDF…
+	Scale…	Tỷ lệ…
+	Selections	Vùng chọn
+	Sentence case	Chữ hoa đầu câu
+	Shear	Nghiêng
+	Shear…	Nghiêng…
+	Show Hidden Characters	Hiện ký tự ẩn
+	Sides	Số cạnh
+	Smart Punctuation…	Dấu câu thông minh…
+	Smooth	Mượt
+	Snap to Point	Hút vào điểm
+	Solid fill	Tô đặc
+	Spelling…	Chính tả…
+	Spiral	Xoắn ốc
+	Split Into Grid…	Tách thành lưới…
+	Start Recording	Bắt đầu ghi
+	Start angle	Góc đầu
+	Stray Points	Điểm lạc
+	Stroke Weight	Độ dày nét
+	Text Fill Color	Màu tô văn bản
+	Text Stroke Color	Màu nét văn bản
+	Text size	Cỡ chữ
+	Title Case	Viết hoa đầu từ
+	Trace	Vector hóa
+	Transform Again	Biến đổi lại
+	Transform Each…	Biến đổi từng cái…
+	Trim View	Chế độ xem cắt xén
+	Tutorials	Hướng dẫn học
+	Type on a Path	Chữ trên đường dẫn
+	Unite	Hợp nhất
+	Unlock All	Mở khóa tất cả
+	Update Selection	Cập nhật vùng chọn
+	Vertical Distribute Bottom	Phân bố đáy theo chiều dọc
+	Vertical Distribute Center	Phân bố giữa theo chiều dọc
+	Vertical Distribute Space	Phân bố khoảng cách theo chiều dọc
+	Vertical Distribute Top	Phân bố đỉnh theo chiều dọc
+	Zoom to Selection	Thu phóng đến vùng chọn

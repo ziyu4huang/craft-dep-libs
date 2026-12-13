@@ -1,0 +1,195 @@
+# Bosanski (bs) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	O programu StencilCraft
+	Action	Akcija
+	Add Anchor Points	Dodaj sidrene tačke
+	All Artwork Above	Sav crtež iznad
+	All Text Objects	Svi tekstualni objekti
+	All on Same Layers	Sve na istim slojevima
+	Apply Last Effect	Primijeni posljednji efekat
+	Auto Spell Check	Automatska provjera pravopisa
+	Bevel	Zakošenje
+	Blank	Prazno
+	Blank Document Presets ({count})	Predlošci praznih dokumenata ({count})
+	Bleed	Napust
+	Brush	Četkica
+	Character Spacing	Razmak znakova
+	Character spacing	Razmak znakova
+	Clean Up…	Očisti…
+	Clipping Masks	Maske isijecanja
+	Close Path	Zatvori putanju
+	Concentric	Koncentrično
+	Contiguous	Susjedno
+	Contour	Kontura
+	Convert Anchor Point	Pretvori sidrenu tačku
+	Copyright Symbol	Simbol autorskih prava
+	Count	Broj
+	Create Outlines	Kreiraj obrise
+	Create Trim Marks	Kreiraj oznake za obrezivanje
+	Crop Image	Izreži sliku
+	Custom…	Prilagođeno…
+	Delete Point	Izbriši tačku
+	Delete Preset	Izbriši predložak
+	Design File Compatibility	Kompatibilnost datoteka dizajna
+	Despeckle	Ukloni mrlje
+	Distribute Horizontally	Rasporedi vodoravno
+	Distribute Vertically	Rasporedi okomito
+	Distribute spacing	Rasporedi razmak
+	Document Setup…	Postavke dokumenta…
+	Documentation	Dokumentacija
+	Edit Clipping Path	Uredi putanju isijecanja
+	Edit Custom Dictionary…	Uredi prilagođeni rječnik…
+	Edit Selection…	Uredi odabir…
+	Envelope Options…	Opcije omotnice…
+	Erase…	Briši…
+	Exclude	Isključi
+	Expand Appearance	Proširi izgled
+	Expand Shape	Proširi oblik
+	Expand…	Proširi…
+	Export As PNG…	Izvezi kao PNG…
+	Export As SVG…	Izvezi kao SVG…
+	Export Selection…	Izvezi odabir…
+	Fill & Stroke	Ispuna i potez
+	Fill Color	Boja ispune
+	Filters	Filteri
+	Find Font…	Pronađi font…
+	Find and Replace…	Pronađi i zamijeni…
+	Fisheye	Riblje oko
+	Fit to Page	Uklopi u stranicu
+	Flag	Zastava
+	Font Family	Porodica fonta
+	Font Family & Style	Porodica i stil fonta
+	Font Family, Style & Size	Porodica, stil i veličina fonta
+	Free Distort	Slobodno izobličenje
+	Freehand	Prostoručno
+	Graphic Style	Grafički stil
+	Graphic Styles	Grafički stilovi
+	Greyscale	Nijanse sive
+	Grid spacing	Razmak mreže
+	Group name	Naziv grupe
+	History…	Historija…
+	Horizontal & Vertical Align Center	Vodoravno i okomito poravnanje po sredini
+	Horizontal Distribute Center	Vodoravna raspodjela po sredini
+	Horizontal Distribute Left	Vodoravna raspodjela lijevo
+	Horizontal Distribute Right	Vodoravna raspodjela desno
+	Horizontal Distribute Space	Vodoravna raspodjela razmaka
+	Image Trace	Praćenje slike
+	Image Trace…	Praćenje slike…
+	Image…	Slika…
+	Increment angle	Ugao koraka
+	Inner	Unutrašnje
+	Inverse	Obrnuto
+	Lasso Select	Odabir lasom
+	Library…	Biblioteka…
+	Line Spacing	Prored
+	Make Compound Path	Napravi složenu putanju
+	Make Guides	Napravi vodilice
+	Make and Expand	Napravi i proširi
+	Make with Mesh…	Napravi mrežom…
+	Make with Top Object	Napravi gornjim objektom
+	Merge…	Spoji…
+	Minus Back	Minus pozadi
+	Minus Front	Minus naprijed
+	Move…	Pomjeri…
+	New from Template…	Novo iz predloška…
+	Next Object Above	Sljedeći objekat iznad
+	Next Object Below	Sljedeći objekat ispod
+	No Fill	Bez ispune
+	No Recent Documents	Nema nedavnih dokumenata
+	Normal Screen Mode	Normalni način prikaza ekrana
+	Objects	Objekti
+	Offset Path…	Odmak putanje…
+	Offset…	Pomak…
+	Open Paths	Otvorene putanje
+	Open folder	Otvori folder
+	Ornaments	Ornamenti
+	Other Layers	Ostali slojevi
+	Outline Stroke	Obris poteza
+	Page Setup	Postavke stranice
+	Page width	Širina stranice
+	Paste in Back	Zalijepi pozadi
+	Paste in Front	Zalijepi ispred
+	Paste in Place	Zalijepi na mjesto
+	Paste without Formatting	Zalijepi bez oblikovanja
+	Perpendicular	Okomito
+	Pixel Preview	Pregled piksela
+	Place…	Postavi…
+	Presentation Mode	Način prezentacije
+	Preset Details	Detalji predloška
+	Print Preview	Pregled štampanja
+	Print resolution	Rezolucija štampe
+	Quit	Izlaz
+	Rasterize…	Rasteriziraj…
+	Recent ({count})	Nedavni ({count})
+	Recent Fonts	Nedavni fontovi
+	Recolor	Ponovo oboji
+	Recolor Artwork	Ponovo oboji crtež
+	Registered Trademark Symbol	Simbol registrovane marke
+	Registration Marks	Registracijske oznake
+	Release	Oslobodi
+	Release Compound Path	Oslobodi složenu putanju
+	Release Guides	Oslobodi vodilice
+	Replicate	Repliciraj
+	Reset Bounding Box	Vrati granični okvir na početno
+	Reset Rotate View	Vrati rotaciju prikaza na početno
+	Reset Workspace	Vrati radni prostor na početno
+	Reset with Warp…	Vrati iskrivljenjem…
+	Reverse Path Direction	Obrni smjer putanje
+	Rotate 180°	Rotiraj za 180°
+	Rotate 90° Clockwise	Rotiraj za 90° u smjeru kazaljke na satu
+	Rotate View	Rotiraj prikaz
+	Rotate view	Rotiraj prikaz
+	Rotate…	Rotiraj…
+	Row	Red
+	Same	Isto
+	Save as PDF…	Sačuvaj kao PDF…
+	Scale Text Attributes	Skaliraj atribute teksta
+	Scale…	Skaliraj…
+	Select by Color	Odaberi po boji
+	Selections	Odabiri
+	Sentence case	Veliko početno slovo rečenice
+	Shear	Smicanje
+	Shear…	Smicanje…
+	Show Hidden Characters	Prikaži skrivene znakove
+	Sides	Stranice
+	Smart Punctuation…	Pametna interpunkcija…
+	Smooth	Glatko
+	Snap to Point	Prilijepi uz tačku
+	Solid fill	Puna ispuna
+	Spelling…	Pravopis…
+	Spiral	Spirala
+	Split Into Grid…	Podijeli u mrežu…
+	Start Recording	Pokreni snimanje
+	Start angle	Početni ugao
+	Stray Points	Zalutale tačke
+	Stroke Weight	Debljina poteza
+	Text Fill Color	Boja ispune teksta
+	Text Stroke Color	Boja poteza teksta
+	Text size	Veličina teksta
+	Title Case	Svaka Riječ Velikim Slovom
+	Trace	Prati
+	Transform Again	Ponovo transformiši
+	Transform Each…	Transformiši svaki…
+	Trim View	Prikaz obrezivanja
+	Tutorials	Uputstva
+	Type on a Path	Tekst na putanji
+	Unite	Ujedini
+	Unlock All	Otključaj sve
+	Update Selection	Ažuriraj odabir
+	Variation	Varijacija
+	Vertical Distribute Bottom	Okomita raspodjela dolje
+	Vertical Distribute Center	Okomita raspodjela po sredini
+	Vertical Distribute Space	Okomita raspodjela razmaka
+	Vertical Distribute Top	Okomita raspodjela gore
+	Zoom to Selection	Zumiraj na odabir

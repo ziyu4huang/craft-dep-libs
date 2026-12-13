@@ -1,0 +1,180 @@
+# Dansk (da) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Om StencilCraft
+	Action	Handling
+	Add Anchor Points	Tilføj ankerpunkter
+	All Artwork Above	Al grafik ovenfor
+	All Text Objects	Alle tekstobjekter
+	All on Same Layers	Alt på samme lag
+	Apply Last Effect	Anvend sidste effekt
+	Auto Spell Check	Automatisk stavekontrol
+	Bevel	Facet
+	Blank	Tom
+	Blank Document Presets ({count})	Forudindstillinger til tomme dokumenter ({count})
+	Bleed	Beskæring
+	Brush	Pensel
+	Character Spacing	Tegnafstand
+	Clean Up…	Ryd op…
+	Clipping Masks	Beskæringsmasker
+	Close Path	Luk sti
+	Contiguous	Sammenhængende
+	Contour	Kontur
+	Convert Anchor Point	Konvertér ankerpunkt
+	Copyright Symbol	Copyrighttegn
+	Count	Optælling
+	Create Outlines	Opret konturer
+	Create Trim Marks	Opret beskæringsmærker
+	Crop Image	Beskær billede
+	Custom…	Brugerdefineret…
+	Delete Point	Slet punkt
+	Delete Preset	Slet forudindstilling
+	Deselect All	Fjern markering af alle
+	Design File Compatibility	Kompatibilitet for designfiler
+	Despeckle	Fjern pletter
+	Distribute spacing	Fordel afstand
+	Document Setup…	Dokumentopsætning…
+	Documentation	Dokumentation
+	Edit Clipping Path	Redigér beskæringskurve
+	Edit Custom Dictionary…	Redigér egen ordliste…
+	Edit Selection…	Redigér markering…
+	Envelope Options…	Kuvertindstillinger…
+	Exclude	Udeluk
+	Expand Appearance	Udvid udseende
+	Expand Shape	Udvid form
+	Expand…	Udvid…
+	Export As PNG…	Eksportér som PNG…
+	Export As SVG…	Eksportér som SVG…
+	Export Selection…	Eksportér markering…
+	Fill & Stroke	Fyld og streg
+	Fill Color	Fyldfarve
+	Find Font…	Find skrifttype…
+	Find and Replace…	Find og erstat…
+	Fisheye	Fiskeøje
+	Fit to Page	Tilpas til siden
+	Font Family	Skrifttypefamilie
+	Font Family & Style	Skrifttypefamilie og -stil
+	Font Family, Style & Size	Skrifttypefamilie, stil og størrelse
+	Free Distort	Fri forvrængning
+	Gap	Mellemrum
+	Graphic Style	Grafisk stil
+	Graphic Styles	Grafiske stile
+	Greek	Græsk
+	Greyscale	Gråtoner
+	Group name	Gruppenavn
+	High Pass	Højpas
+	History…	Historik…
+	Horizontal & Vertical Align Center	Justér vandret og lodret mod midten
+	Horizontal Distribute Center	Fordel vandret efter midten
+	Horizontal Distribute Left	Fordel vandret efter venstre
+	Horizontal Distribute Right	Fordel vandret efter højre
+	Horizontal Distribute Space	Vandret mellemrumsfordeling
+	Image Trace	Billedsporing
+	Image Trace…	Billedsporing…
+	Image…	Billede…
+	Inverse	Invers markering
+	Lasso Select	Lassomarkering
+	Library…	Bibliotek…
+	Line Spacing	Linjeafstand
+	Make Compound Path	Opret sammensat kurve
+	Make Guides	Opret hjælpelinjer
+	Make and Expand	Opret og udvid
+	Make with Mesh…	Opret med net…
+	Make with Top Object	Opret med øverste objekt
+	Merge…	Flet…
+	Minus Back	Minus bagerst
+	Minus Front	Minus front
+	Move…	Flyt…
+	New from Template…	Ny fra skabelon…
+	Next Object Above	Næste objekt ovenover
+	Next Object Below	Næste objekt nedenunder
+	No Fill	Ingen udfyldning
+	No Recent Documents	Ingen seneste dokumenter
+	Normal Screen Mode	Normal skærmtilstand
+	Objects	Objekter
+	Offset Path…	Forskyd kurve…
+	Offset…	Forskydning…
+	Open Paths	Åbne kurver
+	Open folder	Åbn mappe
+	Ornaments	Ornamenter
+	Other Layers	Andre lag
+	Outline Stroke	Streg til kontur
+	Page Setup	Sideopsætning
+	Page width	Sidebredde
+	Paste in Back	Indsæt bagved
+	Paste in Front	Indsæt foran
+	Paste in Place	Indsæt på samme sted
+	Paste without Formatting	Indsæt uden formatering
+	Pixel Preview	Pixel-forhåndsvisning
+	Place…	Placér…
+	Presentation Mode	Præsentationstilstand
+	Preset Details	Detaljer om forudindstilling
+	Print Preview	Udskriftsvisning
+	Print resolution	Udskriftsopløsning
+	Quit	Afslut
+	Rasterize…	Rasterisér…
+	Recent ({count})	Seneste ({count})
+	Recent Fonts	Seneste skrifttyper
+	Recolor	Omfarv
+	Recolor Artwork	Omfarv grafik
+	Registered Trademark Symbol	Registreret varemærketegn
+	Registration Marks	Registreringsmærker
+	Release	Frigør
+	Release Compound Path	Frigør sammensat kurve
+	Release Guides	Frigør hjælpelinjer
+	Reset Bounding Box	Nulstil afgrænsningsramme
+	Reset Rotate View	Nulstil roteret visning
+	Reset Workspace	Nulstil arbejdsområde
+	Reset with Warp…	Nulstil med vridning…
+	Reverse Path Direction	Omvend kurveretning
+	Rotate 180°	Rotér 180°
+	Rotate 90° Clockwise	Rotér 90° med uret
+	Rotate View	Rotér visning
+	Rotate view	Rotér visning
+	Rotate…	Rotér…
+	Row	Række
+	Same	Samme
+	Save as PDF…	Gem som PDF…
+	Scale…	Skalér…
+	Selections	Markeringer
+	Sentence case	Stort begyndelsesbogstav
+	Shear	Vrid
+	Shear…	Skæv…
+	Show Hidden Characters	Vis skjulte tegn
+	Sides	Sider
+	Smart Punctuation…	Smart tegnsætning…
+	Smooth	Udglat
+	Snap to Point	Fastgør til punkt
+	Spelling…	Stavekontrol…
+	Split Into Grid…	Opdel i gitter…
+	Start Recording	Start optagelse
+	Stray Points	Enkeltstående punkter
+	Stroke Weight	Stregtykkelse
+	Text Fill Color	Tekstfyldfarve
+	Text Stroke Color	Tekststregfarve
+	Text size	Tekststørrelse
+	Title Case	Stort bogstav i hvert ord
+	Trace	Vektorisér
+	Transform Again	Transformér igen
+	Transform Each…	Transformér hver for sig…
+	Trim View	Beskåret visning
+	Tutorials	Vejledninger
+	Type on a Path	Tekst på kurve
+	Unite	Foren
+	Unlock All	Lås alle op
+	Update Selection	Opdater markering
+	Vertical Distribute Bottom	Fordel lodret efter bunden
+	Vertical Distribute Center	Fordel lodret efter midten
+	Vertical Distribute Space	Lodret mellemrumsfordeling
+	Vertical Distribute Top	Fordel lodret efter toppen
+	Zoom to Selection	Zoom til markering

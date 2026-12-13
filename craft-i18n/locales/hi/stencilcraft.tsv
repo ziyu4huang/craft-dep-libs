@@ -1,0 +1,154 @@
+# हिन्दी (hi) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	StencilCraft के बारे में
+	Add Anchor Points	एंकर पॉइंट्स जोड़ें
+	All Artwork Above	ऊपर का सारा आर्टवर्क
+	All Text Objects	सभी टेक्स्ट ऑब्जेक्ट्स
+	All on Same Layers	समान लेयर्स पर सब
+	Apply Last Effect	पिछला इफ़ेक्ट लागू करें
+	Auto Spell Check	स्वचालित वर्तनी जाँच
+	Bevel	बेवल
+	Blank Document Presets ({count})	खाली दस्तावेज़ की पूर्वनिर्धारित सेटिंग्स ({count})
+	Bleed	ब्लीड
+	Bring to Front	सबसे आगे लाएँ
+	Character spacing	वर्ण अंतराल
+	Clean Up…	साफ़ करें…
+	Clipping Masks	क्लिपिंग मास्क
+	Close Path	पाथ बंद करें
+	Convert Anchor Point	एंकर पॉइंट बदलें
+	Copyright Symbol	कॉपीराइट चिह्न
+	Create Outlines	आउटलाइन बनाएँ
+	Create Trim Marks	ट्रिम मार्क्स बनाएँ
+	Crop Image	इमेज क्रॉप करें
+	Custom…	कस्टम…
+	Delete Point	पॉइंट हटाएँ
+	Delete Preset	प्रीसेट हटाएँ
+	Design File Compatibility	डिज़ाइन फ़ाइल संगतता
+	Document Setup…	दस्तावेज़ सेटअप…
+	Documentation	दस्तावेज़ीकरण
+	Edit Clipping Path	क्लिपिंग पाथ एडिट करें
+	Edit Custom Dictionary…	कस्टम शब्दकोश एडिट करें…
+	Edit Selection…	चयन एडिट करें…
+	Envelope Options…	एनवेलप विकल्प…
+	Exclude	बहिष्कृत करें
+	Expand Appearance	स्वरूप एक्सपैंड करें
+	Expand Shape	शेप एक्सपैंड करें
+	Expand…	एक्सपैंड करें…
+	Export As PNG…	PNG के रूप में एक्सपोर्ट करें…
+	Export As SVG…	SVG के रूप में एक्सपोर्ट करें…
+	Export Selection…	चयन एक्सपोर्ट करें…
+	Fill & Stroke	फ़िल और स्ट्रोक
+	Fill Color	फ़िल रंग
+	Filters	फ़िल्टर
+	Find Font…	फ़ॉन्ट ढूँढें…
+	Find and Replace…	ढूँढें और बदलें…
+	Fit to Page	पेज में फ़िट करें
+	Font Family	फ़ॉन्ट परिवार
+	Font Family & Style	फ़ॉन्ट परिवार और शैली
+	Font Family, Style & Size	फ़ॉन्ट परिवार, शैली और आकार
+	Free Distort	मुक्त विकृति
+	Graphic Style	ग्राफ़िक शैली
+	Graphic Styles	ग्राफ़िक शैलियाँ
+	Greyscale	ग्रेस्केल
+	Group	ग्रुप
+	Horizontal & Vertical Align Center	क्षैतिज और ऊर्ध्वाधर केंद्र संरेखित करें
+	Horizontal Distribute Center	क्षैतिज केंद्र वितरित करें
+	Horizontal Distribute Left	क्षैतिज बाएँ वितरित करें
+	Horizontal Distribute Right	क्षैतिज दाएँ वितरित करें
+	Horizontal Distribute Space	क्षैतिज अंतराल वितरित करें
+	Image Trace	इमेज ट्रेस
+	Image Trace…	इमेज ट्रेस…
+	Inverse	उलटा
+	Make Compound Path	कंपाउंड पाथ बनाएँ
+	Make Guides	गाइड्स बनाएँ
+	Make and Expand	बनाएँ और एक्सपैंड करें
+	Make with Mesh…	मेश से बनाएँ…
+	Make with Top Object	सबसे ऊपरी ऑब्जेक्ट से बनाएँ
+	Minus Back	पीछे वाला घटाएँ
+	Minus Front	आगे वाला घटाएँ
+	Move…	खिसकाएँ…
+	New from Template…	टेम्पलेट से नया…
+	Next Object Above	ऊपर का अगला ऑब्जेक्ट
+	Next Object Below	नीचे का अगला ऑब्जेक्ट
+	No Recent Documents	कोई हाल के दस्तावेज़ नहीं
+	Normal Screen Mode	सामान्य स्क्रीन मोड
+	Objects	ऑब्जेक्ट्स
+	Offset Path…	पाथ ऑफ़सेट करें…
+	Opacity	अपारदर्शिता
+	Open Paths	खुले पाथ्स
+	Open folder	फ़ोल्डर खोलें
+	Other Layers	अन्य लेयर्स
+	Outline Stroke	स्ट्रोक को आउटलाइन करें
+	Paste in Back	पीछे पेस्ट करें
+	Paste in Front	आगे पेस्ट करें
+	Paste in Place	उसी जगह पेस्ट करें
+	Paste without Formatting	फ़ॉर्मैटिंग के बिना पेस्ट करें
+	Pixel Preview	पिक्सेल प्रीव्यू
+	Place…	प्लेस करें…
+	Presentation Mode	प्रेज़ेंटेशन मोड
+	Preset Details	पूर्वनिर्धारित सेटिंग का विवरण
+	Print Preview	प्रिंट प्रीव्यू
+	Rasterize…	रास्टराइज़ करें…
+	Recent ({count})	हाल के ({count})
+	Recent Fonts	हाल के फ़ॉन्ट
+	Recolor	फिर से रंगें
+	Recolor Artwork	आर्टवर्क फिर से रंगें
+	Registered Trademark Symbol	पंजीकृत ट्रेडमार्क चिह्न
+	Release	हटाएँ
+	Release Compound Path	कंपाउंड पाथ हटाएँ
+	Release Guides	गाइड्स हटाएँ
+	Reset Bounding Box	बाउंडिंग बॉक्स रीसेट करें
+	Reset Rotate View	घुमाया गया व्यू रीसेट करें
+	Reset with Warp…	वार्प से रीसेट करें…
+	Reverse Path Direction	पाथ की दिशा उलटें
+	Rotate View	व्यू घुमाएँ
+	Rotate view	दृश्य घुमाएँ
+	Rotate…	घुमाएँ…
+	Same	समान
+	Save as PDF…	PDF के रूप में सहेजें…
+	Scale	स्केल
+	Scale Text Attributes	टेक्स्ट एट्रिब्यूट्स स्केल करें
+	Scale…	स्केल करें…
+	Select	चुनें
+	Select by Color	रंग से चुनें
+	Sentence case	वाक्य केस
+	Shear	शियर
+	Shear…	तिरछा करें…
+	Show Hidden Characters	छिपे वर्ण दिखाएँ
+	Smart Punctuation…	स्मार्ट विराम चिह्न…
+	Smooth	स्मूद
+	Snap to Point	पॉइंट पर स्नैप करें
+	Spiral	सर्पिल
+	Split Into Grid…	ग्रिड में बाँटें…
+	Stray Points	भटके हुए पॉइंट्स
+	Stroke Weight	स्ट्रोक की मोटाई
+	Text Fill Color	टेक्स्ट फ़िल रंग
+	Text Stroke Color	टेक्स्ट स्ट्रोक रंग
+	Title Case	शीर्षक केस
+	Trace	ट्रेस करें
+	Transform Again	फिर से रूपांतरित करें
+	Transform Each…	हर एक को रूपांतरित करें…
+	Trim View	व्यू ट्रिम करें
+	Tutorials	शिक्षण मार्गदर्शिकाएँ
+	Type	टाइप
+	Type on a Path	पाथ पर टाइप
+	Unite	एक करें
+	Unlock All	सब अनलॉक करें
+	Update Selection	चयन अपडेट करें
+	Variation	भिन्नता
+	Vertical Distribute Bottom	ऊर्ध्वाधर नीचे वितरित करें
+	Vertical Distribute Center	ऊर्ध्वाधर केंद्र वितरित करें
+	Vertical Distribute Space	ऊर्ध्वाधर अंतराल वितरित करें
+	Vertical Distribute Top	ऊर्ध्वाधर ऊपर वितरित करें
+	Zoom to Selection	चयन पर ज़ूम करें

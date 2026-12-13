@@ -1,0 +1,42 @@
+# বাংলা (bn) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	StencilCraft সম্পর্কে
+	Add Anchor Points	অ্যাঙ্কর পয়েন্ট যোগ
+	Blank Document Presets ({count})	ফাঁকা নথির পূর্বনির্ধারিত সেটিং ({count})
+	Character spacing	অক্ষরের ব্যবধান
+	Concentric	এককেন্দ্রিক
+	Count	গণনা
+	Crop Image	ছবি ছাঁটুন
+	Design File Compatibility	নকশা ফাইলের সামঞ্জস্য
+	Documentation	নথিপত্র
+	Erase…	মুছুন…
+	Filters	ফিল্টার
+	Freehand	মুক্তহস্ত
+	Greyscale	ধূসর রং
+	Grid spacing	গ্রিড ব্যবধান
+	History…	ইতিহাস…
+	Image…	ছবি…
+	Increment angle	কোণ বৃদ্ধি
+	Library…	লাইব্রেরি…
+	Line Spacing	লাইন ব্যবধান
+	Merge…	একত্রিত…
+	No Recent Documents	কোনো সাম্প্রতিক নথি নেই
+	Open folder	ফোল্ডার খুলুন
+	Perpendicular	লম্ব
+	Preset Details	পূর্বনির্ধারিত সেটিংয়ের বিবরণ
+	Recent ({count})	সাম্প্রতিক ({count})
+	Rotate view	দৃশ্য ঘোরান
+	Spelling…	বানান…
+	Start angle	শুরু কোণ
+	Tutorials	শিক্ষামূলক নির্দেশিকা

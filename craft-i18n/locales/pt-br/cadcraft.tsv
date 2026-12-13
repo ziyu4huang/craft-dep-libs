@@ -1,0 +1,1289 @@
+# Português (Brasil) (pt-br) interface catalog for CADCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	  Cancel  	  Cancelar  
+	  OK  	  OK  
+	 or [	 ou [
+	(select)	(selecionar)
+	* Wildcard Match	* Correspondência com curinga
+	*VARIES*	*VARIADO*
+	+  |  Top  |  2D Wireframe	+  |  Superior  |  Wireframe 2D
+	+Bin	+bin
+	+LOC	+linhas
+	1 Viewport	1 viewport
+	2 Points	2 pontos
+	2 Viewports	2 viewports
+	2D Solid	Sólido 2D
+	3 Points	3 pontos
+	3 Viewports	3 viewports
+	3D Face	Face 3D
+	3D Mouse	Mouse 3D
+	3D mouse busy, possibly 3DxWare or missing device permissions	Mouse 3D ocupado, possivelmente pelo 3DxWare ou por permissões de dispositivo ausentes
+	3D mouse connected	Mouse 3D conectado
+	3D mouse disconnected	Mouse 3D desconectado
+	3D mouse input could not be started	Não foi possível iniciar a entrada do mouse 3D
+	3D mouse input is unavailable on this platform	A entrada do mouse 3D não está disponível nesta plataforma
+	3D Mouse Navigation	Navegação com mouse 3D
+	3D Mouse...	Mouse 3D...
+	3D Operations	Operações 3D
+	3D Polyline	Polilinha 3D
+	4 Viewports	4 viewports
+	< Less than	< Menor que
+	<> Not Equal	<> Diferente de
+	= Equals	= Igual a
+	> Greater than	> Maior que
+	A built-in table: editing it keeps an edited copy in the drawing.	Uma tabela integrada: ao editá-la, uma cópia editada é mantida no desenho.
+	A drawing opened from a file keeps that file's format.	Um desenho aberto de um arquivo mantém o formato desse arquivo.
+	A file path is required.	Um caminho de arquivo é obrigatório.
+	A variable name starts with a letter and has only letters, digits and _	Um nome de variável começa com uma letra e contém apenas letras, dígitos e _
+	About CADCraft	Sobre o CADCraft
+	Add Current Scale	Adicionar escala atual
+	Add Leader	Adicionar linha de chamada
+	Add to Working Set	Adicionar ao conjunto de trabalho
+	Add Vertex	Adicionar vértice
+	Add/Delete Scales...	Adicionar/excluir escalas...
+	Add: Pick points	Adicionar: indicar pontos
+	Add: Select objects	Adicionar: selecionar objetos
+	Additional angles	Ângulos adicionais
+	Add…	Adicionar…
+	Alias	Alias
+	Alias file: {file}	Arquivo de aliases: {file}
+	Align Multileaders	Alinhar multilinhas
+	Aligned	Alinhada
+	All	Tudo
+	All Annotation Objects	Todos os objetos de anotação
+	All Scales	Todas as escalas
+	All Used Layers	Todas as camadas em uso
+	An array that would create more objects than this is refused.	Uma matriz que criaria mais objetos do que isso é recusada.
+	Analyze Shapes	Analisar formas
+	Analyze Usage	Analisar uso
+	Angstroms	Angströms
+	Animation Effects	Efeitos de animação
+	Annotation scale	Escala de anotação
+	Annotation Visibility	Visibilidade de anotações
+	Annotative Object Scale	Escala do objeto anotativo
+	Annotative Update	Atualização anotativa
+	Apparent Intersection	Interseção aparente
+	Append to current selection set	Acrescentar ao conjunto de seleção atual
+	Apply to Layout	Aplicar à apresentação
+	Apply true color	Aplicar cor verdadeira
+	Arc Length	Comprimento do arco
+	Architectural	Arquitetônico
+	Arrange Panel	Organizar painel
+	Array	Matriz
+	Arrow size	Tamanho da seta
+	Associate	Associar
+	Associative	Associativo
+	Astronomical Units	Unidades astronômicas
+	Attach	Anexar
+	Attach DWG...	Anexar DWG...
+	Attribute	Atributo
+	Attribute Definition	Definição de atributo
+	Attribute Display	Exibição de atributos
+	Audit	Auditar desenho
+	Auto (system language)	Automático (idioma do sistema)
+	Auto Constrain	Restringir automaticamente
+	AutoConstrain	Restringir automaticamente
+	AutoLISP (LSP)	AutoLISP (LSP)
+	Automatic save every	Salvamento automático a cada
+	Automatic save file location	Local dos arquivos de salvamento automático
+	Axis, End	Eixo, extremidade
+	B	N
+	Backup copies are off, so the current file will be replaced.	As cópias de backup estão desativadas, portanto o arquivo atual será substituído.
+	Backup copy	Cópia de backup
+	Base	Base
+	Base point	Ponto base
+	Batch Publish	Publicação em lote
+	Batch Publish...	Publicação em lote...
+	Binary assets added	Recursos binários adicionados
+	Binary assets removed	Recursos binários removidos
+	Bind	Integrar
+	Bind...	Integrar...
+	Blend	Curva de transição
+	Block Attribute Manager...	Gerenciador de atributos de bloco...
+	Block Description...	Descrição do bloco...
+	Block Editor	Editor de blocos
+	Block Reference	Referência de bloco
+	Block to create or edit	Bloco a criar ou editar
+	Block...	Bloco...
+	Boolean	Operações booleanas
+	Bottom left	Inferior esquerdo
+	Bottom right	Inferior direito
+	Boundaries	Contornos
+	Boundaries picked: {n}	Contornos selecionados: {n}
+	Boundary	Contorno
+	Boundary...	Contorno...
+	Box	Caixa
+	Break	Quebrar
+	Break At Point	Quebrar no ponto
+	Break-line Symbol	Símbolo de linha de quebra
+	Bring Above Objects	Trazer acima dos objetos
+	Bring Annotations to Front	Trazer anotações para a frente
+	built-in	integrado
+	Bulleted list	Lista com marcadores
+	ByBlock	PorBloco
+	ByColor	PorCor
+	ByLayer	PorCamada
+	CADCraft	CADCraft
+	CADCraft Help	Ajuda do CADCraft
+	CADCraft is up to date.	O CADCraft está atualizado.
+	CADCraft keeps these preferences, object snap modes and drafting toggles for your user account and restores them when it starts.	O CADCraft mantém estas preferências, os modos de snap a objetos e as opções de desenho na sua conta de usuário e os restaura ao iniciar.
+	Calibrate	Calibrar
+	Calibrate 3D Mouse	Calibrar mouse 3D
+	Cartesian (x, y)	Cartesiano (x, y)
+	Center Line	Linha de centro
+	Center Mark	Marca de centro
+	Center the plot	Centralizar a plotagem
+	Center Z	Centro Z
+	Center, Diameter	Centro, diâmetro
+	Center, Radius	Centro, raio
+	Center, Start, Angle	Centro, início, ângulo
+	Center, Start, End	Centro, início, fim
+	Center, Start, Length	Centro, início, comprimento
+	Change Properties	Alterar propriedades
+	Change Space	Alterar espaço
+	Change to Current Layer	Mover para a camada atual
+	Changed: {n}	Alterados: {n}
+	Changes apply at once and are kept for next time.	As alterações são aplicadas de imediato e mantidas para a próxima vez.
+	Check for Updates…	Verificar atualizações…
+	Choose the command the alias starts.	Escolha o comando que o alias inicia.
+	Circumference	Circunferência
+	Clear Command History	Limpar histórico de comandos
+	Click the ruler to add a tab stop, right-click to remove one	Clique na régua para adicionar uma parada de tabulação; clique com o botão direito para remover
+	Click to set new origin	Clique para definir a nova origem
+	Clip	Recortar
+	Clip Viewport	Recortar viewport
+	Clip Xref	Recortar referência externa
+	Close All Other Drawings	Fechar todos os outros desenhos
+	Close Array Editing	Fechar edição de matriz
+	Close Block Editor	Fechar o editor de blocos
+	Close Comparison	Fechar comparação
+	Closed	Fechada
+	Coincident	Coincidente
+	Collapse Palettes	Recolher paletas
+	Collapse Tool Sets	Recolher conjuntos de ferramentas
+	Collect	Coletar
+	Collect Multileaders	Coletar multilinhas
+	Collinear	Colinear
+	Color 1	Cor 1
+	Color 2	Cor 2
+	Color 8	Cor 8
+	Color 9	Cor 9
+	Color Index	Índice de cor
+	Color-dependent	Dependente de cor
+	Color...	Cor...
+	Command Aliases	Aliases de comandos
+	Command History	Histórico de comandos
+	Command Line	Linha de comando
+	Command line history	Histórico da linha de comando
+	Command Line History Lines	Linhas do histórico da linha de comando
+	Command Reference	Referência de comandos
+	Compare Drawings...	Comparar desenhos...
+	Computer-aided design and drafting: an open-source, clean-room CAD application written in pure Rust.	Projeto e desenho assistidos por computador: um aplicativo CAD de código aberto, desenvolvido em clean-room e escrito em Rust puro.
+	Concentric	Concêntrico
+	Constraint Bars	Barras de restrição
+	Constraint Settings	Configurações de restrição
+	Construction Geometry	Geometria de construção
+	Construction Line	Linha de construção
+	contains authoring elements. Open in Block Editor?	contém elementos de autoria. Abrir no editor de blocos?
+	Contents	Conteúdo
+	Contributors	Colaboradores
+	Control Vertices	Vértices de controle
+	Convert Text to Mtext	Converter texto em Mtexto
+	Convert to Arc	Converter em arco
+	Convert to Line	Converter em linha
+	Copy as JSON	Copiar como JSON
+	Copy Full File Path	Copiar caminho completo do arquivo
+	Copy History	Copiar histórico
+	Copy Layout	Copiar layout
+	Copy Nested Objects	Copiar objetos aninhados
+	Copy Selection	Copiar seleção
+	Copy with Base Point	Copiar com ponto base
+	Could not check for updates.	Não foi possível verificar atualizações.
+	Count	Contagem
+	Count List	Lista de contagem
+	Count Table	Tabela de contagem
+	Create backup copy with each save	Criar cópia de backup a cada salvamento
+	Create Block	Criar bloco
+	Create separate hatches	Criar hachuras separadas
+	Creates a user parameter	Cria um parâmetro de usuário
+	Crosshair size	Tamanho da mira
+	Crossing selection color:	Cor da seleção por cruzamento:
+	Ctrl+Enter to finish	Ctrl+Enter para concluir
+	Current layer	Camada atual
+	Current Scale Only	Somente escala atual
+	Current selection	Seleção atual
+	Current: {color}	Atual: {color}
+	Curved	Curvo
+	Customize	Personalizar
+	Cut with Base Point	Recortar com ponto base
+	Cylinder	Cilindro
+	Data Extraction...	Extração de dados...
+	Data Link...	Vínculo de dados...
+	Decameters	Decâmetros
+	Decimal	Decimal
+	Decimal Degrees	Graus decimais
+	Decimeters	Decímetros
+	Default Save Format	Formato de salvamento padrão
+	Default Save Version	Versão de salvamento padrão
+	Default save version	Versão de salvamento padrão
+	Default to boundary extents	Padrão para a extensão do contorno
+	Define Attributes	Definir atributos
+	Define Attributes...	Definir atributos...
+	Define each corner of the selection window with a separate click.	Defina cada canto da janela de seleção com um clique separado.
+	Defined width	Largura definida
+	Deg/Min/Sec	Gra/Min/Seg
+	Degree	Grau
+	Degrees of Freedom	Graus de liberdade
+	Degrees of freedom: {n}	Graus de liberdade: {n}
+	Delete Column	Excluir coluna
+	Delete Constraints	Excluir restrições
+	Delete Current Scale	Excluir escala atual
+	Delete Dimension Style	Excluir estilo de cota
+	Delete Duplicate Objects	Excluir objetos duplicados
+	Delete Layer State	Excluir estado de camada
+	Delete Layout	Excluir layout
+	Delete Row	Excluir linha
+	Delete Text Style	Excluir estilo de texto
+	Delta X	Delta X
+	Delta Y	Delta Y
+	Detach	Desanexar
+	Dim scale overall	Escala geral de cotas
+	Dim style	Estilo de cota
+	Dimension	Cota
+menu	Dimension	Cota
+	Dimension Break	Quebra de cota
+	Dimension Edit	Editar cota
+	Dimension Objects Only	Somente objetos de cota
+	Dimension Space	Espaçar cotas
+	Dimension style	Estilo de cota
+	Dimension Style Override	Substituição de estilo de cota
+	Dimension Style...	Estilo de cota...
+	Dimension Text Edit	Editar texto da cota
+	Dimensional Constraint	Restrição dimensional
+	Dimensional Constraint Parameters	Parâmetros de restrição dimensional
+	Dimensional Constraints	Restrições dimensionais
+	Disassociate Dimensions	Desassociar cotas
+	Display plot styles	Exibir estilos de plotagem
+	Do not plot (click: plot)	Não plotar (clique para plotar)
+	Don't Save	Não salvar
+	Donut	Anel
+	Double-click to edit the description	Clique duas vezes para editar a descrição
+	Drafting	Desenho
+	Drafting Settings	Configurações de desenho
+	Drafting Settings...	Configurações de desenho...
+	Drag Dynamic Grip	Arrastar pinça dinâmica
+menu	Draw	Desenho
+	Draw Order	Ordem de exibição
+	Drawing (DWG)	Desenho (DWG)
+	Drawing (DXF)	Desenho (DXF)
+	Drawing as bytes	Desenho como bytes
+	Drawing Limits	Limites do desenho
+	Drawing Recovery Manager...	Gerenciador de recuperação de desenhos...
+	Drawing Template (DWT)	Modelo de desenho (DWT)
+	Drawing Units	Unidades do desenho
+	Drawing Utilities	Utilitários de desenho
+	Drawings (DWG, DXF)	Desenhos (DWG, DXF)
+	Drawings with no file yet are saved in the default version. 0 minutes turns automatic save off.	Desenhos ainda sem arquivo são salvos na versão padrão. 0 minutos desativa o salvamento automático.
+	DView	Vista dinâmica
+	DWG	DWG
+	DWG Reference...	Referência DWG...
+	DXF	DXF
+	DXF 2010 and earlier keep them. Use Save As to keep them in the drawing.	O DXF 2010 e versões anteriores os mantêm. Use Salvar como para mantê-los no desenho.
+	DXF keeps them. Use Save As to keep them in the drawing.	O DXF os mantém. Use Salvar como para mantê-los no desenho.
+	Dynamic Block Data	Dados de bloco dinâmico
+	Dynamic Block Grips	Pinças de bloco dinâmico
+	Dynamic Block Reference	Referência de bloco dinâmico
+	Dynamic Dimensions	Cotas dinâmicas
+	Dynamic Input	Entrada dinâmica
+	Dynamic Input (F12)	Entrada dinâmica (F12)
+	E	L
+	Edit Array	Editar matriz
+	Edit Attributes...	Editar atributos...
+	Edit Block Definition	Editar definição de bloco
+	Edit Command Aliases (PGP)...	Editar aliases de comandos (PGP)...
+	Edit Multileader	Editar multilinha
+	Edit Reference In-Place	Editar referência no local
+	Edit Table Cell	Editar célula da tabela
+	Edit Text...	Editar texto...
+	Elliptical Arc	Arco elíptico
+	Enable 3D mouse navigation	Ativar navegação com mouse 3D
+	Enable Dynamic Input (F12)	Ativar entrada dinâmica (F12)
+	End angle	Ângulo final
+	End Object Isolation	Encerrar isolamento de objetos
+	End Width	Largura final
+	End X	X final
+	End Y	Y final
+	Endpoint	Extremidade
+	Engineering	Engenharia
+	Enter a fit data option	Digite uma opção de dados de ajuste
+	Enter a pattern name	Digite o nome de um padrão
+	Enter a vertex editing option	Digite uma opção de edição de vértice
+	Enter an option	Digite uma opção
+	Enter angle of xline	Digite o ângulo da linha infinita
+	Enter angle of xline (0)	Digite o ângulo da linha infinita (0)
+	Enter angle of xline (0) or	Digite o ângulo da linha infinita (0) ou
+	Enter area of rectangle in current units	Digite a área do retângulo nas unidades atuais
+	Enter attribute prompt	Digite o texto de solicitação do atributo
+	Enter attribute tag name	Digite o nome do rótulo do atributo
+	Enter attribute value	Digite o valor do atributo
+	Enter block name	Digite o nome do bloco
+	Enter block names to extract	Insira os nomes dos blocos a extrair
+	Enter constraint type	Digite o tipo de restrição
+	Enter continuity	Digite a continuidade
+	Enter default attribute value	Digite o valor padrão do atributo
+	Enter degree of spline	Digite o grau da spline
+	Enter delta angle	Digite o ângulo delta
+	Enter delta length	Digite o comprimento delta
+	Enter delta length or	Digite o comprimento delta ou
+	Enter dimension text	Digite o texto da cota
+	Enter dimension text (<> = measurement)	Digite o texto da cota (<> = medida)
+	Enter dimension value or [name=expression]	Digite o valor da cota ou [nome=expressão]
+	Enter dimension variable name to override	Digite o nome da variável de cota a substituir
+	Enter geometric characteristic	Insira a característica geométrica
+	Enter justification type	Digite o tipo de justificação
+	Enter leader text	Digite o texto da linha de chamada
+	Enter mline scale	Digite a escala da multilinha
+	Enter mode	Digite o modo
+	Enter name of block to insert	Digite o nome do bloco a inserir
+	Enter name of LISP file to load	Insira o nome do arquivo LISP a carregar
+	Enter new text	Digite o novo texto
+	Enter next point	Digite o próximo ponto
+	Enter number of columns	Digite o número de colunas
+	Enter number of data rows	Digite o número de linhas de dados
+	Enter number of items	Digite o número de itens
+	Enter number of items along path	Digite o número de itens ao longo do caminho
+	Enter number of sides	Digite o número de lados
+	Enter number of turns	Digite o número de voltas
+	Enter percentage length	Digite o comprimento percentual
+	Enter rectangle length	Digite o comprimento do retângulo
+	Enter rectangle width	Digite a largura do retângulo
+	Enter scale factor	Digite o fator de escala
+	Enter text	Digite o texto
+	Enter text (use \\P for new paragraphs)	Digite o texto (use \\P para novos parágrafos)
+	Enter the number of segments	Digite o número de segmentos
+	Enter Top, Zero or Bottom.	Digite Top, Zero ou Bottom.
+	Enter twist direction of helix	Digite o sentido de giro da hélice
+	Entire drawing	Desenho inteiro
+	Equal	Igual
+	error	erro
+	Evaluate	Avaliar
+	Evaluate LISP	Avaliar LISP
+	Exclude from new selection set	Excluir do novo conjunto de seleção
+	Exclude:	Excluir:
+	Explode	Explodir
+	Explode Attributes to Text	Explodir atributos em texto
+	Export Comparison	Exportar comparação
+	Export Table	Exportar tabela
+	Export to PDF...	Exportar para PDF...
+	Export...	Exportar...
+	Express Tools	Ferramentas Express
+	Extend	Estender
+	Extension	Extensão
+	Extents	Extensão total
+	External Reference	Referência externa
+	External References	Referências externas
+	Extrude	Extrudar
+	Feet	Pés
+	File name and path	Nome e caminho do arquivo
+	File Tab	Guia de arquivo
+	Fillet	Concordância
+	Filters	Filtros
+	Find All	Find All
+	Find what:	Find what:
+	Find...	Localizar...
+	First corner	Primeiro canto
+	Fit Points	Pontos de ajuste
+	Fit to paper	Ajustar ao papel
+	Fix	Fixo
+	Flatten Objects	Achatar objetos
+	Fractional	Fracionário
+	Freehand	Mão livre
+	Freeze	Congelar
+	Freeze in new viewports	Congelar em novos viewports
+	Freeze Layer	Congelar camada
+	Freeze/Thaw	Congelar/descongelar
+	Freeze/Thaw in all viewports	Congelar/descongelar em todos os viewports
+	Freeze/Thaw in the current viewport	Congelar/descongelar no viewport atual
+	From Template...	A partir de modelo...
+	Geometric Center	Centro geométrico
+	Geometric Constraint	Restrição geométrica
+	Geometric Constraints	Restrições geométricas
+	Get from the Drawing	Obter do desenho
+	Get Variable	Obter variável
+	Get View	Obter vista
+	Gigameters	Gigâmetros
+	Global width	Largura global
+	Grab bag	Diversos
+	Gradient...	Gradiente...
+	Grads	Grados
+	Grayscale	Escala de cinza
+	Grid (F7)	Grade (F7)
+	Grid Display	Exibição da grade
+	Grid On (F7)	Grade ativada (F7)
+	Grid snap	Snap à grade
+	Grid spacing	Espaçamento da grade
+	Grip Edit	Editar por grip
+	Grip Mirror	Espelhar por grip
+	Grip Option	Opção de grip
+	Grip Rotate	Girar por grip
+	Grip Scale	Escalar por grip
+	Grip size	Tamanho do grip
+	Grip Stretch	Esticar por grip
+	Grips	Pinças
+	Group	Grupo
+	Group Edit	Editar grupo
+	Group Options	Opções de grupo
+	Group Selection	Seleção de grupo
+	Hatch	Hachura
+	Hatch and Gradient	Hachura e gradiente
+	Hatch Edit	Editar hachura
+	Hatch origin	Origem da hachura
+	Hatch Pattern	Padrão de hachura
+	Hatch Patterns	Padrões de hachura
+	Hatch Pick	Seleção de hachura
+	Hatch...	Hachura...
+	Hatches	Hachuras
+	Hectometers	Hectômetros
+	Height: {height}	Altura: {height}
+	Helix	Hélice
+	Hemispherical	Hemisférico
+	Hide All Constraint Bars	Ocultar todas as barras de restrição
+	Hide All Dynamic Dimensions	Ocultar todas as cotas dinâmicas
+	Hide CADCraft	Ocultar o CADCraft
+	Hide Layer List	Ocultar lista de camadas
+	Hide Objects	Ocultar objetos
+	Hide Palette	Ocultar paleta
+	Hide Palettes	Ocultar paletas
+	Hold Shift to add to the selection	Mantenha Shift pressionado para adicionar à seleção
+	Home	Vista inicial
+	HorizontalDistance	Distância horizontal
+	How to apply:	Como aplicar:
+	ID Point	Coordenadas do ponto
+	Imperial (inches)	Imperial (polegadas)
+	Implied Loops	Laços implícitos
+	Import GIS Data...	Importar dados GIS...
+	Import...	Importar...
+	In	Aproximar
+	In-window Menu Bar	Barra de menus na janela
+	Include in new selection set	Incluir no novo conjunto de seleção
+	Increment angle	Ângulo de incremento
+	Index Color	Cor indexada
+	Index color: {index}	Cor indexada: {index}
+	Indicate selection area	Indicar área de seleção
+	Infer Constraints	Inferir restrições
+	Inquiry	Consulta
+	Insert Block	Inserir bloco
+	Insert Column	Inserir coluna
+	Insert Row	Inserir linha
+	Insert tab	Inserir tabulação
+	Insert Table Formula	Inserir fórmula de tabela
+	Insert this block	Inserir este bloco
+	Insertion	Inserção
+	Insertion scale	Escala de inserção
+	Insertion X	Inserção X
+	Insertion Y	Inserção Y
+	Insertion Z	Inserção Z
+	Inspect Constraints	Inspecionar restrições
+	Inspect Drawing	Inspecionar desenho
+	Inspection	Inspeção
+	Interface scale	Escala da interface
+	Interface theme	Tema da interface
+	Invalid base X coordinate.	Coordenada X base inválida.
+	Invalid base Y coordinate.	Coordenada Y base inválida.
+	Inverted	Invertido
+	Island	Ilha
+	Island detection	Detecção de ilhas
+	Isolate Layer	Isolar camada
+	Isolate Objects	Isolar objetos
+	Isometric Drafting	Desenho isométrico
+	Isometric Plane	Plano isométrico
+	Isometric snap	Snap isométrico
+	Jogged	Com desvio
+	Jogged Linear	Linear com desvio
+	Join the ArtCraft Discord…	Entrar no Discord do ArtCraft…
+	Keep an editable copy of this table in the drawing	Manter uma cópia editável desta tabela no desenho
+	Keep the system cursor visible over the drawing area	Manter o cursor do sistema visível sobre a área de desenho
+	Kilometers	Quilômetros
+	Largest array	Maior matriz
+	Layer contains objects (double-click to make current)	A camada contém objetos (clique duas vezes para torná-la atual)
+	Layer Delete	Excluir camada
+	Layer is empty (double-click to make current)	A camada está vazia (clique duas vezes para torná-la atual)
+	Layer Match	Igualar camada
+	Layer Merge	Mesclar camadas
+	Layer Off	Desligar camada
+	Layer Properties	Propriedades da camada
+	Layer Properties Manager	Gerenciador de propriedades de camadas
+	Layer Properties Manager — current viewport	Gerenciador de propriedades de camadas — viewport atual
+	Layer State	Estado de camada
+	Layer States Manager...	Gerenciador de estados de camada...
+	Layer Tools	Ferramentas de camada
+	Layers displayed: {shown} of {total}.   Current layer: {layer}	Camadas exibidas: {shown} de {total}.   Camada atual: {layer}
+	Layers Palette	Paleta de camadas
+	Layout list	Lista de layouts
+	Layout paper	Papel do layout
+	Layout {name}: {table}	Layout {name}: {table}
+	Layouts	Apresentações
+	Leader	Linha de chamada
+	Leaders Only	Somente linhas de chamada
+	Left device button: zoom extents. Right device button: calibrate.	Botão esquerdo do dispositivo: zoom extensão. Botão direito do dispositivo: calibrar.
+	Length X	Comprimento X
+	Length Y	Comprimento Y
+	Lengthen	Alongar
+	Light Years	Anos-luz
+	Limits	Limites
+	Line delta	Delta da linha
+	Lines deleted	Linhas excluídas
+	Lines of Command History	Linhas do histórico de comandos
+	Linetype	Tipo de linha
+	Linetype Scale	Escala do tipo de linha
+	Linetype scale	Escala do tipo de linha
+	Linetype...	Tipo de linha...
+	Lineweight	Espessura de linha
+	Lineweight...	Espessura de linha...
+	List	Listar
+	List Blocks	Listar blocos
+	List Dimension Styles	Listar estilos de cota
+	List Groups	Listar grupos
+	List Layer States	Listar estados de camada
+	List Layouts	Listar layouts
+	List System Variables	Listar variáveis do sistema
+	List Text Styles	Listar estilos de texto
+	Load all	Carregar tudo
+	Load Application...	Carregar aplicativo...
+	Load...	Carregar...
+	Loaded	Carregada
+	Loaded linetypes	Tipos de linha carregados
+	Lock Layer	Bloquear camada
+	Lock viewport	Bloquear viewport
+	Lock/Unlock	Bloquear/desbloquear
+	Loft	Loft
+	Ltscale	Escala do tipo de linha
+	Major line every	Linha principal a cada
+	Make Current	Tornar atual
+	Make it a block of this drawing, keeping its layer names	Torná-lo um bloco deste desenho, mantendo os nomes das camadas
+	Make it a block of this drawing; its layers become NAME$0$LAYER	Torná-lo um bloco deste desenho; suas camadas passam a se chamar NAME$0$LAYER
+	Make Object's Layer Current	Tornar atual a camada do objeto
+	Make...	Criar...
+	Match case	Match case
+	Match Layer	Igualar camada
+	Match Properties	Copiar propriedades
+	Measure Distance	Medir distância
+	Measure Geometry	Medir geometria
+	Meters	Metros
+	Metric (millimetres)	Métrico (milímetros)
+	Microinches	Micropolegadas
+	Microns	Mícrons
+	Mid Between 2 Points	Ponto médio entre 2 pontos
+	Miles	Milhas
+	Mils	Mils
+	min	min
+	MIT OR Apache-2.0. Not affiliated with Autodesk, Inc.	MIT OR Apache-2.0. Sem afiliação com a Autodesk, Inc.
+	MODEL	MODELO
+	Model background	Plano de fundo do modelo
+	Model Space (in viewport)	Espaço do modelo (no viewport)
+	Modeling	Modelagem
+menu	Modify	Modificar
+	More than {n} aliases.	Mais de {n} aliases.
+	More toolbar commands	Mais comandos da barra de ferramentas
+	Move sideways to pan; push/pull or twist to zoom.	Mova lateralmente para fazer pan; empurre/puxe ou gire para aplicar zoom.
+	Move/Copy/Rotate	Mover/Copiar/Girar
+	MText	MText
+	Multileader	Linha de chamada múltipla
+	Multileader style	Estilo de linha de chamada múltipla
+	Multileader Style...	Estilo de linha de chamada múltipla...
+	Multiline	Multilinha
+	Multiline Style...	Estilo de multilinha...
+	Multiline Text	Texto multilinha
+	Multiline text	Texto multilinha
+	Multiline Text...	Texto multilinha...
+	Multiline...	Multilinha...
+	Multiple	Múltiplo
+	Multiple Insert	Inserção múltipla
+	Multiple Point	Ponto múltiplo
+	My	Minhas
+	My properties: not available yet	Minhas propriedades: ainda não disponíveis
+	N	N
+	Named	Nomeado
+	Named Viewports...	Viewports nomeados...
+	Named Views...	Vistas nomeadas...
+	Nanometers	Nanômetros
+	Nearest	Mais próximo
+	New (metric)	Novo (métrico)
+	New and the first drawing at startup use these units unless a default template is set (QNEWTEMPLATE).	Novos desenhos e o primeiro desenho na inicialização usam estas unidades, a menos que um modelo padrão esteja definido (QNEWTEMPLATE).
+	New block	Novo bloco
+	New CTB	Novo CTB
+	New Drawing	Novo desenho
+	New Drawing (⌘N)	Novo desenho (⌘N)
+	New Drawing...	Novo desenho...
+	New from Template...	Novo a partir de modelo...
+	New Layout	Novo layout
+	New layout	Novo layout
+	New state name	Nome do novo estado
+	New STB	Novo STB
+	New style	Novo estilo
+	New Viewports...	Novos viewports...
+	New VP Freeze	Congelar em novo VP
+	No alias file loaded. REINIT replaces these aliases with a file's.	Nenhum arquivo de aliases carregado. O REINIT substitui estes aliases pelos de um arquivo.
+	No blocks defined in this drawing.	Nenhum bloco definido neste desenho.
+	No contributor data was built into this copy.	Nenhum dado de colaboradores foi incluído nesta cópia.
+	No external references are attached.	Nenhuma referência externa está anexada.
+	No model credits were built into this copy.	Nenhum crédito de modelos foi incluído nesta cópia.
+	No objects selected	Nenhum objeto selecionado
+	No plot style tables.	Nenhuma tabela de estilos de plotagem.
+	No saved layer states	Nenhum estado de camada salvo
+	No supported 3D mouse found	Nenhum mouse 3D compatível encontrado
+	Node	Nó
+	Not a number or distance: {text}	Não é um número nem uma distância: {text}
+	Not available yet	Ainda não disponível
+	Not Found	Não encontrado
+	Not loaded	Não carregada
+	Nothing found	Nothing found
+	Numbered list	Lista numerada
+	Object grouping	Agrupamento de objetos
+	Object selection limit for display of grips	Limite de seleção de objetos para exibir pinças
+	Object Snap	Snap a objetos
+	Object Snap (F3)	Snap a objetos (F3)
+	Object snap aperture	Abertura do snap a objetos
+	Object snap marker size	Tamanho do marcador de snap a objetos
+	Object Snap On (F3)	Snap a objetos ativado (F3)
+	Object Snap Tracking	Rastreamento de snap a objetos
+	Object Snap Tracking (F11)	Rastreamento de snap a objetos (F11)
+	Object Snap Tracking Settings	Configurações de rastreamento de snap a objetos
+	Object type:	Tipo de objeto:
+	objects	objetos
+	Objects	Objetos
+	Objects on locked layers	Objetos em camadas bloqueadas
+	Oblique	Oblíqua
+	Offset	Offset
+	On/Off	Ativar/desativar
+	One of the Crafting Apps by the ArtCraft team and community.	Um dos Crafting Apps da equipe e da comunidade ArtCraft.
+	Only in this drawing: {n}	Somente neste desenho: {n}
+	Only in {name}: {n}	Somente em {name}: {n}
+	Oops	Restaurar objetos apagados
+	Open (⌘O)	Abrir (⌘O)
+	Open a drawing first.	Abra um desenho primeiro.
+	Open and Save	Abrir e salvar
+	Open in Block Editor	Abrir no editor de blocos
+	Open Sample Drawing	Abrir desenho de exemplo
+	Open sample drawing	Abrir desenho de exemplo
+	Open Xref	Abrir referência externa
+	Open...	Abrir...
+	Operator:	Operador:
+	Opposite corner	Canto oposto
+	Options...	Opções...
+	Orbit	Órbita
+	Ordinate	Ordenada
+	Origin: {x}, {y}	Origem: {x}, {y}
+	Ortho (F8)	Orto (F8)
+	Ortho Mode	Modo orto
+	Ortho Mode (F8)	Modo orto (F8)
+	Osnap Settings...	Configurações de snap a objetos...
+	Out	Afastar
+	Outer	Externo
+	Over-constrained	Sobrerrestrito
+	Overlay	Sobreposição
+	Overline	Sobrelinha
+	Override	Substituir
+	overrides built-in	substitui o integrado
+	Page Setup Manager	Gerenciador de configurações de página
+	Page Setup Manager...	Gerenciador de configurações de página...
+	Pan	Pan
+	Pan Down	Pan para baixo
+	Pan Left	Pan para a esquerda
+	Pan Right	Pan para a direita
+	Pan sensitivity	Sensibilidade do pan
+	Pan Up	Pan para cima
+	PAPER	PAPEL
+	Paper size	Tamanho do papel
+	Paper Space	Espaço do papel
+	Parallel	Paralelo
+	Parameters Manager	Gerenciador de parâmetros
+	Parametric	Paramétrico
+	Parsecs	Parsecs
+	Paste as Block	Colar como bloco
+	Paste to Command Line	Colar na linha de comando
+	Paste to Original Coordinates	Colar nas coordenadas originais
+	Path Array	Matriz em trajetória
+	Perpendicular	Perpendicular
+	Pick point	Indicar ponto
+	Pickbox size	Tamanho do quadrado de seleção
+	Plot	Plotar
+	Plot (click: do not plot)	Plotar (clique para não plotar)
+	Plot area	Área de plotagem
+	Plot object lineweights	Plotar espessuras de linha dos objetos
+	Plot offset	Deslocamento da plotagem
+	Plot Preview	Visualizar plotagem
+	Plot style	Estilo de plotagem
+	Plot style attached to	Estilo de plotagem anexado a
+	Plot Style Manager	Gerenciador de estilos de plotagem
+	Plot Style Manager...	Gerenciador de estilos de plotagem...
+	Plot style table	Tabela de estilos de plotagem
+	Plot Style...	Estilo de plotagem...
+	Plot Styles...	Estilos de plotagem...
+	Plot table type	Tipo de tabela de plotagem
+	Plot transparency	Plotar transparência
+	Plot Window	Janela de plotagem
+	Plotter Manager	Gerenciador de plotagem
+	Plotter Manager...	Gerenciador de plotagem...
+	Plus/minus	Mais/menos
+	Point Filters	Filtros de ponto
+	Point Style...	Estilo de ponto...
+	Polar (distance < angle)	Polar (distância < ângulo)
+	Polar angle measurement	Medição de ângulo polar
+	Polar Array	Matriz polar
+	Polar distance	Distância polar
+	Polar Tracking	Rastreamento polar
+	Polar Tracking (F10)	Rastreamento polar (F10)
+	Polar Tracking On (F10)	Rastreamento polar ativado (F10)
+	Polar: {distance} < {angle}°	Polar: {distance} < {angle}°
+	PolarSnap	Snap polar
+	Polygonal	Poligonal
+	Polygonal Viewport	Viewport poligonal
+	Polyline Edit	Editar polilinha
+	Position X	Posição X
+	Position Y	Posição Y
+	Position Z	Posição Z
+	Precision	Precisão
+	Preview	Visualizar
+	Previous Layer	Camada anterior
+	Primitives	Primitivas
+	Print...	Imprimir...
+	Printer/plotter	Impressora/plotter
+	Profiles	Perfis
+	Properties Inspector	Inspetor de propriedades
+	Properties:	Propriedades:
+	Proxy	Objeto proxy
+	Purge	Limpar itens não usados
+	Quadrant	Quadrante
+	Query Entities	Consultar entidades
+	Query Texts	Consultar textos
+	Quick	Rápido
+	Quick Dimension	Cota rápida
+	Quick Properties	Propriedades rápidas
+	Quick Select	Seleção rápida
+	Quick Select Properties	Propriedades da seleção rápida
+	Quick Select...	Seleção rápida...
+	QuickCalc	Calculadora rápida
+	QuickCalc Pick	Selecionar para a calculadora rápida
+	Quit CADCraft	Sair do CADCraft
+	Radians	Radianos
+	Raster Image	Imagem raster
+	Raster Image Reference...	Referência de imagem raster...
+	Raster Images	Imagens raster
+	Ray	Semirreta
+	Read-only	Somente leitura
+	Realtime	Tempo real
+	Reassociate Dimensions	Reassociar cotas
+	Recalculate Table Formulas	Recalcular fórmulas da tabela
+	Recent Commands	Comandos recentes
+	Recent Input	Entradas recentes
+	Recover...	Recuperar...
+	Rectangular Array	Matriz retangular
+	Rectangular snap	Snap retangular
+	Redo (⇧⌘Z)	Refazer (⇧⌘Z)
+	Redraw	Redesenhar
+	Reference Manager	Gerenciador de referências
+	Reference Name	Nome da referência
+	References: {n}	Referências: {n}
+	Regen	Regenerar
+	Regen All	Regenerar tudo
+	Region	Região
+	Region/Mass Properties	Propriedades de região/massa
+	Reinitialize	Reinicializar
+	Relative to last segment	Relativo ao último segmento
+	Release the 3D mouse to calibrate its resting position	Solte o mouse 3D para calibrar sua posição de repouso
+	Reload All	Recarregar tudo
+	Remove Leader	Remover linha de chamada
+	Remove the viewport override	Remover a substituição do viewport
+	Remove Vertex	Remover vértice
+	Rename Dimension Style	Renomear estilo de cota
+	Rename Layer	Renomear camada
+	Rename Layer State	Renomear estado de camada
+	Rename Layout	Renomear layout
+	Rename Text Style	Renomear estilo de texto
+	Rename...	Renomear...
+	Repeat {command}	Repetir {command}
+	Replace	Replace
+	Replace All	Replace All
+	Replace Block...	Substituir bloco...
+	Replace with:	Replace with:
+	Replacement text	Replacement text
+	Requires a point (x,y, @dx,dy or @d<a).	Requer um ponto (x,y, @dx,dy ou @d<a).
+	Reset keeps the interface language.	A redefinição mantém o idioma da interface.
+	Reset Palettes	Redefinir paletas
+	Reset Panel Layout	Redefinir layout dos painéis
+	Reset to Defaults	Redefinir para os padrões
+	Restore Layer State	Restaurar estado de camada
+	Results	Results
+	Reverse zoom direction	Inverter a direção do zoom
+	Revision Cloud	Nuvem de revisão
+	Revolve	Revolver
+	Run Script...	Executar script...
+	S	S
+	Sample output	Amostra de saída
+	Save (⌘S)	Salvar (⌘S)
+	Save alias	Salvar alias
+	Save Anyway	Salvar mesmo assim
+	Save As...	Salvar como...
+	Save Block	Salvar bloco
+	Save Block As	Salvar bloco como
+	Save cancelled: {path} was not changed.	Salvamento cancelado: {path} não foi alterado.
+	Save changes to block "{name}"?	Salvar alterações no bloco "{name}"?
+	Save changes to {name}?	Salvar alterações em {name}?
+	Save Layer State	Salvar estado de camada
+	Save Layout as Template	Salvar apresentação como modelo
+	Save new drawings as	Salvar novos desenhos como
+	Save Reference Edits	Salvar alterações da referência
+	Save State	Salvar estado
+	Saved Path	Caminho salvo
+	Saving {name} will remove content	Salvar {name} removerá conteúdo
+	Scale List...	Lista de escalas...
+	Scientific	Científico
+	Screen magnifiers, screen readers and recorders follow the system cursor.	Ampliadores de tela, leitores de tela e gravadores acompanham o cursor do sistema.
+	Screening	Intensidade
+	Search for layer	Pesquisar camada
+	Search for parameter	Pesquisar parâmetro
+	Search for pattern	Pesquisar padrão
+	Searches the current space.	Searches the current space.
+	Second and next points:	Segundo ponto e seguintes:
+	Select 2D polyline	Selecione a polilinha 2D
+	Select a 2D polyline.	Selecione uma polilinha 2D.
+	Select a block reference.	Selecione uma referência de bloco.
+	Select a block.	Selecione um bloco.
+	Select a circle or arc.	Selecione um círculo ou arco.
+	Select a closed polyline	Selecione uma polilinha fechada
+	Select a closed polyline, circle, ellipse or closed spline.	Selecione uma polilinha fechada, círculo, elipse ou spline fechada.
+	Select a closed polyline.	Selecione uma polilinha fechada.
+	Select a curve as the path.	Selecione uma curva como trajetória.
+	Select a dimension constraint type	Selecione um tipo de restrição dimensional
+	Select a line object	Selecione um objeto de linha
+	Select a line object.	Selecione um objeto de linha.
+	Select a line or an arc.	Selecione uma linha ou um arco.
+	Select a line or polyline segment	Selecione uma linha ou segmento de polilinha
+	Select a line, arc or open polyline.	Selecione uma linha, arco ou polilinha aberta.
+	Select a line, arc, circle, polyline, ellipse or spline as the path.	Selecione uma linha, arco, círculo, polilinha, elipse ou spline como trajetória.
+	Select a line, circle, arc or polyline segment.	Selecione uma linha, círculo, arco ou segmento de polilinha.
+	Select a line.	Selecione uma linha.
+	Select a polyline.	Selecione uma polilinha.
+	Select a text, mtext, attribute definition or dimension.	Selecione um texto, mtext, definição de atributo ou cota.
+	Select an annotation object	Selecione um objeto de anotação
+	Select an arc or circle	Selecione um arco ou círculo
+	Select an arc.	Selecione um arco.
+	Select an object	Selecione um objeto
+	Select an object to change	Selecione um objeto para alterar
+	Select an object to change or	Selecione um objeto para alterar ou
+	Select an object to measure	Selecione um objeto para medir
+	Select an object to measure or	Selecione um objeto para medir ou
+	Select an object.	Selecione um objeto.
+	Select an open curve.	Selecione uma curva aberta.
+	Select an open line, arc, polyline, ellipse arc or spline.	Selecione uma linha aberta, arco, polilinha, arco elíptico ou spline.
+	Select arc or circle	Selecione um arco ou círculo
+	Select arc or polyline arc segment	Selecione um arco ou segmento em arco de polilinha
+	Select arc style	Selecione o estilo do arco
+	Select arc, circle, line	Selecione arco, círculo ou linha
+	Select at least two objects to join.	Selecione pelo menos dois objetos para unir.
+	Select boundaries to remove	Selecione contornos para remover
+	Select circle or arc to add center mark	Selecione um círculo ou arco para adicionar marca de centro
+	Select closed objects (regions, closed polylines, circles).	Selecione objetos fechados (regiões, polilinhas fechadas, círculos).
+	Select first line	Selecione a primeira linha
+	Select first line or arc	Selecione a primeira linha ou arco
+	Select first object	Selecione o primeiro objeto
+	Select first object or	Selecione o primeiro objeto ou
+	Select first point	Selecione o primeiro ponto
+	Select nested objects to copy	Selecione objetos aninhados para copiar
+	Select nested objects to copy or	Selecione objetos aninhados para copiar ou
+	Select object	Selecione o objeto
+	Select object to dimension	Selecione o objeto a cotar
+	Select object to divide	Selecione o objeto a dividir
+	Select object to extend or shift-select to trim	Selecione o objeto a estender ou use Shift para aparar
+	Select object to measure	Selecione o objeto a medir
+	Select object to offset	Selecione o objeto para o offset
+	Select object to trim or shift-select to extend	Selecione o objeto a aparar ou use Shift para estender
+	Select objects	Selecione objetos
+	Select objects (crossing window first corner)	Selecione objetos (primeiro canto da janela de captura)
+	Select objects first, then choose a command	Selecione os objetos primeiro e depois escolha um comando
+	Select objects to array.	Selecione os objetos para a matriz.
+	Select objects to stretch by crossing-window or crossing-polygon...	Selecione os objetos a esticar por janela de captura ou polígono de captura...
+	Select objects:	Selecione objetos:
+	Select one polyline (Multiple is available through the JSON form).	Selecione uma polilinha (a opção Multiple está disponível pela forma JSON).
+	Select path curve	Selecione a curva da trajetória
+	Select point or object	Selecione um ponto ou objeto
+	Select polyline	Selecione uma polilinha
+	Select polyline or	Selecione uma polilinha ou
+	Select second line	Selecione a segunda linha
+	Select second line or shift-select to apply corner	Selecione a segunda linha ou use Shift para aplicar o canto
+	Select second object	Selecione o segundo objeto
+	Select second object or shift-select to apply corner	Selecione o segundo objeto ou use Shift para aplicar o canto
+	Select second point	Selecione o segundo ponto
+	Select Similar	Selecionar semelhantes
+	Select spline	Selecione a spline
+	Select symmetry line	Selecione a linha de simetria
+	Select two points	Selecione dois pontos
+	Select using two clicks only	Selecionar apenas com dois cliques
+	Selection Area Effect	Efeito da área de seleção
+	Selection area opacity:	Opacidade da área de seleção:
+	Selection Cycling	Ciclo de seleção
+	Selection effect color	Cor do efeito de seleção
+	Selection modes	Modos de seleção
+	Selection preview	Visualização da seleção
+	Selection Preview Filter	Filtro de visualização da seleção
+	Send Hatches to Back	Enviar hachuras para trás
+	Send Under Objects	Enviar sob os objetos
+	Set Current	Definir como atual
+	Set Current Dimension Style	Definir estilo de cota atual
+	Set Current Text Style	Definir estilo de texto atual
+	Set Current Viewport	Definir viewport atual
+	Set Dynamic Property	Definir propriedade dinâmica
+	Set Layer Properties	Definir propriedades da camada
+	Set Properties	Definir propriedades
+	Set Table Cell	Definir célula da tabela
+	Set Table Cell Style	Definir estilo da célula da tabela
+	Set Variable	Definir variável
+	Set View	Definir vista
+	Settings...	Configurações...
+	Sheet Books to PDF...	Livros de folhas em PDF...
+	Show	Exibir
+	Show All	Exibir tudo
+	Show All Constraint Bars	Exibir todas as barras de restrição
+	Show All Dynamic Dimensions	Exibir todas as cotas dinâmicas
+	Show and hide the tools of this category	Mostrar e ocultar as ferramentas desta categoria
+	Show Annotative Objects	Mostrar objetos anotativos
+	Show command prompting near the crosshairs	Mostrar o prompt de comando perto da mira
+	Show grips	Mostrar pinças
+	Show in Tool Sets	Mostrar em conjuntos de ferramentas
+	Show Layer List	Exibir lista de camadas
+	Show Quick Properties for selected objects	Mostrar propriedades rápidas para os objetos selecionados
+	Show System Cursor	Exibir cursor do sistema
+	Show/Hide Lineweight	Exibir/ocultar espessura de linha
+	Show/Hide Transparency	Exibir/ocultar transparência
+	Single Line Text	Texto de linha única
+	Single Point	Ponto único
+	Single...	Único...
+	Smooth	Suave
+	Snap	Snap
+	Snap and Grid	Snap e grade
+	Snap Mode	Modo snap
+	Snap Mode (F9)	Modo snap (F9)
+	Snap On (F9)	Snap ativado (F9)
+	Snap Overrides	Substituições de snap a objetos
+	Snap type	Tipo de snap
+	Snap X spacing	Espaçamento X do snap
+	Snap, grid, polar tracking and Dynamic Input:	Snap, grade, rastreamento polar e entrada dinâmica:
+	Solid	Sólido
+	Solid Editing	Edição de sólidos
+	Sort	Ordenar
+	Specified origin	Origem especificada
+	Specify a point	Especifique um ponto
+	Specify a scale for the hatch pattern	Especifique a escala do padrão de hachura
+	Specify a second extension line origin	Especifique a origem da segunda linha de extensão
+	Specify an angle for the hatch pattern	Especifique o ângulo do padrão de hachura
+	Specify angle end point	Especifique o ponto final do ângulo
+	Specify angle of dimension line	Especifique o ângulo da linha de cota
+	Specify angle of dimension text	Especifique o ângulo do texto da cota
+	Specify angle start point	Especifique o ponto inicial do ângulo
+	Specify angle vertex	Especifique o vértice do ângulo
+	Specify angle vertex point	Especifique o ponto do vértice do ângulo
+	Specify arc length dimension location	Especifique a posição da cota de comprimento do arco
+	Specify axis endpoint of ellipse	Especifique a extremidade do eixo da elipse
+	Specify base diameter	Especifique o diâmetro da base
+	Specify base point	Especifique o ponto base
+	Specify base point or	Especifique o ponto base ou
+	Specify base point or displacement (drag with the middle mouse button for realtime pan)	Especifique o ponto base ou o deslocamento (arraste com o botão do meio do mouse para pan em tempo real)
+	Specify base radius	Especifique o raio da base
+	Specify base radius or	Especifique o raio da base ou
+	Specify center of donut	Especifique o centro do anel
+	Specify center of ellipse	Especifique o centro da elipse
+	Specify center of polygon	Especifique o centro do polígono
+	Specify center point for circle	Especifique o ponto central do círculo
+	Specify center point of arc	Especifique o ponto central do arco
+	Specify center point of array	Especifique o ponto central da matriz
+	Specify center point of base	Especifique o ponto central da base
+	Specify corner of viewport	Especifique o canto do viewport
+	Specify corner of window, enter a scale factor (nX or nXP)	Especifique o canto da janela ou digite um fator de escala (nX ou nXP)
+	Specify diameter of circle	Especifique o diâmetro do círculo
+	Specify dimension arc line location	Especifique a posição da linha de arco da cota
+	Specify dimension line location	Especifique a posição da linha de cota
+	Specify distance between turns	Especifique a distância entre as voltas
+	Specify distance to other axis	Especifique a distância até o outro eixo
+	Specify end angle	Especifique o ângulo final
+	Specify end point of arc	Especifique o ponto final do arco
+	Specify end point of arc (hold Ctrl to switch direction)	Especifique o ponto final do arco (segure Ctrl para inverter o sentido)
+	Specify ending width	Especifique a largura final
+	Specify ending width for next segment	Especifique a largura final do próximo segmento
+	Specify endpoint of arc	Especifique a extremidade do arco
+	Specify endpoint of axis	Especifique a extremidade do eixo
+	Specify endpoint of line	Especifique a extremidade da linha
+	Specify feature location	Especifique a posição do elemento
+	Specify fillet radius	Especifique o raio de concordância
+	Specify fillet radius for rectangles	Especifique o raio de concordância para retângulos
+	Specify first angle endpoint	Especifique a primeira extremidade do ângulo
+	Specify first chamfer distance	Especifique a primeira distância do chanfro
+	Specify first chamfer distance for rectangles	Especifique a primeira distância do chanfro para retângulos
+	Specify first constraint point	Especifique o primeiro ponto de restrição
+	Specify first corner	Especifique o primeiro canto
+	Specify first corner point	Especifique o primeiro ponto de canto
+	Specify first destination point	Especifique o primeiro ponto de destino
+	Specify first end point of circle's diameter	Especifique a primeira extremidade do diâmetro do círculo
+	Specify first endpoint of edge	Especifique a primeira extremidade da aresta
+	Specify first extension line origin	Especifique a origem da primeira linha de extensão
+	Specify first point	Especifique o primeiro ponto
+	Specify first point of mirror line	Especifique o primeiro ponto da linha de espelhamento
+	Specify first point on circle	Especifique o primeiro ponto no círculo
+	Specify first point on circle: _tan to	Especifique o primeiro ponto no círculo: _tan para
+	Specify first source point	Especifique o primeiro ponto de origem
+	Specify height	Especifique a altura
+	Specify helix height	Especifique a altura da hélice
+	Specify helix height or	Especifique a altura da hélice ou
+	Specify included angle	Especifique o ângulo incluído
+	Specify insertion base point	Especifique o ponto base de inserção
+	Specify insertion point	Especifique o ponto de inserção
+	Specify inside diameter of donut	Especifique o diâmetro interno do anel
+	Specify leader arrowhead location	Especifique a posição da ponta de seta da linha de chamada
+	Specify leader endpoint	Especifique a extremidade da linha de chamada
+	Specify leader landing location	Especifique a posição do patamar da linha de chamada
+	Specify length for rectangles	Especifique o comprimento para retângulos
+	Specify length of chord	Especifique o comprimento da corda
+	Specify length of segment	Especifique o comprimento do segmento
+	Specify line width for rectangles	Especifique a largura de linha para retângulos
+	Specify location for new vertex	Especifique a posição do novo vértice
+	Specify minimum length of arc	Especifique o comprimento mínimo do arco
+	Specify new end point	Especifique o novo ponto final
+	Specify new location for marked vertex	Especifique a nova posição do vértice marcado
+	Specify new width for all segments	Especifique a nova largura para todos os segmentos
+	Specify next point	Especifique o próximo ponto
+	Specify offset distance	Especifique a distância de offset
+	Specify offset distance or	Especifique a distância de offset ou
+	Specify opposite corner	Especifique o canto oposto
+	Specify other corner point	Especifique o outro ponto de canto
+	Specify other endpoint of axis	Especifique a outra extremidade do eixo
+	Specify outside diameter of donut	Especifique o diâmetro externo do anel
+	Specify point	Especifique o ponto
+	Specify point on object for first tangent of circle	Especifique o ponto no objeto para a primeira tangente do círculo
+	Specify point on object for second tangent of circle	Especifique o ponto no objeto para a segunda tangente do círculo
+	Specify point on side to offset	Especifique um ponto no lado do offset
+	Specify radius of arc	Especifique o raio do arco
+	Specify radius of circle	Especifique o raio do círculo
+	Specify rotation angle	Especifique o ângulo de rotação
+	Specify rotation angle of text	Especifique o ângulo de rotação do texto
+	Specify rotation angle or	Especifique o ângulo de rotação ou
+	Specify scale factor	Especifique o fator de escala
+	Specify second angle endpoint	Especifique a segunda extremidade do ângulo
+	Specify second break point	Especifique o segundo ponto de quebra
+	Specify second chamfer distance for rectangles	Especifique a segunda distância do chanfro para retângulos
+	Specify second constraint point	Especifique o segundo ponto de restrição
+	Specify second destination point	Especifique o segundo ponto de destino
+	Specify second end point of circle's diameter	Especifique a segunda extremidade do diâmetro do círculo
+	Specify second endpoint of edge	Especifique a segunda extremidade da aresta
+	Specify second extension line origin	Especifique a origem da segunda linha de extensão
+	Specify second point	Especifique o segundo ponto
+	Specify second point of arc	Especifique o segundo ponto do arco
+	Specify second point of mirror line	Especifique o segundo ponto da linha de espelhamento
+	Specify second point on circle	Especifique o segundo ponto no círculo
+	Specify second point on circle: _tan to	Especifique o segundo ponto no círculo: _tan para
+	Specify second point or <use first point as displacement>	Especifique o segundo ponto ou <usar o primeiro ponto como deslocamento>
+	Specify second source point	Especifique o segundo ponto de origem
+	Specify side to offset	Especifique o lado do offset
+	Specify start angle	Especifique o ângulo inicial
+	Specify start point	Especifique o ponto inicial
+	Specify start point of arc	Especifique o ponto inicial do arco
+	Specify start point of polyline	Especifique o ponto inicial da polilinha
+	Specify start point of text	Especifique o ponto inicial do texto
+	Specify starting width	Especifique a largura inicial
+	Specify starting width for next segment	Especifique a largura inicial do próximo segmento
+	Specify tangent direction for the start point of arc	Especifique a direção da tangente no ponto inicial do arco
+	Specify the elevation for rectangles	Especifique a elevação para retângulos
+	Specify thickness for rectangles	Especifique a espessura para retângulos
+	Specify third point on circle	Especifique o terceiro ponto no círculo
+	Specify third point on circle: _tan to	Especifique o terceiro ponto no círculo: _tan para
+	Specify third source point or <continue>	Especifique o terceiro ponto de origem ou <continuar>
+	Specify through point	Especifique o ponto de passagem
+	Specify top diameter	Especifique o diâmetro superior
+	Specify top radius	Especifique o raio superior
+	Specify top radius or	Especifique o raio superior ou
+	Specify total angle	Especifique o ângulo total
+	Specify total length	Especifique o comprimento total
+	Specify total length or	Especifique o comprimento total ou
+	Specify width for rectangles	Especifique a largura para retângulos
+	Sphere	Esfera
+	Spherical	Esférico
+	Spline	Spline
+	Spline Edit	Editar spline
+	Stack (type 1/2 then select)	Empilhar (digite 1/2 e selecione)
+	Start	Início
+	Start angle	Ângulo inicial
+	Start Width	Largura inicial
+	Start X	X inicial
+	Start Y	Y inicial
+	Start, Center, Angle	Início, centro, ângulo
+	Start, Center, End	Início, centro, fim
+	Start, Center, Length	Início, centro, comprimento
+	Start, End, Angle	Início, fim, ângulo
+	Start, End, Direction	Início, fim, direção
+	Start, End, Radius	Início, fim, raio
+	Stretch Vertex	Esticar vértice
+	Style: Standard	Estilo: Standard
+	Surveyor's Units	Unidades de topografia
+	SVG drawings (SVG, SVGZ)	Desenhos SVG (SVG, SVGZ)
+	Sweep	Varredura
+	Switch between model space in a viewport and paper space	Alternar entre o espaço do modelo em um viewport e o espaço do papel
+	Switch Drawing	Alternar desenho
+	Switch Layout	Alternar layout
+	Symmetric	Simétrico
+	Synchronize Attributes	Sincronizar atributos
+	Synchronize Multiple-scale Positions	Sincronizar posições de múltiplas escalas
+	Table Breaks	Divisões de tabela
+	Table Cell Style	Estilo da célula da tabela
+	Table Style...	Estilo de tabela...
+	Table...	Tabela...
+	Tan, Tan, Radius	Tan, tan, raio
+	Tan, Tan, Tan	Tan, tan, tan
+	Tangent	Tangente
+	Temporary track point	Ponto de rastreamento temporário
+	Text Editor	Editor de texto
+	Text Height	Altura do texto
+	Text height	Altura do texto
+	Text Objects Only	Somente objetos de texto
+	Text override	Substituição de texto
+	Text style	Estilo de texto
+	Text Style...	Estilo de texto...
+	Text to find	Text to find
+	Thaw All Layers	Descongelar todas as camadas
+	Thaw Layer	Descongelar camada
+	The aperture is how near the cursor must come to a point for an object snap to find it.	A abertura é o quanto o cursor precisa se aproximar de um ponto para que o snap a objetos o encontre.
+	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	O arquivo atual não parece íntegro, portanto {name} permanecerá como está e o arquivo atual será substituído.
+	The current file is kept as {name} until the next save.	O arquivo atual será mantido como {name} até o próximo salvamento.
+	There is nothing here yet.	Ainda não há nada aqui.
+	This drawing	Este desenho
+	This format can't keep these objects yet: {objects}.	Este formato ainda não pode manter estes objetos: {objects}.
+	Time-sensitive right-click: a quick click is Enter, holding opens the menu	Clique direito sensível ao tempo: um clique rápido é Enter; mantê-lo pressionado abre o menu
+	To	A
+	To get started, create or open a drawing.	Para começar, crie ou abra um desenho.
+	Toggle PICKADD (off: each pick replaces the selection)	Alternar PICKADD (desativado: cada seleção substitui a anterior)
+	Toggle PICKADD (on: picks add to the selection)	Alternar PICKADD (ativado: cada seleção é adicionada à anterior)
+	Tolerance...	Tolerância...
+	Tool Bar	Barra de ferramentas
+	Tool Sets	Conjuntos de ferramentas
+	TOP	SUPERIOR
+	Top left	Superior esquerdo
+	Top right	Superior direito
+	Torus	Toro
+	Trace	Traço
+	Track orthogonally only	Rastrear somente ortogonalmente
+	Track using all polar angle settings	Rastrear usando todas as configurações de ângulo polar
+	Trim	Aparar
+	True Color	Cor verdadeira
+	Turn All Layers On	Ligar todas as camadas
+	Turn Off Layer	Desligar camada
+	Turn On Layer	Ligar camada
+	Turn Quick Properties off (QPMODE)	Desativar propriedades rápidas (QPMODE)
+	Turned off, a right-click while a command runs always opens the shortcut menu.	Se desativado, um clique direito enquanto um comando está em execução sempre abre o menu de atalho.
+	Type a command	Digite um comando
+	Type an alias name.	Digite um nome de alias.
+	Type text; Enter starts a new paragraph	Digite o texto; Enter inicia um novo parágrafo
+	UCS Icon	Ícone do SCU
+	Undo (⌘Z)	Desfazer (⌘Z)
+	Unisolate Layer	Desfazer isolamento da camada
+	Unitless	Adimensional
+	Units Conversion	Conversão de unidades
+	Units of new drawings	Unidades de novos desenhos
+	Units to scale inserted content	Unidades para dimensionar conteúdo inserido
+	Units...	Unidades...
+	Unload	Descarregar
+	Unloaded	Descarregada
+	Unlock Layer	Desbloquear camada
+	Unlock viewport	Desbloquear viewport
+	Unmerge Cells	Desfazer mesclagem de células
+	Unreferenced	Sem referência
+	Unresolved	Não resolvida
+	Unsaved Layer State	Estado de camada não salvo
+	Update Data Links	Atualizar vínculos de dados
+	US Survey Feet	Pés topográficos norte-americanos
+	US Survey Inch	Polegada topográfica norte-americana
+	US Survey Mile	Milha topográfica norte-americana
+	US Survey Yard	Jarda topográfica norte-americana
+	Use current origin	Usar origem atual
+	Use for this layout	Usar neste layout
+	Use object linetype	Usar o tipo de linha do objeto
+	Use object lineweight	Usar a espessura de linha do objeto
+	Use System Setting	Usar configuração do sistema
+	User Parameters	Parâmetros do usuário
+	User Preferences	Preferências do usuário
+	Version 2000	Versão 2000
+	Version 2004	Versão 2004
+	Version 2007	Versão 2007
+	Version 2010	Versão 2010
+	Version 2013	Versão 2013
+	Version 2018	Versão 2018
+	VerticalDistance	Distância vertical
+menu	View	Exibir
+	ViewCube	ViewCube
+	Viewport	Viewport
+	Viewport is locked	O viewport está bloqueado
+	Viewport Layer Freeze	Congelamento de camada no viewport
+	Viewport Properties	Propriedades do viewport
+	Viewport scale	Escala do viewport
+	Viewport {id}	Viewport {id}
+	Viewports	Viewports
+	Visual Effect Settings	Configurações de efeitos visuais
+	Visual Effect Settings...	Configurações de efeitos visuais...
+	Volume	Volume
+	VP Color	Cor do VP
+	VP Freeze	Congelar no VP
+	W	O
+	WCS	SCM
+	WCS ⌄	SCM ⌄
+	When a command is active	Quando um comando está ativo
+	When no command is active	Quando nenhum comando está ativo
+	Whole words	Whole words
+	Width factor	Fator de largura
+	Window <	Janela <
+	Window selection color:	Cor da seleção por janela:
+	Wipeout	Máscara
+	Working Set	Conjunto de trabalho
+	Workspace Switching	Troca de espaço de trabalho
+	Write Block	Gravar bloco
+	Write Block Pick	Seleção de Gravar bloco
+	Write Block was opened on another drawing; open it again.	Gravar bloco foi aberto em outro desenho; abra-o novamente.
+	X offset (mm)	Deslocamento X (mm)
+	Xline	Linha infinita
+	Xref	Referência externa
+	Xref and Block In-place Editing	Edição no local de referências externas e blocos
+	Xref Clip Frame	Quadro de recorte de referência externa
+	Xrefs	Referências externas
+	Y offset (mm)	Deslocamento Y (mm)
+	Yards	Jardas
+	Your changes will be lost if you don't save them.	Suas alterações serão perdidas se você não salvá-las.
+	Zoom All	Zoom total
+	Zoom Dynamic	Zoom dinâmico
+	Zoom Extents	Zoom extensão
+	Zoom In	Aumentar zoom
+	Zoom Object	Zoom no objeto
+	Zoom Out	Diminuir zoom
+	Zoom Previous	Zoom anterior
+	Zoom Realtime	Zoom em tempo real
+	Zoom sensitivity	Sensibilidade do zoom
+	Zoom Window	Zoom janela
+	{alias} is already defined; select it and use Edit.	{alias} já está definido; selecione-o e use Editar.
+	{command} is an unknown command.	{command} é um comando desconhecido.
+	{contributors} · {commits}	{contributors} · {commits}
+	{count} more types	Mais {count} tipos
+	{kind} (constraint {id})	{kind} (restrição {id})
+	{kind} constraint {name} = {expression}  (double-click to edit)	Restrição {kind} {name} = {expression}  (clique duas vezes para editar)
+	{name}: {distance} < {angle}°	{name}: {distance} < {angle}°
+@plural	{n} contributor|{n} contributors	{n} colaborador|{n} colaboradores
+	ƒx  New User Parameter	ƒx  Novo parâmetro do usuário
+	ΔLOC	Δlinhas
+	−Bin	−bin
+	−LOC	−linhas
+	⌘↩ to finish	⌘↩ para concluir

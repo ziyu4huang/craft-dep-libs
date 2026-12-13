@@ -1,0 +1,198 @@
+# Español (es) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Acerca de StencilCraft
+	Action	Acción
+	Add Anchor Points	Agregar puntos de ancla
+	All Artwork Above	Toda la ilustración superior
+	All Text Objects	Todos los objetos de texto
+	All on Same Layers	Todo en las mismas capas
+	Apply Last Effect	Aplicar último efecto
+	Auto Spell Check	Revisión ortográfica automática
+	Bevel	Bisel
+	Blank	En blanco
+	Blank Document Presets ({count})	Ajustes preestablecidos de documentos en blanco ({count})
+	Bleed	Sangrado
+	Brush	Pincel
+	Brush size	Tamaño del pincel
+	Character Spacing	Espaciado de caracteres
+	Clean Up…	Limpiar…
+	Clipping Masks	Máscaras de recorte
+	Close Path	Cerrar trazado
+	Concentric	Concéntrica
+	Contiguous	Contiguo
+	Contour	Contorno
+	Convert Anchor Point	Convertir punto de ancla
+	Copyright Symbol	Símbolo de copyright
+	Count	Recuento
+	Create Outlines	Crear contornos
+	Create Trim Marks	Crear marcas de recorte
+	Crop Image	Recortar imagen
+	Custom…	Personalizado…
+	Delete Point	Eliminar punto
+	Delete Preset	Eliminar preajuste
+	Design File Compatibility	Compatibilidad de archivos de diseño
+	Despeckle	Destramar
+	Discard changes	Descartar cambios
+	Distribute Horizontally	Distribuir horizontalmente
+	Distribute Vertically	Distribuir verticalmente
+	Distribute spacing	Distribuir espacio
+	Document Setup…	Ajustar documento…
+	Documentation	Documentación
+	Edit Clipping Path	Editar trazado de recorte
+	Edit Custom Dictionary…	Editar diccionario personalizado…
+	Edit Points	Editar puntos
+	Edit Selection…	Editar selección…
+	Envelope Options…	Opciones de envolvente…
+	Erase…	Borrar…
+	Exclude	Excluir
+	Expand Appearance	Expandir apariencia
+	Expand Shape	Expandir forma
+	Expand…	Expandir…
+	Export As PNG…	Exportar como PNG…
+	Export As SVG…	Exportar como SVG…
+	Export Selection…	Exportar selección…
+	Fill & Stroke	Relleno y trazo
+	Fill Color	Color de relleno
+	Filters	Filtros
+	Find Font…	Buscar fuente…
+	Find and Replace…	Buscar y reemplazar…
+	Fisheye	Ojo de pez
+	Fit to Page	Ajustar a la página
+	Flag	Bandera
+	Font Family	Familia de fuentes
+	Font Family & Style	Familia y estilo de fuente
+	Font Family, Style & Size	Familia, estilo y tamaño de fuente
+	Free Distort	Distorsión libre
+	Freehand	Mano alzada
+	Graphic Style	Estilo gráfico
+	Graphic Styles	Estilos gráficos
+	Greek	Griego
+	Greyscale	Escala de grises
+	Grid Options…	Opciones de cuadrícula…
+	Grid spacing	Espaciado de rejilla
+	Group name	Nombre del grupo
+	History…	Historial…
+	Horizontal & Vertical Align Center	Alinear centros horizontal y verticalmente
+	Horizontal Distribute Center	Distribuir centros horizontalmente
+	Horizontal Distribute Left	Distribuir a la izquierda horizontalmente
+	Horizontal Distribute Right	Distribuir a la derecha horizontalmente
+	Horizontal Distribute Space	Distribuir espacio horizontalmente
+	Image Trace	Calco de imagen
+	Image Trace…	Calco de imagen…
+	Image…	Imagen…
+	Increment angle	Incremento angular
+	Inner	Interior
+	Inverse	Inversa
+	Lasso Select	Selección con lazo
+	Library…	Biblioteca…
+	Line Spacing	Interlineado
+	Make Compound Path	Crear trazado compuesto
+	Make Guides	Crear guías
+	Make and Expand	Crear y expandir
+	Make with Mesh…	Crear con malla…
+	Make with Top Object	Crear con objeto superior
+	Merge…	Combinar…
+	Minus Back	Menos fondo
+	Minus Front	Menos frente
+	Move…	Mover…
+	New from Template…	Nuevo a partir de plantilla…
+	Next Object Above	Siguiente objeto por encima
+	Next Object Below	Siguiente objeto por debajo
+	No Fill	Sin relleno
+	No Recent Documents	No hay documentos recientes
+	Normal Screen Mode	Modo de pantalla normal
+	Objects	Objetos
+	Offset Path…	Desplazar trazado…
+	Offset…	Desplazamiento…
+	Open Paths	Trazados abiertos
+	Open folder	Abrir carpeta
+	Ornaments	Ornamentos
+	Other Layers	Otras capas
+	Outline Stroke	Contornear trazo
+	Outline view	Vista de contorno
+	Page Setup	Configurar página
+	Page width	Ancho de página
+	Paste in Back	Pegar detrás
+	Paste in Front	Pegar delante
+	Paste in Place	Pegar en el mismo lugar
+	Paste without Formatting	Pegar sin formato
+	Pixel Preview	Vista previa de píxeles
+	Place…	Colocar…
+	Presentation Mode	Modo de presentación
+	Preset Details	Detalles del ajuste preestablecido
+	Print Preview	Vista previa de impresión
+	Print resolution	Resolución de impresión
+	Quit	Salir
+	Rasterize…	Rasterizar…
+	Recent ({count})	Recientes ({count})
+	Recent Fonts	Fuentes recientes
+	Recolor	Volver a colorear
+	Recolor Artwork	Volver a colorear ilustración
+	Registered Trademark Symbol	Símbolo de marca registrada
+	Registration Marks	Marcas de registro
+	Release	Soltar
+	Release Compound Path	Soltar trazado compuesto
+	Release Guides	Soltar guías
+	Replicate	Replicar
+	Reset Bounding Box	Restablecer cuadro delimitador
+	Reset Rotate View	Restablecer rotación de vista
+	Reset Workspace	Restablecer espacio de trabajo
+	Reset with Warp…	Restablecer con deformación…
+	Reverse Path Direction	Invertir dirección del trazado
+	Rotate 180°	Rotar 180°
+	Rotate 90° Clockwise	Rotar 90° en sentido horario
+	Rotate View	Rotar vista
+	Rotate view	Girar la vista
+	Rotate…	Rotar…
+	Row	Fila
+	Same	Igual
+	Save as PDF…	Guardar como PDF…
+	Scale…	Escalar…
+	Selections	Selecciones
+	Sentence case	Tipo oración
+	Shear	Inclinar
+	Shear…	Inclinar…
+	Show Hidden Characters	Mostrar caracteres ocultos
+	Sides	Lados
+	Smart Punctuation…	Puntuación inteligente…
+	Smooth	Suavizar
+	Snap to Point	Ajustar a punto
+	Solid fill	Relleno sólido
+	Spelling…	Ortografía…
+	Spiral	Espiral
+	Split Into Grid…	Dividir en cuadrícula…
+	Start Recording	Iniciar grabación
+	Start angle	Ángulo inicial
+	Stencil	Plantilla
+	Stray Points	Puntos aislados
+	Stroke Weight	Grosor de trazo
+	Text Fill Color	Color de relleno del texto
+	Text Stroke Color	Color de trazo del texto
+	Text size	Tamaño del texto
+	Title Case	Tipo Título
+	Trace	Calcar
+	Transform Again	Volver a transformar
+	Transform Each…	Transformar cada uno…
+	Trim View	Vista recortada
+	Tutorials	Tutoriales
+	Type on a Path	Texto en trazado
+	Unite	Unir
+	Unlock All	Desbloquear todo
+	Update Selection	Actualizar selección
+	Variation	Variación
+	Vertical Distribute Bottom	Distribuir abajo verticalmente
+	Vertical Distribute Center	Distribuir centros verticalmente
+	Vertical Distribute Space	Distribuir espacio verticalmente
+	Vertical Distribute Top	Distribuir arriba verticalmente
+	Zoom to Selection	Zoom a la selección

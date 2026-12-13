@@ -1,0 +1,32 @@
+[source."git+https://github.com/storytold/craft-ai-integrations?rev=d94a3593adcff504eaaad9e5aee4c84fd2f07a72"]
+git = "https://github.com/storytold/craft-ai-integrations"
+rev = "d94a3593adcff504eaaad9e5aee4c84fd2f07a72"
+replace-with = "craft-vendor"
+
+[source."git+https://github.com/storytold/egui.git?rev=c4550042e06a4bb43b2c453464b21e247e295dff"]
+git = "https://github.com/storytold/egui.git"
+rev = "c4550042e06a4bb43b2c453464b21e247e295dff"
+replace-with = "craft-vendor"
+
+[source."git+https://github.com/storytold/winit.git?rev=3fd7ae64762f82a73b78bd24f453f82c4291067d"]
+git = "https://github.com/storytold/winit.git"
+rev = "3fd7ae64762f82a73b78bd24f453f82c4291067d"
+replace-with = "craft-vendor"
+
+[source."git+https://github.com/storytold/winprint.rs?rev=64e7afd4d1483512385012c340ecaaaf0f3beb7f"]
+git = "https://github.com/storytold/winprint.rs"
+rev = "64e7afd4d1483512385012c340ecaaaf0f3beb7f"
+replace-with = "craft-vendor"
+
+[source."git+https://github.com/storytold/winprint.rs?rev=96e4a323c54622a05e907c27cb90feb36fb380c7"]
+git = "https://github.com/storytold/winprint.rs"
+rev = "96e4a323c54622a05e907c27cb90feb36fb380c7"
+replace-with = "craft-vendor"
+
+[source.craft-vendor]
+directory = "vendor"
+
+[env]
+# Shared local checkouts, relative to this directory.
+CRAFT_FONTS_DIR = { value = "craft-fonts", relative = true }
+CRAFT_I18N_DIR = { value = "craft-i18n", relative = true }

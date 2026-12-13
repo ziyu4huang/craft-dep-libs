@@ -1,0 +1,195 @@
+# Ελληνικά (el) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Σχετικά με το StencilCraft
+	Action	Ενέργεια
+	Add Anchor Points	Προσθήκη σημείων αγκύρωσης
+	All Artwork Above	Όλα τα γραφικά στοιχεία παραπάνω
+	All Text Objects	Όλα τα αντικείμενα κειμένου
+	All on Same Layers	Όλα στα ίδια επίπεδα
+	Apply Last Effect	Εφαρμογή τελευταίου εφέ
+	Auto Spell Check	Αυτόματος ορθογραφικός έλεγχος
+	Bevel	Λοξή
+	Blank	Κενό
+	Blank Document Presets ({count})	Προρρυθμίσεις κενών εγγράφων ({count})
+	Bleed	Ξάκρισμα
+	Brush	Πινέλο
+	Character Spacing	Απόσταση χαρακτήρων
+	Character spacing	Απόσταση χαρακτήρων
+	Clean Up…	Εκκαθάριση…
+	Clipping Masks	Μάσκες αποκοπής
+	Close Path	Κλείσιμο διαδρομής
+	Concentric	Ομόκεντρο (Concentric)
+	Contiguous	Συνεχόμενα
+	Contour	Περίγραμμα
+	Convert Anchor Point	Μετατροπή σημείου αγκύρωσης
+	Copyright Symbol	Σύμβολο πνευματικών δικαιωμάτων
+	Count	Καταμέτρηση
+	Create Outlines	Δημιουργία περιγραμμάτων
+	Create Trim Marks	Δημιουργία σημαδιών ξακρίσματος
+	Crop Image	Περικοπή εικόνας
+	Custom…	Προσαρμογή…
+	Delete Point	Διαγραφή σημείου
+	Delete Preset	Διαγραφή προεπιλογής
+	Design File Compatibility	Συμβατότητα αρχείων σχεδίασης
+	Despeckle	Αφαίρεση στιγμάτων
+	Distribute Horizontally	Οριζόντια κατανομή
+	Distribute Vertically	Κατακόρυφη κατανομή
+	Distribute spacing	Διανομή διαστήματος
+	Document Setup…	Ρύθμιση εγγράφου…
+	Documentation	Τεκμηρίωση
+	Edit Clipping Path	Επεξεργασία διαδρομής αποκοπής
+	Edit Custom Dictionary…	Επεξεργασία προσαρμοσμένου λεξικού…
+	Edit Selection…	Επεξεργασία επιλογής…
+	Envelope Options…	Επιλογές περιβλήματος…
+	Erase…	Διαγραφή…
+	Exclude	Εξαίρεση
+	Expand Appearance	Επέκταση εμφάνισης
+	Expand Shape	Επέκταση σχήματος
+	Expand…	Επέκταση…
+	Export As PNG…	Εξαγωγή ως PNG…
+	Export As SVG…	Εξαγωγή ως SVG…
+	Export Selection…	Εξαγωγή επιλογής…
+	Fill & Stroke	Γέμισμα και περίγραμμα
+	Fill Color	Χρώμα γεμίσματος
+	Filters	Φίλτρα
+	Find Font…	Εύρεση γραμματοσειράς…
+	Find and Replace…	Εύρεση και αντικατάσταση…
+	Fisheye	Εφέ ψαροματιού
+	Fit to Page	Προσαρμογή στη σελίδα
+	Flag	Σημαία
+	Font Family	Οικογένεια γραμματοσειράς
+	Font Family & Style	Οικογένεια και στυλ γραμματοσειράς
+	Font Family, Style & Size	Οικογένεια, στυλ και μέγεθος γραμματοσειράς
+	Free Distort	Ελεύθερη παραμόρφωση
+	Freehand	Ελεύθερη σχεδίαση
+	Gap	Κενό
+	Graphic Style	Στυλ γραφικών
+	Graphic Styles	Στυλ γραφικών
+	Greek	Ελληνικά
+	Greyscale	Κλίμακα του γκρι
+	Grid spacing	Βήμα πλέγματος
+	Group name	Όνομα ομάδας
+	History…	Ιστορικό…
+	Horizontal & Vertical Align Center	Οριζόντια και κατακόρυφη στοίχιση στο κέντρο
+	Horizontal Distribute Center	Οριζόντια κατανομή ως προς τα κέντρα
+	Horizontal Distribute Left	Οριζόντια κατανομή ως προς τα αριστερά άκρα
+	Horizontal Distribute Right	Οριζόντια κατανομή ως προς τα δεξιά άκρα
+	Horizontal Distribute Space	Οριζόντια κατανομή αποστάσεων
+	Image Trace	Ανίχνευση περιγραμμάτων εικόνας
+	Image Trace…	Ανίχνευση περιγραμμάτων εικόνας…
+	Image…	Εικόνα…
+	Increment angle	Βήμα γωνίας
+	Inner	Εσωτερικό
+	Inverse	Αντιστροφή
+	Lasso Select	Επιλογή με λάσο
+	Library…	Βιβλιοθήκη…
+	Line Spacing	Διάστιχο
+	Make Compound Path	Δημιουργία σύνθετης διαδρομής
+	Make Guides	Δημιουργία οδηγών
+	Make and Expand	Δημιουργία και ανάπτυξη
+	Make with Mesh…	Δημιουργία με πλέγμα…
+	Make with Top Object	Δημιουργία με το ανώτερο αντικείμενο
+	Merge…	Συγχώνευση…
+	Minus Back	Αφαίρεση πίσω αντικειμένου
+	Minus Front	Αφαίρεση μπροστινού αντικειμένου
+	Move…	Μετακίνηση…
+	New from Template…	Νέο από πρότυπο…
+	Next Object Above	Επόμενο αντικείμενο από πάνω
+	Next Object Below	Επόμενο αντικείμενο από κάτω
+	No Fill	Χωρίς γέμισμα
+	No Recent Documents	Δεν υπάρχουν πρόσφατα έγγραφα
+	Normal Screen Mode	Κανονική λειτουργία οθόνης
+	Objects	Αντικείμενα
+	Offset Path…	Παράλληλη μετατόπιση διαδρομής…
+	Offset…	Μετατόπιση…
+	Open Paths	Άνοιγμα διαδρομών
+	Ornaments	Διακοσμητικά στοιχεία
+	Other Layers	Άλλα επίπεδα
+	Outline Stroke	Μετατροπή περιγράμματος σε διαδρομή
+	Outline view	Προβολή περιγράμματος
+	Page Setup	Διαμόρφωση σελίδας
+	Page width	Πλάτος σελίδας
+	Paste in Back	Επικόλληση στο πίσω μέρος
+	Paste in Front	Επικόλληση στο μπροστινό μέρος
+	Paste in Place	Επικόλληση στην ίδια θέση
+	Paste without Formatting	Επικόλληση χωρίς μορφοποίηση
+	Perpendicular	Κάθετο (Perpendicular)
+	Pixel Preview	Προεπισκόπηση εικονοστοιχείων
+	Place…	Τοποθέτηση…
+	Presentation Mode	Λειτουργία παρουσίασης
+	Preset Details	Λεπτομέρειες προρρύθμισης
+	Print Preview	Προεπισκόπηση εκτύπωσης
+	Print resolution	Ανάλυση εκτύπωσης
+	Quit	Έξοδος
+	Rasterize…	Μετατροπή σε εικονοστοιχεία…
+	Recent ({count})	Πρόσφατα ({count})
+	Recent Fonts	Πρόσφατες γραμματοσειρές
+	Recolor	Επαναχρωματισμός
+	Recolor Artwork	Επαναχρωματισμός σχεδίου
+	Registered Trademark Symbol	Σύμβολο καταχωρισμένου εμπορικού σήματος
+	Registration Marks	Σημάδια συμπτώσεως
+	Release	Αποδέσμευση
+	Release Compound Path	Αποδέσμευση σύνθετης διαδρομής
+	Release Guides	Αποδέσμευση οδηγών
+	Replicate	Αναπαραγωγή μοτίβου
+	Reset Bounding Box	Επαναφορά πλαισίου οριοθέτησης
+	Reset Rotate View	Επαναφορά περιστροφής προβολής
+	Reset Workspace	Επαναφορά χώρου εργασίας
+	Reset with Warp…	Επαναφορά με στρέβλωση…
+	Reverse Path Direction	Αντιστροφή κατεύθυνσης διαδρομής
+	Rotate 180°	Περιστροφή 180°
+	Rotate 90° Clockwise	Περιστροφή 90° δεξιόστροφα
+	Rotate View	Περιστροφή προβολής
+	Rotate view	Περιστροφή προβολής
+	Rotate…	Περιστροφή…
+	Row	Γραμμή
+	Same	Ίδιο
+	Save as PDF…	Αποθήκευση ως PDF…
+	Scale…	Κλιμάκωση…
+	Selections	Επιλογές
+	Sentence case	Κεφαλαίο στην αρχή πρότασης
+	Shear	Διάτμηση
+	Shear…	Διάτμηση…
+	Show Hidden Characters	Εμφάνιση κρυφών χαρακτήρων
+	Sides	Πλευρές
+	Smart Punctuation…	Έξυπνη στίξη…
+	Smooth	Εξομάλυνση
+	Snap to Point	Προσκόλληση σε σημείο
+	Solid fill	Συμπαγές γέμισμα
+	Spelling…	Ορθογραφία…
+	Spiral	Σπείρα
+	Split Into Grid…	Διαίρεση σε πλέγμα…
+	Start Recording	Έναρξη εγγραφής
+	Start angle	Αρχική γωνία
+	Stray Points	Μεμονωμένα σημεία
+	Stroke Weight	Πάχος περιγράμματος
+	Text Fill Color	Χρώμα γεμίσματος κειμένου
+	Text Stroke Color	Χρώμα περιγράμματος κειμένου
+	Text size	Μέγεθος κειμένου
+	Title Case	Κεφαλαίο σε κάθε λέξη
+	Trace	Διανυσματοποίηση
+	Transform Again	Επανάληψη μετασχηματισμού
+	Transform Each…	Μετασχηματισμός καθενός…
+	Trim View	Προβολή περικοπής
+	Tutorials	Οδηγοί εκμάθησης
+	Type on a Path	Κείμενο σε διαδρομή
+	Unite	Ένωση
+	Unlock All	Ξεκλείδωμα όλων
+	Update Selection	Ενημέρωση επιλογής
+	Variation	Παραλλαγή
+	Vertical Distribute Bottom	Κατακόρυφη κατανομή κάτω
+	Vertical Distribute Center	Κατακόρυφη κατανομή στο κέντρο
+	Vertical Distribute Space	Κατακόρυφη κατανομή αποστάσεων
+	Vertical Distribute Top	Κατακόρυφη κατανομή επάνω
+	Zoom to Selection	Ζουμ στην επιλογή

@@ -1,0 +1,3 @@
+# Common Marathi words the pack must accept and reject.
+correct = ["मराठी", "भाषा", "घर", "पाणी", "शाळा", "भारत"]
+incorrect = ["घरर", "शाळाळा", "पुस्तकक"]

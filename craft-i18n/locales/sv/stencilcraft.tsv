@@ -1,0 +1,190 @@
+# Svenska (sv) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Om StencilCraft
+	Action	Åtgärd
+	Add Anchor Points	Lägg till ankarpunkter
+	All Artwork Above	All grafik ovanför
+	All Text Objects	Alla textobjekt
+	All on Same Layers	Alla på samma lager
+	Apply Last Effect	Använd senaste effekten
+	Auto Spell Check	Automatisk stavningskontroll
+	Bevel	Fasning
+	Blank	Tom
+	Blank Document Presets ({count})	Förinställningar för tomma dokument ({count})
+	Bleed	Utfall
+	Brush	Pensel
+	Character Spacing	Teckenavstånd
+	Character spacing	Teckenavstånd
+	Clean Up…	Rensa upp…
+	Clipping Masks	Klippmasker
+	Close Path	Stäng bana
+	Concentric	Koncentrisk
+	Contiguous	Sammanhängande
+	Contour	Kontur
+	Convert Anchor Point	Konvertera ankarpunkt
+	Copyright Symbol	Upphovsrättssymbol
+	Count	Antal
+	Create Outlines	Skapa konturbanor
+	Create Trim Marks	Skapa skärmärken
+	Crop Image	Beskär bild
+	Custom…	Anpassad…
+	Delete Point	Radera punkt
+	Delete Preset	Radera förinställning
+	Design File Compatibility	Kompatibilitet för designfiler
+	Despeckle	Ta bort fläckar
+	Distribute spacing	Fördela avstånd
+	Document Setup…	Dokumentinställningar…
+	Documentation	Dokumentation
+	Edit Clipping Path	Redigera klippbana
+	Edit Custom Dictionary…	Redigera egen ordlista…
+	Edit Selection…	Redigera markering…
+	Envelope Options…	Kuvertalternativ…
+	Erase…	Radera…
+	Exclude	Uteslut
+	Expand Appearance	Expandera utseende
+	Expand Shape	Expandera form
+	Expand…	Expandera…
+	Export As PNG…	Exportera som PNG…
+	Export As SVG…	Exportera som SVG…
+	Export Selection…	Exportera markering…
+	Fill & Stroke	Fyllning och kontur
+	Fill Color	Fyllnadsfärg
+	Filters	Filter
+	Find Font…	Sök teckensnitt…
+	Find and Replace…	Sök och ersätt…
+	Fisheye	Fisköga
+	Fit to Page	Anpassa till sidan
+	Flag	Flagga
+	Font Family	Teckensnittsfamilj
+	Font Family & Style	Teckensnittsfamilj och stil
+	Font Family, Style & Size	Teckensnittsfamilj, stil och storlek
+	Free Distort	Fri förvrängning
+	Freehand	Frihand
+	Gap	Mellanrum
+	Graphic Style	Grafikstil
+	Graphic Styles	Grafikstilar
+	Greek	Grekiska
+	Greyscale	Gråskala
+	Grid spacing	Rutnätsavstånd
+	Group name	Gruppnamn
+	High Pass	Högpass
+	History…	Historik…
+	Horizontal & Vertical Align Center	Centrera horisontellt och vertikalt
+	Horizontal Distribute Center	Fördela horisontellt centrum
+	Horizontal Distribute Left	Fördela horisontellt vänster
+	Horizontal Distribute Right	Fördela horisontellt höger
+	Horizontal Distribute Space	Fördela horisontellt avstånd
+	Image Trace	Bildkalkering
+	Image Trace…	Bildkalkering…
+	Image…	Bild…
+	Increment angle	Vinkelsteg
+	Inverse	Omvänd
+	Lasso Select	Lassomarkering
+	Library…	Bibliotek…
+	Line Spacing	Radavstånd
+	Make Compound Path	Skapa sammansatt bana
+	Make Guides	Skapa stödlinjer
+	Make and Expand	Skapa och expandera
+	Make with Mesh…	Skapa med nät…
+	Make with Top Object	Skapa med översta objektet
+	Merge…	Sammanfoga…
+	Minus Back	Minus bakom
+	Minus Front	Minus framför
+	Move…	Flytta…
+	New from Template…	Ny från mall…
+	Next Object Above	Nästa objekt ovanför
+	Next Object Below	Nästa objekt nedanför
+	No Fill	Ingen fyllning
+	No Recent Documents	Inga senaste dokument
+	Normal Screen Mode	Normalt skärmläge
+	Objects	Objekt
+	Offset Path…	Förskjut bana…
+	Offset…	Förskjutning…
+	Open Paths	Öppna banor
+	Open folder	Öppna mapp
+	Ornaments	Ornament
+	Other Layers	Andra lager
+	Outline Stroke	Konvertera kontur till form
+	Page Setup	Sidinställningar
+	Page width	Sidbredd
+	Paste in Back	Klistra in bakom
+	Paste in Front	Klistra in framför
+	Paste in Place	Klistra in på plats
+	Paste without Formatting	Klistra in utan formatering
+	Perpendicular	Vinkelrät
+	Pixel Preview	Pixelförhandsgranskning
+	Place…	Placera…
+	Presentation Mode	Presentationsläge
+	Preset Details	Detaljer för förinställning
+	Print Preview	Förhandsgranskning av utskrift
+	Print resolution	Utskriftsupplösning
+	Quit	Avsluta
+	Rasterize…	Rastrera…
+	Recent ({count})	Senaste ({count})
+	Recent Fonts	Senaste typsnitt
+	Recolor	Färga om
+	Recolor Artwork	Färga om grafik
+	Registered Trademark Symbol	Symbol för registrerat varumärke
+	Registration Marks	Passmärken
+	Release	Släpp
+	Release Compound Path	Släpp sammansatt bana
+	Release Guides	Släpp stödlinjer
+	Reset Bounding Box	Återställ begränsningsram
+	Reset Rotate View	Återställ Rotera vy
+	Reset Workspace	Återställ arbetsyta
+	Reset with Warp…	Återställ med förvrängning…
+	Reverse Path Direction	Vänd banans riktning
+	Rotate 180°	Rotera 180°
+	Rotate 90° Clockwise	Rotera 90° medurs
+	Rotate View	Rotera vyn
+	Rotate view	Rotera vy
+	Rotate…	Rotera…
+	Row	Rad
+	Same	Samma
+	Save as PDF…	Spara som PDF…
+	Scale…	Skala…
+	Selections	Markeringar
+	Sentence case	Inledande versal
+	Shear	Skjuva
+	Shear…	Skjuva…
+	Show Hidden Characters	Visa dolda tecken
+	Sides	Sidor
+	Smart Punctuation…	Smarta skiljetecken…
+	Smooth	Mjuk
+	Snap to Point	Fäst mot punkt
+	Solid fill	Heldragen fyllning
+	Spelling…	Stavning…
+	Split Into Grid…	Dela i rutnät…
+	Start Recording	Starta inspelning
+	Start angle	Startvinkel
+	Stray Points	Lösa punkter
+	Stroke Weight	Konturtjocklek
+	Text Fill Color	Textens fyllnadsfärg
+	Text Stroke Color	Textens konturfärg
+	Text size	Textstorlek
+	Title Case	Inledande versaler
+	Trace	Vektorisera
+	Transform Again	Transformera igen
+	Transform Each…	Transformera var för sig…
+	Trim View	Trimmad vy
+	Tutorials	Handledning
+	Type on a Path	Text på bana
+	Unite	Förena
+	Unlock All	Lås upp alla
+	Update Selection	Uppdatera markering
+	Vertical Distribute Bottom	Fördela nederkant vertikalt
+	Vertical Distribute Center	Fördela center vertikalt
+	Vertical Distribute Space	Fördela avstånd vertikalt
+	Vertical Distribute Top	Fördela överkant vertikalt
+	Zoom to Selection	Zooma till markering

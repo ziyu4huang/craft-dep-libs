@@ -1,0 +1,177 @@
+# Bahasa Indonesia (id) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Tentang StencilCraft
+	Add Anchor Points	Tambahkan titik jangkar
+	All Artwork Above	Semua karya seni di atas
+	All Text Objects	Semua objek teks
+	All on Same Layers	Semua di lapisan yang sama
+	Apply Last Effect	Terapkan efek terakhir
+	Auto Spell Check	Pemeriksaan ejaan otomatis
+	Blank	Kosong
+	Blank Document Presets ({count})	Prapengaturan dokumen kosong ({count})
+	Brush	Kuas
+	Character Spacing	Spasi Karakter
+	Character spacing	Spasi karakter
+	Clean Up…	Bersihkan…
+	Clipping Masks	Masker kliping
+	Close Path	Tutup jalur
+	Contiguous	Berdekatan
+	Contour	Kontur
+	Convert Anchor Point	Konversi titik jangkar
+	Copyright Symbol	Simbol hak cipta
+	Create Outlines	Buat garis luar
+	Create Trim Marks	Buat tanda potong
+	Crop Image	Pangkas gambar
+	Custom…	Kustom…
+	Delete Point	Hapus titik
+	Delete Preset	Hapus preset
+	Design File Compatibility	Kompatibilitas berkas desain
+	Distribute Horizontally	Distribusikan Secara Horizontal
+	Distribute Vertically	Distribusikan Secara Vertikal
+	Distribute spacing	Sebarkan spasi
+	Document Setup…	Pengaturan dokumen…
+	Documentation	Dokumentasi
+	Edit Clipping Path	Edit jalur kliping
+	Edit Custom Dictionary…	Edit kamus kustom…
+	Edit Selection…	Edit seleksi…
+	Envelope Options…	Opsi amplop…
+	Erase…	Hapus…
+	Exclude	Kecualikan
+	Expand Appearance	Perluas tampilan
+	Expand Shape	Perluas bentuk
+	Expand…	Perluas…
+	Export As PNG…	Ekspor sebagai PNG…
+	Export As SVG…	Ekspor sebagai SVG…
+	Export Selection…	Ekspor seleksi…
+	Fill & Stroke	Isian & stroke
+	Fill Color	Warna isian
+	Find Font…	Cari font…
+	Find and Replace…	Cari dan ganti…
+	Fit to Page	Pas ke halaman
+	Flag	Bendera
+	Font Family	Keluarga font
+	Font Family & Style	Keluarga & gaya font
+	Font Family, Style & Size	Keluarga, gaya & ukuran font
+	Free Distort	Distorsi bebas
+	Gap	Celah
+	Graphic Style	Gaya grafis
+	Graphic Styles	Gaya grafis
+	Greek	Yunani
+	Greyscale	Skala abu-abu
+	Group name	Nama grup
+	History…	Riwayat…
+	Horizontal & Vertical Align Center	Sejajarkan tengah horizontal & vertikal
+	Horizontal Distribute Center	Distribusi horizontal kiri
+	Horizontal Distribute Left	Distribusi horizontal tengah
+	Horizontal Distribute Right	Distribusi horizontal kanan
+	Horizontal Distribute Space	Distribusi jarak horizontal
+	Image…	Gambar…
+	Inner	Dalam
+	Inverse	Kebalikan
+	Lasso Select	Pilih dengan Lasso
+	Library…	Pustaka…
+	Line Spacing	Spasi Baris
+	Make Compound Path	Buat jalur majemuk
+	Make Guides	Buat panduan
+	Make and Expand	Buat dan perluas
+	Make with Mesh…	Buat dengan mesh…
+	Make with Top Object	Buat dengan objek teratas
+	Merge…	Gabungkan…
+	Minus Back	Kurangi belakang
+	Minus Front	Kurangi depan
+	Move…	Pindahkan…
+	New from Template…	Baru dari templat…
+	Next Object Above	Objek berikutnya di atas
+	Next Object Below	Objek berikutnya di bawah
+	No Fill	Tanpa Isian
+	No Recent Documents	Tidak ada dokumen terbaru
+	Normal Screen Mode	Mode layar normal
+	Objects	Objek
+	Offset Path…	Jalur ofset…
+	Open Paths	Jalur terbuka
+	Open folder	Buka folder
+	Ornaments	Ornamen
+	Other Layers	Lapisan lain
+	Outline Stroke	Garis luar stroke
+	Page Setup	Pengaturan Halaman
+	Page width	Lebar halaman
+	Paste in Back	Tempel di belakang
+	Paste in Front	Tempel di depan
+	Paste in Place	Tempel di tempat semula
+	Paste without Formatting	Tempel tanpa pemformatan
+	Pixel Preview	Pratinjau piksel
+	Place…	Tempatkan…
+	Presentation Mode	Mode presentasi
+	Preset Details	Rincian prapengaturan
+	Print Preview	Pratinjau cetak
+	Print resolution	Resolusi cetak
+	Rasterize…	Rasterisasi…
+	Recent ({count})	Terbaru ({count})
+	Recent Fonts	Font terbaru
+	Recolor	Warnai ulang
+	Recolor Artwork	Warnai ulang karya seni
+	Registered Trademark Symbol	Simbol merek terdaftar
+	Registration Marks	Tanda Registrasi
+	Release	Lepaskan
+	Release Compound Path	Lepaskan jalur majemuk
+	Release Guides	Lepaskan panduan
+	Replicate	Replikasi
+	Reset Bounding Box	Atur ulang kotak pembatas
+	Reset Rotate View	Atur ulang putaran tampilan
+	Reset Workspace	Reset Ruang Kerja
+	Reset with Warp…	Atur ulang dengan warp…
+	Reverse Path Direction	Balikkan arah jalur
+	Rotate 180°	Putar 180°
+	Rotate 90° Clockwise	Putar 90° Searah Jarum Jam
+	Rotate View	Putar tampilan
+	Rotate view	Putar tampilan
+	Rotate…	Putar…
+	Row	Baris
+	Same	Sama
+	Save as PDF…	Simpan sebagai PDF…
+	Scale…	Skala…
+	Selections	Seleksi
+	Sentence case	Huruf besar di awal kalimat
+	Shear	Miringkan
+	Shear…	Miringkan…
+	Show Hidden Characters	Tampilkan karakter tersembunyi
+	Sides	Sisi
+	Smart Punctuation…	Tanda baca cerdas…
+	Smooth	Haluskan
+	Snap to Point	Snap ke titik
+	Solid fill	Isian solid
+	Spelling…	Ejaan…
+	Split Into Grid…	Bagi menjadi kisi…
+	Start Recording	Mulai Rekaman
+	Stray Points	Titik lepas
+	Stroke Weight	Ketebalan stroke
+	Text Fill Color	Warna isian teks
+	Text Stroke Color	Warna stroke teks
+	Text size	Ukuran teks
+	Title Case	Huruf besar di awal kata
+	Trace	Telusuri
+	Transform Again	Ulangi transformasi
+	Transform Each…	Transformasi masing-masing…
+	Trim View	Tampilan terpangkas
+	Tutorials	Tutorial
+	Type on a Path	Teks pada jalur
+	Unite	Satukan
+	Unlock All	Buka kunci semua
+	Update Selection	Perbarui seleksi
+	Variation	Variasi
+	Vertical Distribute Bottom	Distribusi vertikal bawah
+	Vertical Distribute Center	Distribusi vertikal tengah
+	Vertical Distribute Space	Distribusi jarak vertikal
+	Vertical Distribute Top	Distribusi vertikal atas
+	Zoom to Selection	Zum ke seleksi

@@ -1,0 +1,180 @@
+# Nederlands (nl) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	Over StencilCraft
+	Action	Actie
+	Add Anchor Points	Ankerpunten toevoegen
+	All Artwork Above	Alle artwork erboven
+	All Text Objects	Alle tekstobjecten
+	All on Same Layers	Alles op dezelfde lagen
+	Apply Last Effect	Laatste effect toepassen
+	Auto Spell Check	Automatische spellingcontrole
+	Bevel	Schuine aansluiting
+	Blank	Leeg
+	Blank Document Presets ({count})	Voorinstellingen voor lege documenten ({count})
+	Bleed	Afrulling
+	Brush	Penseel
+	Character Spacing	Tekenafstand
+	Character spacing	Tekenafstand
+	Clean Up…	Opschonen…
+	Clipping Masks	Knipmaskers
+	Close Path	Pad sluiten
+	Contiguous	Aaneengesloten
+	Convert Anchor Point	Ankerpunt omzetten
+	Copyright Symbol	Copyrightteken
+	Count	Telling
+	Create Outlines	Omzetten in curven
+	Create Trim Marks	Afsnijtekens maken
+	Crop Image	Afbeelding bijsnijden
+	Custom…	Aangepast…
+	Delete Point	Punt verwijderen
+	Delete Preset	Voorinstelling verwijderen
+	Design File Compatibility	Compatibiliteit van ontwerpbestanden
+	Despeckle	Spikkels verwijderen
+	Distribute spacing	Afstand verdelen
+	Document Setup…	Documentinstellingen…
+	Documentation	Documentatie
+	Edit Clipping Path	Knippad bewerken
+	Edit Custom Dictionary…	Aangepast woordenboek bewerken…
+	Edit Selection…	Selectie bewerken…
+	Envelope Options…	Envelopopties…
+	Erase…	Gummen…
+	Exclude	Uitsluiten
+	Expand Appearance	Uiterlijk uitbreiden
+	Expand Shape	Vorm uitbreiden
+	Expand…	Uitbreiden…
+	Export As PNG…	Exporteren als PNG…
+	Export As SVG…	Exporteren als SVG…
+	Export Selection…	Selectie exporteren…
+	Fill & Stroke	Vulling en contour
+	Fill Color	Vulkleur
+	Find Font…	Lettertype zoeken…
+	Find and Replace…	Zoeken en vervangen…
+	Fisheye	Visoog
+	Fit to Page	Aanpassen aan de pagina
+	Flag	Vlag
+	Font Family	Lettertypefamilie
+	Font Family & Style	Lettertypefamilie en -stijl
+	Font Family, Style & Size	Lettertypefamilie, -stijl en -grootte
+	Free Distort	Vrij vervormen
+	Gap	Ruimte
+	Graphic Style	Grafische stijl
+	Graphic Styles	Grafische stijlen
+	Greek	Grieks
+	Greyscale	Grijswaarden
+	Group name	Groepsnaam
+	History…	Historie…
+	Horizontal & Vertical Align Center	Horizontaal en verticaal centreren
+	Horizontal Distribute Center	Horizontaal midden verdelen
+	Horizontal Distribute Left	Horizontaal links verdelen
+	Horizontal Distribute Right	Horizontaal rechts verdelen
+	Horizontal Distribute Space	Horizontale tussenruimte verdelen
+	Image Trace	Afbeelding traceren
+	Image Trace…	Afbeelding traceren…
+	Image…	Afbeelding…
+	Inverse	Omgekeerde
+	Lasso Select	Lassoselectie
+	Library…	Bibliotheek…
+	Line Spacing	Regelafstand
+	Make Compound Path	Samengesteld pad maken
+	Make Guides	Hulplijnen maken
+	Make and Expand	Maken en uitbreiden
+	Make with Mesh…	Maken met mesh…
+	Make with Top Object	Maken met bovenste object
+	Merge…	Samenvoegen…
+	Minus Back	Min achterkant
+	Minus Front	Min vooraan
+	Move…	Verplaatsen…
+	New from Template…	Nieuw van sjabloon…
+	Next Object Above	Volgende object erboven
+	Next Object Below	Volgende object eronder
+	No Fill	Geen vulling
+	No Recent Documents	Geen recente documenten
+	Normal Screen Mode	Standaardschermmodus
+	Objects	Objecten
+	Offset Path…	Pad verschuiven…
+	Offset…	Verschuiving…
+	Open Paths	Open paden
+	Open folder	Map openen
+	Ornaments	Ornamenten
+	Other Layers	Andere lagen
+	Outline Stroke	Contour omzetten
+	Page Setup	Pagina-instelling
+	Page width	Breedte van pagina
+	Paste in Back	Op de achtergrond plakken
+	Paste in Front	Op de voorgrond plakken
+	Paste in Place	Op dezelfde positie plakken
+	Paste without Formatting	Plakken zonder opmaak
+	Pixel Preview	Pixelvoorbeeld
+	Place…	Plaatsen…
+	Presentation Mode	Presentatiemodus
+	Preset Details	Details van voorinstelling
+	Print Preview	Afdrukvoorbeeld
+	Print resolution	Afdrukresolutie
+	Quit	Afsluiten
+	Rasterize…	Rasteriseren…
+	Recent Fonts	Recente lettertypen
+	Recolor	Opnieuw kleuren
+	Recolor Artwork	Artwork opnieuw kleuren
+	Registered Trademark Symbol	Geregistreerd handelsmerkteken
+	Registration Marks	Pastekens
+	Release	Vrijgeven
+	Release Compound Path	Samengesteld pad vrijgeven
+	Release Guides	Hulplijnen vrijgeven
+	Reset Bounding Box	Begrenzingskader herstellen
+	Reset Rotate View	Rotatieweergave herstellen
+	Reset Workspace	Werkruimte herstellen
+	Reset with Warp…	Herstellen met warp…
+	Reverse Path Direction	Padrichting omkeren
+	Rotate 180°	180° roteren
+	Rotate 90° Clockwise	90° rechtsom roteren
+	Rotate View	Weergave draaien
+	Rotate view	Weergave draaien
+	Rotate…	Roteren…
+	Row	Rij
+	Same	Zelfde
+	Save as PDF…	Opslaan als PDF…
+	Scale…	Schalen…
+	Selections	Selecties
+	Sentence case	Zinsvorm
+	Shear	Vervalsen
+	Shear…	Schuin zetten…
+	Show Hidden Characters	Verborgen tekens tonen
+	Sides	Zijden
+	Smart Punctuation…	Slimme interpunctie…
+	Smooth	Gladmaken
+	Snap to Point	Uitlijnen op punt
+	Spiral	Spiraal
+	Split Into Grid…	Opsplitsen in raster…
+	Start Recording	Opname starten
+	Stray Points	Losse punten
+	Stroke Weight	Contourdikte
+	Text Fill Color	Tekstvulkleur
+	Text Stroke Color	Tekstcontourkleur
+	Text size	Tekstgrootte
+	Title Case	Koptitel
+	Trace	Traceren
+	Transform Again	Opnieuw transformeren
+	Transform Each…	Elk afzonderlijk transformeren…
+	Trim View	Bijsnijweergave
+	Tutorials	Zelfstudies
+	Type on a Path	Tekst op pad
+	Unite	Verenigen
+	Unlock All	Alles ontgrendelen
+	Update Selection	Selectie bijwerken
+	Variation	Variatie
+	Vertical Distribute Bottom	Verticaal onder verdelen
+	Vertical Distribute Center	Verticaal midden verdelen
+	Vertical Distribute Space	Verticale tussenruimte verdelen
+	Vertical Distribute Top	Verticaal boven verdelen
+	Zoom to Selection	Inzoomen op selectie

@@ -1,0 +1,1088 @@
+# العربية (ar) interface catalog for EffectCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	(missing)	(مفقود)
+	(no composition)	(لا يوجد تركيب)
+	({}) Selected Objects	({}) كائنات محددة
+	* Animation Presets	* إعدادات الحركة المسبقة
+	1 View	عرض واحد
+	16 bits per channel	16 بت لكل قناة
+	2 Views	عرضان
+	32 bits per channel (float)	32 بت لكل قناة (فاصلة عائمة)
+	360 View Orientation	توجيه عرض 360°
+	3:2 Pulldown: {}	سحب 3:2: {}
+	3D Channel	قناة ثلاثية الأبعاد
+	3D Channel Extract	استخراج قناة ثلاثية الأبعاد
+	3D Layer	طبقة ثلاثية الأبعاد
+	3D Layer Instance	نسخة طبقة ثلاثية الأبعاد
+	3D Primitive...	عنصر أولي ثلاثي الأبعاد...
+	3D Reference Axes	محاور مرجعية ثلاثية الأبعاد
+	3D Renderer	مصير ثلاثي الأبعاد
+	3D View	عرض ثلاثي الأبعاد
+	3D...	ثلاثي الأبعاد...
+	4 Views	4 عروض
+	8 bits per channel	8 بت لكل قناة
+	A built-in preset has this name	يوجد إعداد مسبق مضمن بهذا الاسم
+	A script wants to open a file	يرغب سكربت في فتح ملف
+	A/V Features	ميزات الصوت/الفيديو
+	About EffectCraft	حول EffectCraft
+	About EffectCraft...	حول EffectCraft...
+	About...	حول...
+	Action	إجراء
+	Action-safe	منطقة الأمان للحركة
+	Active Camera	الكاميرا النشطة
+	Active Camera ({})	الكاميرا النشطة ({})
+	Adapt Feature	تكييف الميزة
+	Adapt Feature On Every Frame	تكييف الميزة في كل إطار
+	Adaptive Resolution	دقة تكيفية
+	Adaptive Resolution Limit	حد الدقة التكيفية
+	Adaptive Sample Limit	حد العينات التكيفية
+	Adaptive Sample Limit:	حد أخذ العينات التكيفي:
+	Add Animator	إضافة محرك حركة
+	Add Comment	إضافة تعليق
+	Add Expression	إضافة تعبير
+	Add Footage to Comp	إضافة اللقطة إلى التركيب
+	Add Formatting	إضافة تنسيق
+	Add Grain	إضافة حبيبات
+	Add Group	إضافة مجموعة
+	Add Guide...	إضافة دليل...
+	Add Keyframe	إضافة إطار مفتاحي
+	Add Marker	إضافة علامة
+	Add Mirror	إضافة مرآة
+	Add Output Module	إضافة وحدة إخراج
+	Add Percentage Guide	إضافة دليل نسبي
+	Add Percentage Guide...	إضافة دليل نسبي...
+	Add Point	إضافة نقطة
+	Add Property to Essential Graphics	إضافة خاصية إلى الرسوم الأساسية
+	Add Selected As	إضافة المحدد كـ
+	Add Text Selector	إضافة منتقي نص
+	Add Vertex Tool	أداة إضافة نقطة مسار
+	Add a shape, fill, stroke or path operation	إضافة شكل أو تعبئة أو حد أو عملية مسار
+	Add to Composition	إضافة إلى التركيب
+	Add to Favorites	إضافة إلى المفضلة
+	Add to Render Queue	إضافة إلى قائمة انتظار التصيير
+	Add:	إضافة:
+	Adjust Exposure	ضبط التعريض الضوئي
+	Adjust Exposure (stops)	ضبط التعريض (فواصل)
+	Adjust composition duration to the time span of the selected layers	ضبط مدة التركيب على النطاق الزمني للطبقات المحددة
+	Adjustment Layer	طبقة تعديل
+	Adobe After Effects Project...	مشروع Adobe After Effects...
+	Adobe Premiere Pro Project...	مشروع Adobe Premiere Pro...
+	Adobe-style built-in	مدمج بأسلوب Adobe
+	Advanced 3D	ثلاثي أبعاد متقدم
+	Affect all layers that use this solid	التأثير في كل الطبقات التي تستخدم هذه الطبقة المصمتة
+	After Effects project	مشروع After Effects
+	Align Layers to:	محاذاة الطبقات إلى:
+	Align Video to Data	محاذاة الفيديو مع البيانات
+	All 3D Cache...	كل ذاكرة ثلاثية الأبعاد المؤقتة...
+	All Cache...	كل الذاكرة المؤقتة...
+	All Disk Cache...	كل ذاكرة القرص المؤقتة...
+	All Footage	كل لقطات الوسائط
+	All Independently	الكل بشكل مستقل
+	All Keyframes	كل الإطارات المفتاحية
+	All Memory	كل الذاكرة
+	All Memory & Disk Cache...	ذاكرة القرص وكل الذاكرة المؤقتة...
+	All Panels	كل اللوحات
+	All Small Caps	أحرف استهلالية صغيرة للكل
+	All Transform Properties	كل خصائص التحويل
+	All layers	كل الطبقات
+	All six face cameras turn together; the scene is not changed.	تدور كاميرات الوجوه الست معاً؛ ولا يتغير المشهد.
+	All the Same	الكل متطابق
+	Allow Scripts to Write Files and Access Network	السماح للسكربتات بكتابة الملفات والوصول إلى الشبكة
+	Alpha Add	إضافة ألفا
+	Alpha Expansion:	توسيع ألفا:
+	Alpha Inverted Matte	قناع ألفا معكوس
+	Alpha Matte	قناع ألفا
+	Amount (%)	المقدار (%)
+	Analyze	تحليل
+	Analyze backward	تحليل للخلف
+	Analyze forward	تحليل للأمام
+	Anchor Point	نقطة إرساء
+	Anchor Point...	نقطة الإرساء...
+	Anchor:	الإرساء:
+	Animate Text	تحريك النص
+	Animation Presets...	إعدادات الحركة المسبقة...
+	Aperture	فتحة العدسة
+	Appearance Mode	وضع المظهر
+	Appearance Mode: {}	وضع المظهر: {}
+	Appearance...	المظهر...
+	Append Bit Depth to File Name	إلحاق عمق البت باسم الملف
+	Application Scripting	برمجة التطبيق بالسكربت
+	Apply Animation Preset...	تطبيق إعداد حركة مسبق...
+	Apply Dimensions:	تطبيق الأبعاد:
+	Apply Interpretation	تطبيق التفسير
+	Apply Motion To:	تطبيق الحركة على:
+	Apply To New Layer	تطبيق على طبقة جديدة
+	Apply To:	تطبيق على:
+	Aqua	مائي
+	Arithmetic	حساب القنوات
+	Ask User	سؤال المستخدم
+	Assign Profile	تعيين ملف تعريف
+	Assign Shortcut to 3D View	إسناد اختصار لعرض ثلاثي
+	Assign Shortcut to Workspace	إسناد اختصار لمساحة العمل
+	Assume this frame rate	افتراض معدل الإطارات هذا
+	Attach Point	نقطة الربط
+	Audio Hardware	عتاد الصوت
+	Audio Output Mapping	تعيين إخراج الصوت
+	Audio...	صوت...
+	Auto Bezier	بيزييه تلقائي
+	Auto Contrast	تباين تلقائي
+	Auto Levels	مستويات تلقائية
+	Auto-Orient...	توجه تلقائي...
+	Auto-Orientation	توجيه تلقائي
+	Auto-Save	حفظ تلقائي
+	Auto-Save Location	موقع الحفظ التلقائي
+	Auto-complete	إكمال تلقائي
+	Auto-saves	نسخ حفظ تلقائية
+	Auto-trace	تتبع تلقائي
+	Auto-trace...	تتبع تلقائي...
+	Auto-zoom graph height	تقريب تلقائي لارتفاع الرسم البياني
+	Automatically Reload Footage	إعادة تحميل الوسائط تلقائيًا
+	Automatically Save Projects	حفظ المشاريع تلقائيًا
+	Back	رجوع
+	Back: Color	الخلف: اللون
+	Background Color:	لون الخلفية:
+	Backwards	معكوس زمنيًا
+	Ball Grid	حركة الكرات CC
+	Bass & Treble	الجهير والحدة
+	Best	الأفضل
+	Bevel	مشطوفة
+	Bevel and Emboss	القطع المشطوف والنقش البارز
+	Bevel: Color	الشطب: اللون
+	Bezier Warp	التواء بيزييه
+	Bilateral Blur	تمويه ثنائي
+	Bilinear	ثنائي الخطية
+	Binary assets removed	الأصول الثنائية المحذوفة
+	Bitrate (kbps)	معدل البت (كيلوبت/ثانية)
+	Blend	مزج القنوات
+	Blend Mode:	وضع المزج:
+	Blend colors using 1.0 gamma	مزج الألوان باستخدام غاما 1.0
+	Blur & Sharpen	تمويه وتوضيح
+	Blur (pixels before auto-trace)	تمويه (بكسلات قبل التتبع التلقائي)
+	Blur In	دخول بضبابية
+	Blur Level	مستوى الضبابية
+	Bounce In Words	دخول الكلمات بنطاطة
+	Boundary	حدود
+	Bracket Matching	مطابقة الأقواس
+	Brightness & Contrast	السطوع والتباين
+	Bring Layer Forward	تقديم الطبقة
+	Bring Layer to Front	إحضار الطبقة إلى الأمام
+	Broadcast Colors	ألوان البث
+	Browse Presets...	استعراض الإعدادات المسبقة...
+	Browser Storage	تخزين المتصفح
+	Brush Dynamics	ديناميكية الفرشاة
+	Brush Tool	أداة الفرشاة
+	Bubbles	فقاعات CC
+	Building waveform…	جاري بناء شكل الموجة…
+	CMX 3600 EDL (.edl, V1 only)	CMX 3600 EDL (.edl، V1 فقط)
+	Cache Before Playback	التخزين المؤقت قبل التشغيل
+	Cache Budgets	ميزانية التخزين المؤقت
+	Cache Frames When Idle	تخزين الإطارات مؤقتاً عند الخمول
+	Caching frames	جاري تخزين الإطارات مؤقتًا
+	Calculations	عمليات حسابية
+	Camera	كاميرا
+	Camera Settings...	إعدادات الكاميرا...
+	Camera...	كاميرا...
+	Camera…	كاميرا…
+	Cancel Capture	إلغاء التقاط
+	Cannot import dropped files: {}	تعذر استيراد الملفات المسقطة: {}
+	Cannot open dropped project {}: {}	تعذر فتح المشروع المسقط {}: {}
+	Capture speed at:	سرعة الالتقاط عند:
+	Card Dance	رقص البطاقات
+	Cascade (farther pins trail longer)	تعاقب متتالٍ (المشابك الأبعد تتأخر أطول)
+	Casts Shadows	إلقاء ظلال
+	Caustics	انعكاسات ضوئية مائية
+	Center Anchor Point in Layer Content	توسيط نقطة الإرساء في محتوى الطبقة
+	Center In View	توسيط في العرض
+	Change Color	تغيير اللون
+	Change Renderer…	تغيير وحدة التصيير…
+	Change to Color	تغيير إلى لون
+	Changing a shortcut creates a custom preset; the default stays as it is.	تغيير اختصار ينشئ إعداداً مسبقاً مخصصاً؛ ويبقى الافتراضي كما هو.
+	Channel Combiner	مجمع القنوات
+	Channel Offset	إزاحة القنوات CC
+	Channel:	القناة:
+	Chapter:	الفصل:
+	Character Offset	إزاحة الحرف
+	Character Value	قيمة الحرف
+	Choose grid and guide options	اختيار خيارات الشبكة والأدلة
+	Choose...	اختيار...
+	Classic 3D	ثلاثي أبعاد كلاسيكي
+	Classic Color Burn	حرق لون كلاسيكي
+	Classic Color Dodge	تفتيح لون كلاسيكي
+	Classic Difference	اختلاف كلاسيكي
+	Clear Recent Footage	مسح اللقطات الأخيرة
+	Clear Recent Presets	مسح الإعدادات الأخيرة
+	Clear Recent Projects	مسح المشاريع الأخيرة
+	Clear Recently Used	مسح المستخدمة مؤخرًا
+	Clear list	مسح القائمة
+	Click a key to see its commands.	انقر مفتاحاً لرؤية أوامره.
+	Click above the bar to add an opacity stop, below it to add a color stop.	انقر فوق الشريط لإضافة نقطة توقف عتامة، وتحته لإضافة نقطة توقف لون.
+	Click adds a point (½ height = no change)	النقر يضيف نقطة (½ الارتفاع = دون تغيير)
+	Click adds a point; drag one off to remove	النقر يضيف نقطة؛ اسحبها خارجاً لإزالتها
+	Click to make this viewer active	انقر لتنشيط هذا العارض
+	Click to reveal the expression in the timeline	انقر لإظهار التعبير في الخط الزمني
+	Click to show the active composition here	انقر لإظهار التركيبة النشطة هنا
+	Click, then click in the Composition panel	انقر، ثم انقر في لوحة التركيبة
+	Clip	مقطع
+	Clone Options	خيارات الاستنساخ
+	Clone Source Overlay:	تراكب مصدر الاستنساخ:
+	Clone Stamp Tool	أداة ختم النسخ
+	Close Project	إغلاق المشروع
+	Close tutorial	إغلاق الدرس
+	Closed	مغلق
+	Collect Files...	جمع الملفات...
+	Color	لون
+	Color Balance (HLS)	توازن الألوان (HLS)
+	Color Correction	تصحيح الألوان
+	Color Depth: {}	عمق اللون: {}
+	Color Grading	ألوان الفيديو الأساسية
+	Color Link	ربط الألوان
+	Color Neutralizer	معادل الألوان CC
+	Color Overlay	تراكب لوني
+	Color Range	نطاق الألوان
+	Color Stabilizer	مثبت الألوان
+	Colour map	خريطة الألوان
+	Comment:	التعليق:
+	Composition	التركيب
+	Composition Flowchart	مخطط تدفق التركيب
+	Composition Mini-Flowchart	مخطط التدفق المصغر للتركيب
+	Composition Name:	اسم التركيب:
+	Composition Settings	إعدادات التركيب
+	Composition Settings ▸ 3D Renderer	إعدادات التركيب ▸ وحدة تصيير ثلاثية الأبعاد
+	Composition Settings...	إعدادات التركيب...
+	Composition Settings…	إعدادات التركيب…
+	Composition marker bin: drag a marker to the time ruler	سلة علامات التركيب: اسحب علامة إلى مسطرة الوقت
+	Composition...	التركيب...
+	Compound Arithmetic	حساب مركب
+	Compressor	ضاغط الصوت
+	Cone Angle	زاوية المخروط
+	Cone Feather	تنعيم المخروط
+	Consolidate All Footage	توحيد كل اللقطات
+	Constrain Proportions	تقييد النسب
+	Content-Aware Fill	تعبئة واعية بالمحتوى
+	Content-Aware Fill Layer...	طبقة تعبئة واعية بالمحتوى...
+	Contextual Alternates	بدائل سياقية
+	Continuous (Lock Outgoing to Incoming)	مستمر (قفل الصادر على الوارد)
+	Control Light with Camera	التحكم في الإضاءة بالكاميرا
+	Convert Audio to Keyframes	تحويل الصوت إلى إطارات مفتاحية
+	Convert Expression to Keyframes	تحويل التعبير إلى إطارات مفتاحية
+	Convert Guides to Percentage	تحويل الأدلة إلى نسبة مئوية
+	Convert Guides to Pixels	تحويل الأدلة إلى بكسلات
+	Convert To Bezier Path	تحويل إلى مسار بيزيه
+	Convert to Editable Styles	تحويل إلى أنماط قابلة للتحرير
+	Convert to Editable Text	تحويل إلى نص قابل للتحرير
+	Convolution Kernel	نواة الالتفاف CC
+	Copy Expression Only	نسخ التعبير فقط
+	Copy Frame to Clipboard	نسخ الإطار إلى الحافظة
+	Copy Presets Folder Path	نسخ مسار مجلد الإعدادات المسبقة
+	Copy Source Path	نسخ مسار المصدر
+	Copy with Property Links	نسخ بروابط الخصائص
+	Copy with Relative Property Links	نسخ بروابط خصائص نسبية
+	Corner Pin	تثبيت الزوايا
+	Create 3D Layer Instance	إنشاء نسخة طبقة ثلاثية الأبعاد
+	Create Camera from 3D View	إنشاء كاميرا من عرض ثلاثي الأبعاد
+	Create Cameras from 3D Model	إنشاء كاميرات من نموذج ثلاثي الأبعاد
+	Create Environment Light Background Layer	إنشاء طبقة خلفية لإضاءة البيئة
+	Create Intro	إنشاء مقدمة
+	Create Keyframes from Data	إنشاء إطارات مفتاحية من البيانات
+	Create Lights from 3D Model	إنشاء إضاءات من نموذج ثلاثي الأبعاد
+	Create Masks from Text	إنشاء أقنعة من النص
+	Create Nulls From Paths	إنشاء كائنات معدومة من المسارات
+	Create Orbit Null	إنشاء كائن مداري معدوم
+	Create Outro	إنشاء خاتمة
+	Create Protected Region from Work Area	إنشاء منطقة محمية من منطقة العمل
+	Create Proxy	إنشاء بديل
+	Create Shapes from Text	إنشاء أشكال من النص
+	Create Shapes from Vector Layer	إنشاء أشكال من طبقة متجهة
+	Create Stereo 3D Rig	إنشاء منصة 3D مجسمة
+	Create VR Environment...	إنشاء بيئة VR...
+	Create a new project, or open the demo project to look around.	أنشئ مشروعاً جديداً، أو افتح المشروع التجريبي للاستكشاف.
+	Crop Comp to Region of Interest	قصّ التركيب على منطقة الاهتمام
+	Crop Comp to Selected Layer(s) Bounds	قصّ التركيب على حدود الطبقة/الطبقات المحددة
+	Cube	مكعب
+	Cue Point	نقطة إشارة
+	Current Render	التصيير الحالي
+	Current Settings	الإعدادات الحالية
+	Custom Resolution	دقة مخصصة
+	Custom View 1	عرض مخصص 1
+	Custom View 2	عرض مخصص 2
+	Custom View 3	عرض مخصص 3
+	Custom...	مخصص...
+	Cylinder	أسطوانة
+	Dancing Dissolve	انحلال راقص
+	Dark Green	أخضر داكن
+	Darker	أدكن
+	Darker Color	لون أدكن
+	Default Output:	الإخراج الافتراضي:
+	Default Spatial Interpolation to Linear	الاستيفاء المكاني الافتراضي خطي
+	Default: {}	الافتراضي: {}
+	Defaults	الافتراضيات
+	Delay	تأخير الصوت
+	Delete All Markers	حذف كل العلامات
+	Delete Selected Points	حذف النقاط المحددة
+	Delete Vertex Tool	أداة حذف نقطة مسار
+	Delete selected project items	حذف عناصر المشروع المحددة
+	Delete this template	حذف هذا القالب
+	Dependencies	التبعيات
+	Depth Matte	قناع خفاء العمق
+	Depth of Field	عمق الميدان
+	Directional Smear	تلطيخ CC
+	Disable Expressions	تعطيل التعبيرات
+	Disable Per-character 3D	تعطيل 3D لكل حرف
+	Disk Cache	التخزين المؤقت على القرص
+	Disk...	القرص...
+	Displacement Map	خريطة الإزاحة
+	Display	العرض
+	Display P3	Display P3
+	Dissolve	تلاشي متناثر
+	Distribute Layers:	توزيع الطبقات:
+	Don't Recover	عدم الاستعادة
+	Double-click a layer to open it in the Layer panel	انقر طبقة نقراً مزدوجاً لفتحها في لوحة الطبقة
+	Double-click footage in the Project panel to open it here	انقر لقطة نقراً مزدوجاً في لوحة المشروع لفتحها هنا
+	Double-click to edit the comment	انقر نقراً مزدوجاً لتحرير التعليق
+	Drag to change	اسحب للتغيير
+	Drag to create a guide	اسحب لإنشاء دليل
+	Drag to slip the source	اسحب لتحريك المصدر
+	Drop Frame	إسقاط الإطارات
+	Drop In Lines	إسقاط الأسطر
+	Dual Split Warp	انقسام 2 CC
+	Duplicate and Assign Material	تكرار الخامة وإسنادها
+	Duration:	المدة:
+	Dust & Scratches	غبار وخدوش
+	EXR Bit Depth: {}	عمق بت EXR: {}
+	EXR Compression: {}	ضغط EXR: {}
+	EXR Compression: {} (lossy)	ضغط EXR: {} (مع فقد)
+	EXR Compression: {} (uncompressed at float)	ضغط EXR: {} (غير مضغوط)
+	EXtractoR	EXtractoR
+	Easy Ease	تنعيم
+	Easy Ease In	تنعيم دخول
+	Easy Ease Out	تنعيم خروج
+	Echo	صدى زمني
+	Edit Gradient…	تحرير التدرج…
+	Edit Label Colors...	تحرير ألوان التسميات...
+	Edit Original...	تحرير الأصل...
+	Edit Target: {}	تحرير الهدف: {}
+	Edit Value…	تحرير القيمة…
+	Edit Workspaces...	تحرير مساحات العمل...
+	Effect Controls	عناصر تحكم التأثير
+	Effect Reference...	مرجع التأثيرات...
+	EffectCraft Help...	تعليمات EffectCraft...
+	EffectCraft Home Page	الصفحة الرئيسية لـ EffectCraft
+	EffectCraft Project...	مشروع EffectCraft...
+	EffectCraft didn't quit normally last time.	لم يُنهَ EffectCraft بشكل طبيعي في المرة السابقة.
+	EffectCraft home page	الصفحة الرئيسية لـ EffectCraft
+	EffectCraft on GitHub	EffectCraft على GitHub
+	EffectCraft project	مشروع EffectCraft
+	Effects & Presets	التأثيرات والإعدادات المسبقة
+	Effects & Presets options	خيارات التأثيرات والإعدادات المسبقة
+	Effects: {}	التأثيرات: {}
+	Ellipse	الشكل البيضاوي
+	Empty folder	مجلد فارغ
+	Enable Depth of Field	تمكين عمق الميدان
+	Enable Expression	تمكين التعبير
+	Enable Expressions	تمكين التعبيرات
+	Enable Logging	تمكين التسجيل
+	Enable Per-character 3D	تمكين 3D لكل حرف
+	Enable Time Remapping	تمكين إعادة رسم الوقت
+	Enhance	تحسين
+	Enter Full Screen	الدخول إلى ملء الشاشة
+	Environment Layer	طبقة بيئة
+	Equalize	موازنة الألوان
+	Essential Graphics	الرسوم الأساسية
+	Essential Graphics Template...	قالب الرسوم الأساسية...
+	Essential Properties — {}	الخصائص الأساسية — {}
+	Event	الحدث
+	Exponential Scale	مقياس أسي
+	Export Guides...	تصدير الأدلة...
+	Export Template…	تصدير القالب…
+	Export...	تصدير...
+	Expression Controls	عناصر تحكم بالتعبير
+	Expression Language Menu	قائمة لغة التعبيرات
+	Expression Reference...	مرجع التعبيرات...
+	Expression pick whip: drag onto a property	سوط التعبير: اسحب إلى خاصية
+	Expression:	التعبير:
+	Extract	استخراج القناع
+	Extract Cubemap...	استخراج خريطة مكعبية...
+	Extract Work Area	استخراج منطقة العمل
+	Eyedropper: click, then click in the Composition panel	القطارة: انقر، ثم انقر في لوحة التركيبة
+	Fade Up Characters	ظهور تدريجي للحروف
+	Falloff	التلاشي
+	Falloff Distance	مسافة التلاشي
+	Fast Draft	مسودة سريعة
+	Fast Previews	معاينات سريعة
+	Fast Previews (Draft 3D, Faster Effects)	معاينات سريعة (3D مسود، تأثيرات أسرع)
+	Feather Falloff	تلاشي التنعيم
+	Field Render: {}	تصيير الحقول: {}
+	Figures	الأرقام
+	File...	ملف...
+	Fill Color	لون التعبئة
+	Fill Target	هدف التعبئة
+	Filter recent files	تصفية الملفات الأخيرة
+	Find Missing Effects	إيجاد التأثيرات المفقودة
+	Find Missing Fonts	إيجاد الخطوط المفقودة
+	Find Missing Footage	إيجاد اللقطات المفقودة
+	Finished	انتهى
+	Fit to Comp	ملاءمة التركيب
+	Fit to Comp Height	ملاءمة ارتفاع التركيب
+	Fit to Comp Width	ملاءمة عرض التركيب
+	Fit up to 100%	ملاءمة حتى 100%
+	Flange & Chorus	فلانجر وجوقة
+	Flexible Bend	ثانٍ CC
+	Flowchart	مخطط انسيابي
+	Flowchart: {}	مخطط التدفق: {}
+	Focus Distance	مسافة البؤرة
+	Fog 3D	ضباب ثلاثي الأبعاد
+	Follow Feature Rotation and Scale	اتباع دوران الميزة ومقياسها
+	Footage	لقطة
+	Footage: {}	اللقطة: {}
+	Format	التنسيق
+	Format: {}	التنسيق: {}
+	Frame Aspect Ratio: {}	نسبة أبعاد الإطار: {}
+	Frame Blending	مزج الإطارات
+	Frame Blending: {}	مزج الإطارات: {}
+	Frame Mix	خلط الإطارات
+	Frame Rate	معدل الإطارات
+	Frame Rate:	معدل الإطارات:
+	Frame Render Time  {}ms	زمن تصيير الإطار  {}ms
+	Frame Target:	هدف الإطار:
+	Free Transform Points	تحويل النقاط بحرية
+	Freeze	تجميد
+	Freeze Frame	تجميد الإطار
+	Freeze On Last Frame	تجميد على الإطار الأخير
+	Front	أمامي
+	Fuchsia	فوشيا
+	Gamma/Pedestal/Gain	غاما/قاعدة/كسب
+	Gate	بوابة الصوت
+	General...	عام...
+	Go to Time...	الانتقال إلى وقت...
+	Grab bag	متنوعات
+	Gradient Editor	محرر التدرج
+	Gradient Overlay	تراكب متدرج
+	Grids & Guides...	الشبكات والأدلة...
+	Group Shapes	تجميع الأشكال
+	Guide Layer	طبقة إرشادية
+	Guide Layers: {}	الطبقات الإرشادية: {}
+	Half	نصف
+	Hide EffectCraft	إخفاء EffectCraft
+	Hide Locked Masks	إخفاء الأقنعة المقفلة
+	Hide Other Video	إخفاء الفيديو الآخر
+	Hide Others	إخفاء التطبيقات الأخرى
+	Hide This	إخفاء هذا
+	High-Low Pass	تمرير عالي/منخفض
+	Hold In Place	تثبيت في الموضع
+	Home	الصفحة الرئيسية
+	Horizontal Type Tool	أداة النص الأفقي
+	Hue/Saturation	درجة اللون/التشبع
+	ID Matte	قناع خفاء المعرّف
+	IDentifier	IDentifier
+	If Confidence is Below	إذا كانت الثقة دون
+	Image Cache Memory	ذاكرة الصور المؤقتة
+	Immersive Video	فيديو غامر
+	Import Adobe After Effects Project	استيراد مشروع Adobe After Effects
+	Import Anyway	استيراد على أي حال
+	Import Footage…	استيراد لقطة…
+	Import Guides...	استيراد الأدلة...
+	Import Image Sequence	استيراد تسلسل صور
+	Import PDF / Illustrator File	استيراد ملف PDF / Illustrator
+	Import Photoshop File	استيراد ملف Photoshop
+	Import Recent Footage	استيراد اللقطات الأخيرة
+	Import and Add to Composition	استيراد وإضافة إلى التركيب
+	Import...	استيراد...
+	Imported media	الوسائط المستوردة
+	In-App Tutorials...	دروس داخل التطبيق...
+	Increment and Save	زيادة الإصدار والحفظ
+	Influence:	التأثير:
+	Inner Glow	التوهج الداخلي
+	Inner Shadow	الظل الداخلي
+	Install Script File...	تثبيت ملف برمجة...
+	Install ScriptUI Panel...	تثبيت لوحة ScriptUI...
+	Install from File…	تثبيت من ملف…
+	Internet Standard RGB (sRGB)	RGB قياسي للإنترنت (sRGB)
+	Interpret Footage	تفسير اللقطة
+	Interpret Unlabeled Alpha As	تفسير ألفا غير المعلمة كـ
+	Inverted	معكوس
+	Jitter	ارتجاف
+	Join the ArtCraft Discord	انضم إلى ديسكورد ArtCraft
+	Join the ArtCraft Discord...	الانضمام إلى Discord الخاص بـ ArtCraft...
+	Join the ArtCraft community on Discord	انضم إلى مجتمع ArtCraft على Discord
+	Just now	الآن
+	KIND	النوع
+	Key Cleaner	منظف مفتاح اللون
+	Key: {}	المفتاح: {}
+	Keyboard Shortcuts...	اختصارات لوحة المفاتيح...
+	Keyframe Assistant	مساعد الإطارات المفتاحية
+	Keyframe Interpolation...	استقراء الإطار المفتاحي...
+	Keyframe Velocity...	سرعة الإطار المفتاحي...
+	Keyframes	إطارات مفتاحية
+	Keying	تفريغ اللون
+	LEARN	التعلّم
+	Label Colors and Names:	ألوان التسميات وأسماؤها:
+	Label:	التسمية:
+	Labels...	التسميات...
+	Last Effect	التأثير الأخير
+	Latest auto-save: {}	أحدث حفظ تلقائي: {}
+	Lavender	خزامي
+	Layer Settings...	إعدادات الطبقة...
+	Layer Style Options...	خيارات نمط الطبقة...
+	Layer Styles	أنماط الطبقة
+	Layer controls	عناصر تحكم الطبقة
+	Layer:	الطبقة:
+	Layer: {}	الطبقة: {}
+	Learn	تعلّم
+	Leave Color	إبقاء لون
+	Legacy Macintosh RGB (Gamma 1.8)	RGB ماكنتوشي قديم (غاما 1.8)
+	Lens Distortion	عدسة CC
+	Licence: {}	الترخيص: {}
+	Lift Work Area	رفع منطقة العمل
+	Ligatures	الحروف المركبة
+	Light...	إضاءة...
+	Lighter	أفتح
+	Line Anchor	مرساة السطر
+	Line Spacing	تباعد الأسطر
+	Line delta	صافي الأسطر
+	Linear (1.0 Gamma)	خطي (غاما 1.0)
+	Linear Dodge	تفتيح خطي
+	Link Focus Distance to Layer	ربط مسافة البؤرة بالطبقة
+	Link Focus Distance to Point of Interest	ربط مسافة البؤرة بنقطة الاهتمام
+	Link Selected Property	ربط الخاصية المحددة
+	Liquid Particles	زئبق CC
+	Liquify	تسييل
+	Load Effect Plug-in...	تحميل مكون تأثير إضافي...
+	Load Plug-ins Through Helper...	تحميل المكونات الإضافية عبر المساعد...
+	Lock Aspect Ratio to {}	قفل نسبة الأبعاد على {}
+	Lock Markers	قفل العلامات
+	Lock Other Masks	قفل الأقنعة الأخرى
+	Lock to Zoom	قفل مع التكبير
+	Locked	مؤمّنة
+	Locked: {} — {}	مقفل: {} — {}
+	Log:	السجل:
+	Look at All Layers	النظر إلى كل الطبقات
+	Look at Selected Layers	النظر إلى الطبقات المحددة
+	Loop	تكرار حلقي
+	Loop (Trace Path)	تكرار (تتبع المسار)
+	Lottie animation	حركة Lottie
+	Luma Inverted Matte	قناع إضاءة معكوس
+	Luma Matte	قناع إضاءة
+	Luminescent Premul	ضيائي مسبق الضرب
+	MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • الخطوط: Inter، JetBrains Mono (OFL)
+	Magnification ratio popup	قائمة نسبة التكبير المنبثقة
+	Magnify	تكبير
+	Main...	رئيسي...
+	Make Comp Size	جعل بحجم التركيب
+	Manage Effects...	إدارة التأثيرات...
+	Markers	علامات
+	Mask Expansion...	تمدد القناع...
+	Mask Feather...	تنعيم القناع...
+	Mask Interpolation	استقراء الأقنعة
+	Mask Opacity...	عتامة القناع...
+	Mask Shape...	شكل القناع...
+	Mask and Shape Path	مسار القناع والشكل
+	Match Grain	مطابقة الحبيبات
+	Match System	مطابقة النظام
+	Material	خامة
+	Matte with Layer Above	قنعة بالطبقة الأعلى
+	Matte with Layer Below	قنعة بالطبقة الأدنى
+	Maximize Panel	تكبير اللوحة للحد الأقصى
+	Media Browser	مستعرض الوسائط
+	Media Replacement	استبدال الوسائط
+	Medium Gray (Default)	رمادي متوسط (افتراضي)
+	Memory & CPU...	الذاكرة والمعالج...
+	Merged PRs	طلبات السحب المدمجة
+	Mesh Warp	التواء شبكي
+	Mesh:	الشبكة:
+	Method Used: {}    Average Error: {} pixels	الطريقة المستخدمة: {}    متوسط الخطأ: {} بكسل
+	Minimal	أدنى
+	Models folder: {}	مجلد النماذج: {}
+	Modifiers:	المعدلات:
+	Modulator	معدّل الصوت
+	More ArtCraft apps	المزيد من تطبيقات ArtCraft
+	More tutorials	مزيد من الدروس
+	Motion Blur	ضبابية الحركة
+	Motion Blur: {}	ضبابية الحركة: {}
+	Motion Sketch	رسم الحركة
+	Motion Sketch: drag to record	رسم الحركة: اسحب للتسجيل
+	Motion Tracking	تتبع الحركة
+	Motion graphics and visual effects · version {}	رسوم متحركة وتأثيرات بصرية · الإصدار {}
+	Move Panel to Main Window	نقل اللوحة إلى النافذة الرئيسية
+	Move Panel to New Window	نقل اللوحة إلى نافذة جديدة
+	Move to Project Root	نقل إلى جذر المشروع
+	Movie...	فيديو...
+	Multi-Tone Tint	تلوين متعدد النغمات CC
+	Multiple Files...	ملفات متعددة...
+	Mute Keyframes	كتم الإطارات المفتاحية
+	My Custom RGB...	RGB المخصص الخاص بي...
+	NAME	الاسم
+	New Comp from Selection	تركيب جديد من التحديد
+	New Comp from Selection...	تركيب جديد من التحديد...
+	New Composition	تركيب جديد
+	New Composition...	تركيب جديد...
+	New Duration:	المدة الجديدة:
+	New Folder	مجلد جديد
+	New Mask	قناع جديد
+	New Project	مشروع جديد
+	New Project from Template...	مشروع جديد من قالب...
+	New Viewer	عارض جديد
+	New composition name:	اسم التركيب الجديد:
+	New from Render Queue item:	جديد من عنصر قائمة انتظار التصيير:
+	Next Blending Mode	وضع المزج التالي
+	Next Frame	الإطار التالي
+	Nice work. Pick another tutorial on the Home screen's Learn tab.	أحسنت. اختر درساً آخر في تبويب «التعلّم» بالشاشة الرئيسية.
+	No Output Simulation	بلا محاكاة إخراج
+	No Track Matte	بلا قناع تتبع
+	No audio layer selected	لم تُحدد طبقة صوت
+	No background jobs running	لا مهام خلفية قيد التشغيل
+	No composition markers	لا علامات تركيبة
+	No contributor data was built into this copy.	لم تُبنَ بيانات المساهمين في هذه النسخة.
+	No device list from this host; the system default output is used.	لا قائمة أجهزة من هذا المضيف؛ يُستخدم إخراج النظام الافتراضي.
+	No layer selected	لم تُحدد طبقة
+	No matching effects or presets	لا تأثيرات أو إعدادات مسبقة مطابقة
+	No matching fonts	لا خطوط مطابقة
+	No model credits were built into this copy.	لم تُبنَ بيانات نماذج الذكاء الاصطناعي في هذه النسخة.
+	No nested compositions	لا تركيبات متداخلة
+	No recent files match the filter	لا ملفات أخيرة تطابق التصفية
+	No shortcut	بلا اختصار
+	No unlocked layer selected	لم تُحدد طبقة غير مقفلة
+	No video	لا فيديو
+	Noise & Grain	تشويش وحبيبات
+	Noise Alpha	ضوضاء ألفا
+	Noise HLS	ضوضاء HLS
+	Noise HLS Auto	ضوضاء HLS تلقائية
+	None	بلا
+	Not applied: tick it in the list to add it.	غير مطبق: حدده في القائمة لإضافته.
+	Not assigned	غير مُسند
+	Note: Shadows are only cast from layers with Cast Shadows enabled.	ملاحظة: لا تُلقى الظلال إلا من الطبقات المفعّل بها «إلقاء ظلال».
+	Notify	تنبيه
+	Null Controllers for Path Points	متحكمات معدومة لنقاط المسار
+	Null Controllers for Positional Points	متحكمات معدومة لنقاط الموضع
+	Null Object	كائن معدوم
+	Null Tracing Along Path	كائن معدوم يتتبع المسار
+	Nulls Following Path Points	كائنات معدومة تتبع نقاط المسار
+	Numbers	أرقام
+	OCIO (built-in ACES config)	OCIO (إعداد ACES مدمج)
+	OPENED	مفتوح
+	Obsolete	قديم
+	Off	إيقاف
+	Off (Final Quality)	متوقف (جودة نهائية)
+	Offset	إزاحة
+	On ({}) stop:	عند نقطة توقف ({}):
+	On All Layers	على كل الطبقات
+	On Selected Layers	على الطبقات المحددة
+	One-Node Camera	كاميرا أحادية العقدة
+	Online Tutorials...	دروس عبر الإنترنت...
+	Only this layer uses this solid.	هذه الطبقة وحدها تستخدم هذه المصمتة.
+	Opacity...	العتامة...
+	Open Auto-Save	فتح حفظ تلقائي
+	Open Composition	فتح التركيب
+	Open Demo Project	فتح مشروع تجريبي
+	Open Last Saved Project	فتح آخر مشروع محفوظ
+	Open Layer	فتح الطبقة
+	Open Layer Source	فتح مصدر الطبقة
+	Open New Composition	فتح تركيب جديد
+	Open Output	فتح الإخراج
+	Open Project...	فتح مشروع...
+	Open Project…	فتح مشروع…
+	Open a composition to build Essential Graphics	افتح تركيباً لبناء الرسوم الأساسية
+	Open a composition to see its scopes	افتح تركيباً لرؤية مراصده
+	Open a composition to track motion.	افتح تركيباً لتتبع الحركة.
+	Open in Essential Graphics	فتح في الرسوم الأساسية
+	OpenGL (compatibility)	OpenGL (توافقية)
+	Optics Compensation	تعويض البصريات
+	Opus Bitrate: {} kbps	معدل بت Opus: {} كيلوبت/ث
+	Opus Tuning: {}	ضبط Opus: {}
+	Organic Displacement	تحويل إلى كتل CC
+	Orientation...	التوجيه...
+	Original Duration:	المدة الأصلية:
+	Outer Glow	التوهج الخارجي
+	Output Cycle: {}	دورة الإخراج: {}
+	Output Module...	وحدة الإخراج...
+	Output To:	الإخراج إلى:
+	PS Arbitrary Map	خريطة تحكّم تعسفية
+	Paint	رسم
+	Panel Background Color	لون خلفية اللوحة
+	Parameter Name:	اسم المعلمة:
+	Parametric EQ	معادل بارامتري
+	Parent & Link	الربط والتبعية
+	Parent pick whip: drag onto a layer	سوط الأبوة: اسحب إلى طبقة
+	Particle Emitter 3D	عالم الجزيئات CC
+	Particle Playground	ملعب الجزيئات
+	Paste Reversed Keyframes	لصق الإطارات المفتاحية معكوسة
+	Paste Text Formatting Only	لصق تنسيق النص فقط
+	Paste Text and Match Formatting	لصق النص ومطابقة التنسيق
+	Peach	خوخي
+	Photo Filter	مرشح صور
+	Photoshop Layers...	طبقات Photoshop...
+	Pixel Aspect Ratio	نسبة أبعاد البكسل
+	Pixel Aspect Ratio:	نسبة أبعاد البكسل:
+	Pixel Motion	حركة البكسل
+	Pixel Scatter	تبعثر CC
+	Pixel Shatter	تفكيك البكسلات CC
+	Placeholder...	عنصر نائب...
+	Plane	مستوٍ
+	Play Current Preview	تشغيل المعاينة الحالية
+	Playing on Video Preview	التشغيل في معاينة الفيديو
+	Position...	الموضع...
+	Post-Render Action: {}	إجراء ما بعد التصيير: {}
+	Posterize Time	تقليل معدل الإطارات زمنيًا
+	Pre-compose...	تركيب مسبق...
+	Pre-render...	تصيير مسبق...
+	Preferences	تفضيلات
+	Preserve Transparency	الحفاظ على الشفافية
+	Preserve frame rate when nested or in render queue	الحفاظ على معدل الإطارات عند التداخل أو في قائمة الانتظار
+	Preserve resolution when nested	الحفاظ على الدقة عند التداخل
+	Preset Name	اسم الإعداد المسبق
+	Previews...	المعاينات...
+	Previous Blending Mode	وضع المزج السابق
+	Previous Frame	الإطار السابق
+	Primary:	الأساسي:
+	Process Before Match	معالجة قبل المطابقة
+	Profile: {}	ملف التعريف: {}
+	Progress	التقدم
+	Project	مشروع
+	Project Settings...	إعدادات المشروع...
+	Project...	مشروع...
+	Project: {}	المشروع: {}
+	Projects	مشاريع
+	Property pick whip: drag onto a property	سوط الخصائص: اسحب إلى خاصية
+	Proportional Grid	شبكة متناسبة
+	Protected Region	منطقة محمية
+	Provide Feedback...	تقديم ملاحظات...
+	Proxy Use: {}	استخدام البديل: {}
+	Proxy...	بديل...
+	Pulsed Ripple	نبض متموج CC
+	Purge	تنقية
+	Push All to Comp	دفع الكل إلى التركيب
+	Quarter	ربع
+	Quick Apply...	تطبيق سريع...
+	Quit EffectCraft	إنهاء EffectCraft
+	RGB Straight	RGB مستقيم
+	RPF Camera Import	استيراد كاميرا RPF
+	Rainfall	هطول المطر CC
+	Rate Control: {}	التحكم بالمعدل: {}
+	Rec. 2020	Rec. 2020
+	Recent Animation Presets	إعدادات الحركة الأخيرة
+	Recent Script Files	ملفات السكربت الأخيرة
+	Recently Used	المستخدمة مؤخرًا
+	Recording	تسجيل
+	Reduce Project	تصغير المشروع
+	Refresh List	تحديث القائمة
+	Region of Interest	منطقة الاهتمام
+	Relink Missing Footage...	إعادة ربط اللقطات المفقودة...
+	Reload Footage	إعادة تحميل اللقطة
+	Remember Interpretation	تذكر التفسير
+	Remove All	إزالة الكل
+	Remove All Masks	إزالة كل الأقنعة
+	Remove All Text Animators	إزالة كل محركات النص
+	Remove Color Matting	إزالة حصيرة الألوان
+	Remove Expression	إزالة التعبير
+	Remove Grain	إزالة الحبيبات
+	Remove Mask	إزالة القناع
+	Remove Unused Footage	إزالة اللقطات غير المستخدمة
+	Remove from Favorites	إزالة من المفضلة
+	Render	معالجة وإخراج
+	Render Queue	قائمة انتظار التصيير
+	Render Settings...	إعدادات التصيير...
+	Render: {} ms  •  UI {} fps{}	التصيير: {} م.ث  •  الواجهة {} إطار/ث{}
+	Renderer:	وحدة التصيير:
+	Replace Footage	استبدال اللقطة
+	Request Persistent Storage	طلب تخزين دائم
+	Reset 3D View	إعادة ضبط العرض الثلاثي
+	Reset Exposure	إعادة ضبط التعريض
+	Reset Labels	إعادة ضبط التسميات
+	Reset Mask	إعادة ضبط القناع
+	Reset Material	إعادة ضبط الخامة
+	Reset Preset	إعادة ضبط الإعداد المسبق
+	Reset Transform	إعادة تعيين التحويل
+	Reset to Default	إعادة الضبط إلى الافتراضي
+	Reset to Saved Layout	إعادة ضبط إلى التخطيط المحفوظ
+	Reshape	إعادة تشكيل
+	Resolution/Down Sample Factor Popup	قائمة الدقة/عامل التنقيص المنبثقة
+	Responsive Design — Time	التصميم المتجاوب — الوقت
+	Restore Panel Size	استعادة حجم اللوحة
+	Reveal	إظهار
+	Reveal All Modified Properties	إظهار كل الخصائص المعدلة
+	Reveal Composition in Project	إظهار التركيبة في المشروع
+	Reveal Expression Errors	إظهار أخطاء التعبيرات
+	Reveal Layer Source in Project	إظهار مصدر الطبقة في المشروع
+	Reveal Layer in Project Flowchart	إظهار الطبقة في مخطط تدفق المشروع
+	Reveal Logging File	إظهار ملف السجل
+	Reveal Material Source in Project	إظهار مصدر الخامة في المشروع
+	Reveal Properties with Animation	إظهار الخصائص المتحركة
+	Reveal Properties with Keyframes	إظهار الخصائص ذات الإطارات المفتاحية
+	Reverb	صدى الصوت
+	Revert	استعادة
+	Revert All	استرجاع الكل
+	Ripple	تموج
+	Roman Hanging Punctuation	ترقيم لاتيني معلق
+	Rotation	دوران
+	Rotation...	التدوير...
+	Roto Brush	فرشاة الروتوسكوب
+	Roving:	التنقل:
+	Ruler zero point (drag to move, double-click to reset)	نقطة صفر المسطرة (اسحب للتحريك، انقر مرتين لإعادة الضبط)
+	Run	تشغيل
+	Run Script File...	تشغيل ملف برمجة...
+	SDTV NTSC	SDTV NTSC
+	SDTV PAL	SDTV PAL
+	SIZE	الحجم
+	Same As Layer	مثل الطبقة
+	Sample Format: {}	تنسيق العينة: {}
+	Samples Per Frame:	عينات لكل إطار:
+	Satin	الساتان
+	Save Animation Preset...	حفظ إعداد حركة مسبق...
+	Save As...	حفظ باسم...
+	Save Changes to this Workspace	حفظ تغييرات مساحة العمل هذه
+	Save Current Preview...	حفظ المعاينة الحالية...
+	Save Frame As	حفظ الإطار كـ
+	Save a Copy As XML...	حفظ نسخة كـ XML...
+	Save a Copy...	حفظ نسخة...
+	Save as New Workspace...	حفظ كمساحة عمل جديدة...
+	Save as Template...	حفظ كقالب...
+	Save from #{}	الحفظ من #{}
+	Saved {}	تم حفظ {}
+	Scale...	تحجيم...
+	Scaled Tiles	بلاط CC
+	Scan for Effect Helpers	البحث عن مساعدي التأثيرات
+	Scene Edit Detection...	كشف تحرير المشهد...
+	Scramble	خلط الحروف
+	Script Console	لوحة البرمجة
+	ScriptUI Panel	لوحة ScriptUI
+	Scripting & Expressions...	البرمجة النصية والتعبيرات...
+	Scripting Help...	تعليمات البرمجة...
+	Script… (⌘/Ctrl+Enter runs)	برمجة… (⌘/Ctrl+Enter للتشغيل)
+	Sea Foam	رغوة البحر
+	Search commands or shortcuts	البحث عن أوامر أو اختصارات
+	Select Custom Background Color...	اختيار لون خلفية مخصص...
+	Select Keyframe Label Group	تحديد مجموعة تسمية الإطارات المفتاحية
+	Select Label Group	تحديد مجموعة التسمية
+	Select a command to change its shortcut.	حدد أمراً لتغيير اختصاره.
+	Select a layer to see its effects	حدد طبقة لرؤية تأثيراتها
+	Select a layer to see its properties	حدد طبقة لرؤية خصائصها
+	Select a text layer	حدد طبقة نص
+	Select an item in the Project panel	حدد عنصراً في لوحة المشروع
+	Select animated properties to show them in the Graph Editor	حدد خصائص متحركة لإظهارها في محرر الرسم البياني
+	Selective Color	لون انتقائي
+	Send Layer Backward	إرجاع الطبقة
+	Send Layer to Back	إرسال الطبقة إلى الخلف
+	Separate Dimensions	فصل الأبعاد
+	Sequence Layers...	ترتيب الطبقات تسلسلياً...
+	Set Channels	تعيين القنوات
+	Set First Vertex	ضبط الرأس الأول
+	Set Focus Distance to Layer	ضبط مسافة البؤرة على الطبقة
+	Set Ground Plane and Origin	ضبط مستوى الأرض والأصل
+	Set Matte	تعيين قناع الخفاء
+	Set Paint Colors to Black and White (D)	ضبط ألوان الرسم على الأسود والأبيض (D)
+	Set Poster Time	ضبط وقت الإطار التمثيلي
+	Set Proxy	ضبط البديل
+	Settings	إعدادات
+	Settings Name:	اسم الإعدادات:
+	Settings...	إعدادات...
+	Shadow Darkness	قتمة الظل
+	Shadow Diffusion	انتشار الظل
+	Shadow/Highlight	الظلال والإضاءات
+	Shape	شكل
+	Shape Layer	طبقة شكل
+	Shape…	شكل…
+	Share View Options	مشاركة خيارات العرض
+	Shatter	تحطيم
+	Shift Channels	إزاحة القنوات
+	Show All Video	إظهار كل الفيديو
+	Show Channel and Color Management Settings	إظهار إعدادات القنوات وإدارة الألوان
+	Show Layer Controls	إظهار عناصر تحكم الطبقة
+	Show Layer Name	إظهار اسم الطبقة
+	Show Snapshot (hold)	إظهار اللقطة (مع الاستمرار)
+	Show Source Name	إظهار اسم المصدر
+	Show me	أرني
+	Shutter Angle	زاوية الغالق
+	Shutter Angle:	زاوية الغالق:
+	Shutter Phase	طور الغالق
+	Shutter Phase:	طور الغالق:
+	Shy	متوارية
+	Side	جانبي
+	Silhouette Alpha	ظلية ألفا
+	Silhouette Luma	ظلية إضاءة
+	Simple Choker	خانق قناع بسيط
+	Simulate Output	محاكاة الإخراج
+	Simulation	محاكاة
+	Skip	تخطي
+	Slant	إمالة CC
+	Small Screen	شاشة صغيرة
+	Smear	تلطيخ
+	Smooth	تنعيم
+	Smoother	التنعيم
+	Smoothing	التنعيم
+	Snap to Guides	محاذاة إلى الأدلة
+	Snapping	الانجذاب
+	Snapping options	خيارات الالتقاط
+	Snapshot	لقطة
+	Snowfall	هطول الثلج CC
+	Solid Composite	تركيب لون مصمت
+	Solid...	طبقة مصمتة...
+	Solo	مفرد
+	Solo Supported Properties	إفراد الخصائص المدعومة
+	Solo Switches: {}	مفاتيح الإفراد: {}
+	Spatial Interpolation:	الاستقراء المكاني:
+	Speed:	السرعة:
+	Sphere	كرة
+	Split Layer	تقسيم الطبقة
+	Split Warp	انقسام CC
+	Split with New Locked Viewer	تقسيم بعارض مقفل جديد
+	Stabilize Motion	تثبيت الحركة
+	Standard	معيار
+	Starfield	انفجار النجوم CC
+	Start Timecode:	شارة وقت البداية:
+	Start: {}   Duration: {}	البداية: {}   المدة: {}
+	Startup & Repair...	بدء التشغيل والإصلاح...
+	Stencil Alpha	استنسل ألفا
+	Stencil Luma	استنسل إضاءة
+	Step {} of {}: {}	خطوة {} من {}: {}
+	Stereo Mixer	مازج استريو
+	Still...	صورة ثابتة...
+	Stop {} at {}°	إيقاف {} عند {}°
+	Stored in: {}	محفوظ في: {}
+	Stretch Factor:	معامل التمدد:
+	Stroke Width	سماكة الحد
+	Style	نمط
+	Stylistic Alternates	بدائل أسلوبية
+	Stylistic Sets	المجموعات الأسلوبية
+	Subpixel Positioning	تموضع دون البكسل
+	Surface Fibers	شعر CC
+	Swap Paint Colors (X)	تبديل ألوان الرسم (X)
+	Switch 3D View	تبديل العرض الثلاثي
+	Switch View Layout	تبديل تخطيط العرض
+	Switch to Last 3D View	التبديل لآخر عرض ثلاثي
+	Switches	المفاتيح
+	Sync with System	مزامنة مع النظام
+	System Compatibility Report...	تقرير توافق النظام...
+	System Default	افتراضي النظام
+	Take Snapshot	أخذ لقطة
+	Template name	اسم القالب
+	Template: {}\\\\n{}	القالب: {}\\\\n{}
+	Temporal Interpolation:	الاستقراء الزمني:
+	Text Animation Presets	إعدادات حركة النص المسبقة
+	The Media Browser is not available here (use File ▸ Import)	مستعرض الوسائط غير متاح هنا (استخدم ملف ▸ استيراد)
+	The OpenEXR layer shown in red, green, blue and alpha	طبقة OpenEXR معروضة بالقنوات الحمراء والخضراء والزرقاء وألفا
+	The render queue is empty.	قائمة انتظار التصيير فارغة.
+	Third	ثلث
+	This ScriptUI panel has closed	تم إغلاق لوحة ScriptUI هذه
+	This change will create a new solid for this layer.	سينشئ هذا التغيير طبقة مصمتة جديدة لهذه الطبقة.
+	Tile Grid	تقسيم شبكي CC
+	Time Displacement	إزاحة زمنية
+	Time Stretch...	تمديد الوقت...
+	Time Stretch…	تمديد الوقت…
+	Time-Reverse Keyframes	عكس زمن الإطارات المفتاحية
+	Time-Reverse Layer	عكس زمن الطبقة
+	Time:	الوقت:
+	Time: {}	الوقت: {}
+	Timewarp	التواء زمني
+	Title/Action Safe	أمان العنوان/الحركة
+	Title/action safe	أمان العنوان/الحركة
+	Titling Alternates	بدائل العناوين
+	Toggle Hold Keyframe	تبديل تثبيت الإطار المفتاحي
+	Toggle Mask and Shape Path Visibility	تبديل رؤية مسارات الأقنعة والأشكال
+	Toggle Switches / Modes	تبديل المفاتيح / الأوضاع
+	Toggle Transparency Grid	تبديل شبكة الشفافية
+	Tone	نغمة
+	Tone map	خريطة الدرجات
+	Tools	أدوات
+	Torus	حلقي
+	Track Camera	تتبع الكاميرا
+	Track Mask	تتبع القناع
+	Track Matte	قناع التتبع
+	Track Motion	تتبع الحركة
+	Track Name:	اسم المسار:
+	Track this Property	تتبع هذه الخاصية
+	Tracker	المتعقب
+	Tracking In	تضييق تباعد الحروف
+	Transition	انتقال
+	Transparency grid	شبكة الشفافية
+	Trim Comp to Work Area	تشذيب التركيب على منطقة العمل
+	Tritone	ثلاثي النغمات
+	Try another name or folder.	جرب اسماً أو مجلداً آخر.
+	Turbulent Displace	إزاحة مضطربة
+	Tutorial complete	اكتمل الدرس
+	Two-Node Camera	كاميرا ثنائية العقدة
+	Two-Point Bend	ثني CC
+	Type	نص
+	Type a command or effect…	اكتب أمراً أو تأثيراً…
+	Type...	النص...
+	UI Scale	مقياس واجهة المستخدم
+	Undock Panel	فك رسو اللوحة
+	Undocked Panels	اللوحات غير المرسّبة
+	Unfreeze	إلغاء التجميد
+	Ungroup Shapes	إلغاء تجميع الأشكال
+	Unlink {}	إلغاء ربط {}
+	Unlock All Layers	إلغاء قفل كل الطبقات
+	Unlock All Masks	فتح كل الأقنعة
+	Unmute Keyframes	إلغاء كتم الإطارات المفتاحية
+	Update Markers From Source	تحديث العلامات من المصدر
+	Use Display Color Management	استخدام إدارة ألوان الشاشة
+	Use In-Window Menu Bar on macOS	استخدام شريط قوائم داخل النافذة على macOS
+	Utility	أدوات مساعدة
+	VR	VR
+	VR Blur	تمويه VR
+	VR Color Gradients	تدرجات ألوان VR
+	VR Comp Editor	محرر تركيبة VR
+	VR Converter	محول VR
+	VR De-Noise	تقليل الضوضاء VR
+	VR Digital Glitch	خلل رقمي VR
+	VR Environments	بيئات VR
+	VR Fractal Noise	ضوضاء كسرية VR
+	VR Glow	توهج VR
+	VR Plane to Sphere	تحويل مستوٍ إلى كروي VR
+	VR Sharpen	توضيح VR
+	VR Sphere to Plane	تحويل كروي إلى مستوٍ VR
+	Vanishing Point (.vpe)...	نقطة التلاشي (.vpe)...
+	Variable Font Axes	محاور الخط المتغير
+	Variable fonts only	الخطوط المتغيرة فقط
+	Video Codec: {}	مرمّز الفيديو: {}
+	Video Scopes	نطاقات الفيديو
+	Video...	فيديو...
+	View Options...	خيارات العرض...
+	View:	العرض:
+	Views:	طرق العرض:
+	Visible Keyframes on All Layers	الإطارات المفتاحية المرئية على كل الطبقات
+	Visible Keyframes on Selected Layers	الإطارات المفتاحية المرئية على الطبقات المحددة
+	Warp Stabilizer VFX	مثبت التشوه VFX
+	Watch Folder...	مراقبة مجلد...
+	Water Ripples	رذاذ خفيف CC
+	Wave Warp	التواء موجي
+	Wave World	عالم الأمواج
+	Welcome to EffectCraft	مرحباً بك في EffectCraft
+	Wiggler	مولّد التموج
+	Wiggly	متموج
+	Wireframe	إطار سلكي
+	With Layered Comp	بتركيب ذي طبقات
+	Work Area	منطقة العمل
+	Yesterday	أمس
+	You can undo this.	يمكنك التراجع عن هذا.
+	Your changes will be lost if you don't save them.	ستفقد تغييراتك إذا لم تحفظها.
+	Your recent files will show here	ستظهر ملفاتك الأخيرة هنا
+	Zoom	تكبير/تصغير
+	built-in	مدمج
+	frames per second	إطاراً في الثانية
+	sRGB IEC61966-2.1 (default)	sRGB IEC61966-2.1 (افتراضي)
+	template name	اسم القالب
+	{} contributors · {} commits	{} من المساهمين · {} من الإيداعات
+	{} day ago	قبل {} يوم
+	{} days ago	قبل {} يوماً
+	{} hour ago	قبل {} ساعة
+	{} hours ago	قبل {} ساعة
+	{} minute ago	قبل {} دقيقة
+	{} minutes ago	قبل {} دقيقة
+	{} x {}, {}MB per 8bpc frame	{} × {}، {} ميغابايت لكل إطار 8 بت/قناة
+	{} — coming soon	{} — قريباً
+	{} — double-click to open, {}-click to reveal	{} — انقر مرتين للفتح، وانقر مع {} للإظهار
+	{}: {} left out or changed	{}: تم استبعاد أو تغيير {}
+	… and {} more	… و {} أخرى
+	⌘/Ctrl-drag a pin to record its motion	اسحب دبوساً مع ⌘/Ctrl لتسجيل حركته
+	▣ {}	▣ {}
+	⚠ {} is used by:	⚠ {} مستخدم بواسطة:

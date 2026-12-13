@@ -1,0 +1,188 @@
+# Русский (ru) interface catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: equivalent translations were reused from this repository’s Craft catalogs;
+# new entries were written from the plain meaning of the English text. No external product’s
+# localisation, string table or translated UI was consulted or copied; see ATTRIBUTION.md.
+
+	About StencilCraft	О программе StencilCraft
+	Action	Операция
+	Add Anchor Points	Добавить опорные точки
+	All Artwork Above	Весь рисунок выше
+	All Text Objects	Все текстовые объекты
+	All on Same Layers	Всё на тех же слоях
+	Apply Last Effect	Применить последний эффект
+	Auto Spell Check	Автоматическая проверка орфографии
+	Bevel	Скос
+	Blank	Пустой
+	Blank Document Presets ({count})	Предустановки пустых документов ({count})
+	Bleed	Вылет
+	Brush	Кисть
+	Character Spacing	Межзнаковый интервал
+	Clean Up…	Очистить…
+	Clipping Masks	Маски обрезки
+	Close Path	Замкнуть контур
+	Concentric	Концентричность
+	Contiguous	Смежные пикселы
+	Contour	Контур
+	Convert Anchor Point	Преобразовать опорную точку
+	Copyright Symbol	Символ авторского права
+	Create Outlines	Создать контуры
+	Create Trim Marks	Создать метки подрезки
+	Crop Image	Обрезать изображение
+	Custom…	Свой…
+	Delete Point	Удалить точку
+	Delete Preset	Удалить набор
+	Design File Compatibility	Совместимость файлов дизайна
+	Despeckle	Убрать пятна
+	Distribute Horizontally	Распределить по горизонтали
+	Distribute Vertically	Распределить по вертикали
+	Distribute spacing	Распределить интервал
+	Document Setup…	Параметры документа…
+	Documentation	Документация
+	Edit Clipping Path	Редактировать контур обрезки
+	Edit Custom Dictionary…	Редактировать пользовательский словарь…
+	Edit Selection…	Редактировать выделение…
+	Envelope Options…	Параметры оболочки…
+	Erase…	Стереть…
+	Exclude	Исключить
+	Expand Appearance	Разобрать оформление
+	Expand Shape	Разобрать фигуру
+	Expand…	Разобрать…
+	Export As PNG…	Экспортировать как PNG…
+	Export As SVG…	Экспортировать как SVG…
+	Export Selection…	Экспортировать выделение…
+	Fill & Stroke	Заливка и обводка
+	Fill Color	Цвет заливки
+	Filters	Фильтры
+	Find Font…	Найти шрифт…
+	Find and Replace…	Найти и заменить…
+	Fisheye	Рыбий глаз
+	Flag	Флаг
+	Font Family	Семейство шрифтов
+	Font Family & Style	Семейство и стиль шрифта
+	Font Family, Style & Size	Семейство, стиль и размер шрифта
+	Free Distort	Свободная деформация
+	Freehand	От руки
+	Gap	Пробел
+	Graphic Style	Графический стиль
+	Graphic Styles	Графические стили
+	Greek	Греческий
+	Greyscale	Оттенки серого
+	Grid spacing	Шаг сетки
+	Group name	Имя группы
+	History…	История…
+	Horizontal & Vertical Align Center	Выровнять по центру по горизонтали и вертикали
+	Horizontal Distribute Center	Распределить по центру по горизонтали
+	Horizontal Distribute Left	Распределить по левому краю по горизонтали
+	Horizontal Distribute Right	Распределить по правому краю по горизонтали
+	Horizontal Distribute Space	Распределить интервалы по горизонтали
+	Image Trace	Трассировка изображения
+	Image Trace…	Трассировка изображения…
+	Image…	Изображение…
+	Increment angle	Шаг угла
+	Inverse	Обратный
+	Lasso Select	Лассо
+	Library…	Библиотека…
+	Line Spacing	Межстрочный интервал
+	Make Compound Path	Создать составной контур
+	Make Guides	Создать направляющие
+	Make and Expand	Создать и разобрать
+	Make with Mesh…	Создать с сеткой…
+	Make with Top Object	Создать с верхним объектом
+	Merge…	Объединить…
+	Minus Back	Минус нижний
+	Minus Front	Минус верхний
+	Move…	Переместить…
+	New from Template…	Создать из шаблона…
+	Next Object Above	Следующий объект выше
+	Next Object Below	Следующий объект ниже
+	No Fill	Нет заливки
+	No Recent Documents	Нет недавних документов
+	Normal Screen Mode	Обычный режим экрана
+	Objects	Объекты
+	Offset Path…	Смещение контура…
+	Offset…	Сдвиг…
+	Open Paths	Открытые контуры
+	Open folder	Открыть папку
+	Ornaments	Орнаменты
+	Other Layers	Другие слои
+	Outline Stroke	Обвести обводку
+	Outline view	Режим контуров
+	Page Setup	Параметры страницы
+	Page width	По ширине страницы
+	Paste in Back	Вставить позади
+	Paste in Front	Вставить спереди
+	Paste in Place	Вставить на место
+	Paste without Formatting	Вставить без форматирования
+	Pixel Preview	Просмотр пикселей
+	Place…	Поместить…
+	Presentation Mode	Режим презентации
+	Preset Details	Сведения о предустановке
+	Print Preview	Просмотр печати
+	Print resolution	Разрешение при печати
+	Rasterize…	Растеризовать…
+	Recent ({count})	Недавние ({count})
+	Recent Fonts	Последние шрифты
+	Recolor	Перекрасить
+	Recolor Artwork	Перекрасить рисунок
+	Registered Trademark Symbol	Символ зарегистрированного товарного знака
+	Registration Marks	Кресты приводки
+	Release	Освободить
+	Release Compound Path	Освободить составной контур
+	Release Guides	Освободить направляющие
+	Reset Bounding Box	Сбросить ограничительную рамку
+	Reset Rotate View	Сбросить поворот вида
+	Reset Workspace	Сбросить рабочую среду
+	Reset with Warp…	Сбросить с деформацией…
+	Reverse Path Direction	Обратить направление контура
+	Rotate 180°	Повернуть на 180°
+	Rotate 90° Clockwise	Повернуть на 90° по часовой стрелке
+	Rotate View	Повернуть вид
+	Rotate view	Повернуть вид
+	Rotate…	Повернуть…
+	Row	Строка
+	Same	То же
+	Save as PDF…	Сохранить как PDF…
+	Scale…	Масштабировать…
+	Selections	Выделения
+	Sentence case	Как в предложении
+	Shear	Наклонить
+	Shear…	Наклонить…
+	Show Hidden Characters	Показать скрытые символы
+	Sides	Стороны
+	Smart Punctuation…	Умная пунктуация…
+	Smooth	Сгладить
+	Snap to Point	Привязать к точке
+	Solid fill	Сплошная заливка
+	Spelling…	Орфография…
+	Spiral	Спираль
+	Split Into Grid…	Разделить на сетку…
+	Start Recording	Начать запись
+	Start angle	Начальный угол
+	Stray Points	Отдельные точки
+	Stroke Weight	Толщина обводки
+	Text Fill Color	Цвет заливки текста
+	Text Stroke Color	Цвет обводки текста
+	Text size	Размер текста
+	Title Case	Как в заголовке
+	Trace	Трассировать
+	Transform Again	Трансформировать снова
+	Transform Each…	Трансформировать каждый…
+	Trim View	Просмотр с подрезкой
+	Tutorials	Учебные материалы
+	Type on a Path	Текст по контуру
+	Unite	Объединение
+	Unlock All	Разблокировать всё
+	Update Selection	Обновить выделение
+	Vertical Distribute Bottom	Распределить по нижнему краю по вертикали
+	Vertical Distribute Center	Распределить по центру по вертикали
+	Vertical Distribute Space	Распределить интервалы по вертикали
+	Vertical Distribute Top	Распределить по верхнему краю по вертикали
+	Zoom to Selection	Масштаб по выделению

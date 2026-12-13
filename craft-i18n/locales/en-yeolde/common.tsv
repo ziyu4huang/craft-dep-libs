@@ -1,0 +1,57 @@
+# Ye Olde Englishe (en-yeolde) interface catalog for every Crafting App: an Easter-egg locale (ADR 0009).
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written for fun from the plain meaning of the English text. No other
+# product's localisation, string table or translated UI was consulted or copied; add entries the
+# same way. AI-assisted; never reviewed (see ATTRIBUTION.md).
+
+@id	language.name	Ye Olde Englishe
+	Add	Addeth
+	Apply	Bestow
+	Cancel	Forsake
+	Close	Shutteth
+	Continue	Proceedeth
+	Copy	Transcribe
+	Cut	Cleave
+	Delete	Banish
+	Done	'Tis done
+	Edit	Amend
+	Error	Alack, an error
+	Exit	Depart
+	File	Scroll
+	Find	Seeketh
+	Finish	Conclude
+	Help	Succour
+	Hide	Concealeth
+	Image	Likeness
+	Insert	Inserteth
+	Language	Tongue
+	Name	Appellation
+	New	Newe
+	Next	Hereafter
+	No	Nay
+	OK	Verily
+	Open	Openeth
+	Open…	Openeth…
+	Options	Choices
+	Paste	Affix
+	Previous	Aforegoing
+	Print	Printeth
+	Redo	Doeth again
+	Remove	Taketh away
+	Rename	Christen anew
+	Save	Preserveth
+	Save As…	Preserveth as…
+	Search	Searcheth
+	Settings	Ordinances
+	Show	Shew
+	Stop	Cease
+	Undo	Undoeth
+	View	Behold
+	Yes	Yea

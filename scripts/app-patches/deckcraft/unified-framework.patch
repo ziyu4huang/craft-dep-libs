@@ -1,0 +1,38 @@
+diff --git a/crates/pptx/src/convert.rs b/crates/pptx/src/convert.rs
+index cd9c197d..99f3e6bf 100644
+--- a/crates/pptx/src/convert.rs
++++ b/crates/pptx/src/convert.rs
+@@ -1282,6 +1282,12 @@ fn chart_kept_from(k: cd_chart::ChartKept) -> dm_chart::ChartKept {
+ fn chart_to(c: &dm_chart::Chart) -> cd_chart::Chart {
+     let mut out = cd_chart::Chart {
+         kind: chart_type_to(c.kind),
++        // unified-deps: fields added in craft-libs after this release tag; the
++        // deckcraft model carries no deleted/hidden chart choice, so write the
++        // conservative default (nothing deleted, nothing hidden).
++        cat_deleted: false,
++        cat_hidden: false,
++        y_deleted: false,
+         title: c.title.clone(),
+         categories: c.categories.clone(),
+         series: c.series.iter().map(series_to).collect(),
+@@ -1290,7 +1296,9 @@ fn chart_to(c: &dm_chart::Chart) -> cd_chart::Chart {
+         legend_entries: c
+             .legend_entries
+             .iter()
+-            .map(|e| cd_chart::LegendEntry { idx: e.idx, size: e.size, bold: e.bold, color: e.color.as_ref().map(color_ref_to) })
++            // unified-deps: cd_chart::LegendEntry gained `deleted`; the deckcraft
++            // model has no per-entry delete flag, so never mark entries deleted.
++            .map(|e| cd_chart::LegendEntry { idx: e.idx, size: e.size, bold: e.bold, color: e.color.as_ref().map(color_ref_to), deleted: false })
+             .collect(),
+         text_size: c.text_size,
+         title_size: c.title_size,
+@@ -2109,6 +2117,9 @@ fn media_item_to(m: &deckcraft_model::MediaItem) -> craft_pptx::MediaItem {
+ 
+ pub(crate) fn pres_to_craft(p: &deckcraft_model::Presentation) -> craft_pptx::Presentation {
+     craft_pptx::Presentation {
++        // unified-deps: craft-pptx now carries the flag; the deckcraft model
++        // keeps no subset choice (same choice upstream makes for this release).
++        save_subset_fonts: false,
+         slide_size: p.slide_size,
+         notes_size: p.notes_size,
+         slides: p.slides.iter().map(|s| Arc::new(slide_to(s))).collect(),

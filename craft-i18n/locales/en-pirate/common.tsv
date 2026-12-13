@@ -1,0 +1,57 @@
+# Pirate Speak (en-pirate) interface catalog for every Crafting App: an Easter-egg locale (ADR 0009).
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written for fun from the plain meaning of the English text. No other
+# product's localisation, string table or translated UI was consulted or copied; add entries the
+# same way. AI-assisted; never reviewed (see ATTRIBUTION.md).
+
+@id	language.name	Pirate Speak
+	Add	Add t' the hoard
+	Apply	Make it so
+	Cancel	Belay that
+	Close	Batten down
+	Continue	Sail on
+	Copy	Pilfer a copy
+	Cut	Cut loose
+	Delete	Make it walk the plank
+	Done	Shipshape
+	Edit	Tinker
+	Error	Shiver me timbers!
+	Exit	Abandon ship
+	File	Ship's log
+	Find	Hunt fer treasure
+	Finish	Make port
+	Help	Parley
+	Hide	Stow away
+	Image	Portrait
+	Insert	Smuggle in
+	Language	Lingo
+	Name	Moniker
+	New	Fresh plunder
+	Next	Onward
+	No	Nay
+	OK	Aye aye
+	Open	Crack open
+	Open…	Crack open…
+	Options	Choices o' the crew
+	Paste	Drop it in
+	Previous	Astern
+	Print	Ink the map
+	Redo	Ride the tide again
+	Remove	Toss overboard
+	Rename	Rechristen
+	Save	Stash in the chest
+	Save As…	Stash as…
+	Search	Scour the seas
+	Settings	Riggin'
+	Show	Hoist
+	Stop	Avast
+	Undo	Turn back the tide
+	View	Spyglass
+	Yes	Aye
